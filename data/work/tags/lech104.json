@@ -1,0 +1,362 @@
+{
+ "source_file": "lech104.pdf",
+ "chapter_title": "The d- and f-Block Elements",
+ "topics": [
+  "Position in the Periodic Table",
+  "Electronic Configurations of the d-Block Elements",
+  "Physical Properties, Atomic Sizes and Ionisation Enthalpies of Transition Elements",
+  "Oxidation States and Electrode Potentials of Transition Elements",
+  "Magnetic Properties and Formation of Coloured Ions",
+  "Complex Formation, Catalytic Properties, Interstitial Compounds and Alloys",
+  "Some Important Compounds of Transition Elements",
+  "The Lanthanoids",
+  "The Actinoids",
+  "Some Applications of d- and f-Block Elements",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Position in the Periodic Table",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Position in the Periodic Table",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Position in the Periodic Table",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Electronic Configurations of the d-Block Elements",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Electronic Configurations of the d-Block Elements",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Electronic Configurations of the d-Block Elements",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Physical Properties, Atomic Sizes and Ionisation Enthalpies of Transition Elements",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Physical Properties, Atomic Sizes and Ionisation Enthalpies of Transition Elements",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Physical Properties, Atomic Sizes and Ionisation Enthalpies of Transition Elements",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Physical Properties, Atomic Sizes and Ionisation Enthalpies of Transition Elements",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Physical Properties, Atomic Sizes and Ionisation Enthalpies of Transition Elements",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Physical Properties, Atomic Sizes and Ionisation Enthalpies of Transition Elements",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Physical Properties, Atomic Sizes and Ionisation Enthalpies of Transition Elements",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Physical Properties, Atomic Sizes and Ionisation Enthalpies of Transition Elements",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 14,
+   "topic": "Physical Properties, Atomic Sizes and Ionisation Enthalpies of Transition Elements",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 15,
+   "topic": "Oxidation States and Electrode Potentials of Transition Elements",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 16,
+   "topic": "Oxidation States and Electrode Potentials of Transition Elements",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 17,
+   "topic": "Oxidation States and Electrode Potentials of Transition Elements",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 18,
+   "topic": "Oxidation States and Electrode Potentials of Transition Elements",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 19,
+   "topic": "Oxidation States and Electrode Potentials of Transition Elements",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 20,
+   "topic": "Oxidation States and Electrode Potentials of Transition Elements",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Oxidation States and Electrode Potentials of Transition Elements",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Oxidation States and Electrode Potentials of Transition Elements",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 23,
+   "topic": "Oxidation States and Electrode Potentials of Transition Elements",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 24,
+   "topic": "Oxidation States and Electrode Potentials of Transition Elements",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 25,
+   "topic": "Magnetic Properties and Formation of Coloured Ions",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Magnetic Properties and Formation of Coloured Ions",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Magnetic Properties and Formation of Coloured Ions",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 28,
+   "topic": "Complex Formation, Catalytic Properties, Interstitial Compounds and Alloys",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 29,
+   "topic": "Complex Formation, Catalytic Properties, Interstitial Compounds and Alloys",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Complex Formation, Catalytic Properties, Interstitial Compounds and Alloys",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 31,
+   "topic": "Some Important Compounds of Transition Elements",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 32,
+   "topic": "Some Important Compounds of Transition Elements",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 33,
+   "topic": "Some Important Compounds of Transition Elements",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 34,
+   "topic": "Some Important Compounds of Transition Elements",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 35,
+   "topic": "Some Important Compounds of Transition Elements",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 36,
+   "topic": "Some Important Compounds of Transition Elements",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 37,
+   "topic": "The Lanthanoids",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 38,
+   "topic": "The Lanthanoids",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 39,
+   "topic": "The Lanthanoids",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 40,
+   "topic": "The Lanthanoids",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 41,
+   "topic": "The Lanthanoids",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 42,
+   "topic": "The Lanthanoids",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 43,
+   "topic": "The Actinoids",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 44,
+   "topic": "The Actinoids",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 45,
+   "topic": "The Actinoids",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 46,
+   "topic": "The Actinoids",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 47,
+   "topic": "The Actinoids",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 48,
+   "topic": "Some Applications of d- and f-Block Elements",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 49,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 50,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 51,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 52,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 53,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 54,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 55,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 56,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,2612 @@
+[
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Coordinates",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "The 2-D Cartesian Coordinate System",
+  "confidence": 0.8,
+  "rationale": "The 2-D system extends the idea of locating a point by coordinates."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "The 2-D Cartesian Coordinate System",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Distance Between Two Points",
+  "confidence": 0.85,
+  "rationale": "Distance between points is computed from their Cartesian coordinates."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Algebraic Expressions and Polynomials",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Linear Polynomials",
+  "confidence": 0.85,
+  "rationale": "Linear polynomials are the degree-one case of polynomials."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Linear Polynomials",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Linear Relationships",
+  "confidence": 0.75,
+  "rationale": "A linear relationship y = ax + b is a linear polynomial in x."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Linear Relationships",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Visualising Linear Relationships",
+  "confidence": 0.8,
+  "rationale": "Graphing presupposes the linear relationship being graphed."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "The 2-D Cartesian Coordinate System",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Visualising Linear Relationships",
+  "confidence": 0.85,
+  "rationale": "Lines are plotted on the Cartesian plane."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Integers",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Rational Numbers",
+  "confidence": 0.8,
+  "rationale": "Rational numbers are defined as ratios of integers."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Rational Numbers",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Irrational Numbers",
+  "confidence": 0.85,
+  "rationale": "Irrational numbers are those that are not rational."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Irrational Numbers",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Real Numbers and Their Decimal Expansions",
+  "confidence": 0.85,
+  "rationale": "Real numbers combine rationals and irrationals, told apart by their decimal expansions."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Algebraic Identities",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Factorisation Using Identities",
+  "confidence": 0.85,
+  "rationale": "Factorising with identities reverses the identities themselves."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Factorisation Using Identities",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Simplifying Rational Expressions",
+  "confidence": 0.85,
+  "rationale": "Rational expressions are simplified by factorising numerator and denominator."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Perimeter of a Circle and the Number π",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Length of an Arc of a Circle",
+  "confidence": 0.85,
+  "rationale": "Arc length is a fraction of the circumference."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Area of a Circle",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Area of a Sector of a Circle",
+  "confidence": 0.9,
+  "rationale": "Sector area is a fraction of the circle's area."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Area of a Rectangle and a Parallelogram",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Area of a Triangle",
+  "confidence": 0.85,
+  "rationale": "Triangle area is derived as half a parallelogram."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Area of a Triangle",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Heron’s Formula and Brahmagupta’s Formula",
+  "confidence": 0.85,
+  "rationale": "Heron's formula is another expression for triangle area."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Sample Space and Events",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Tree Diagrams",
+  "confidence": 0.8,
+  "rationale": "Tree diagrams list the sample space of multi-stage experiments."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Theoretical Probability",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Tree Diagrams",
+  "confidence": 0.7,
+  "rationale": "Probabilities read off a tree use theoretical probability."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Sequences",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Explicit Rule for a Sequence",
+  "confidence": 0.8,
+  "rationale": "An explicit rule describes the terms of a sequence."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Sequences",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Recursive Rule for a Sequence",
+  "confidence": 0.8,
+  "rationale": "A recursive rule describes a sequence term by term."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Explicit Rule for a Sequence",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Arithmetic Progressions",
+  "confidence": 0.75,
+  "rationale": "APs are described by an explicit nth-term rule."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Linear Growth and Linear Decay",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Arithmetic Progressions",
+  "confidence": 0.7,
+  "rationale": "An AP is a linear pattern with constant difference."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Explicit Rule for a Sequence",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Geometric Progressions",
+  "confidence": 0.75,
+  "rationale": "GPs are described by an explicit nth-term rule."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Chords and the Angles They Subtend",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Angles Subtended by an Arc",
+  "confidence": 0.75,
+  "rationale": "Arc-angle results build on the chord-angle results."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Angles Subtended by an Arc",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Concyclic Points and Cyclic Quadrilaterals",
+  "confidence": 0.85,
+  "rationale": "Cyclic quadrilateral properties follow from angles subtended by arcs."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Midpoints and Perpendicular Bisectors of Chords",
+  "post_grade": 9,
+  "post_subject": "Mathematics",
+  "post_topic": "Distance of Chords from the Centre",
+  "confidence": 0.8,
+  "rationale": "Chord distance is measured along the perpendicular from the centre."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Irrational Numbers",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Revisiting Irrational Numbers",
+  "confidence": 0.9,
+  "rationale": "Class 10 proves irrationality of numbers met in Class 9."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "The Fundamental Theorem of Arithmetic",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Revisiting Irrational Numbers",
+  "confidence": 0.85,
+  "rationale": "The proofs that root 2 etc. are irrational use the FTA."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Real Numbers and Their Decimal Expansions",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Introduction to Real Numbers",
+  "confidence": 0.85,
+  "rationale": "Class 10 real numbers start from the Class 9 real-number system."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Algebraic Expressions and Polynomials",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Introduction to Polynomials",
+  "confidence": 0.9,
+  "rationale": "Degree, terms and zeroes of polynomials were introduced in Class 9."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Visualising Linear Relationships",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Geometrical Meaning of the Zeroes of a Polynomial",
+  "confidence": 0.75,
+  "rationale": "Zeroes are read as x-intercepts of graphs, first seen for lines."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Polynomials",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Relationship between Zeroes and Coefficients of a Polynomial",
+  "confidence": 0.8,
+  "rationale": "Needs the notion of a polynomial's zeroes and coefficients."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Linear Relationships",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Introduction to Pair of Linear Equations",
+  "confidence": 0.8,
+  "rationale": "A pair of linear equations is two linear relationships together."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Visualising Linear Relationships",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Graphical Method of Solution of a Pair of Linear Equations",
+  "confidence": 0.9,
+  "rationale": "The graphical method intersects two plotted lines."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Pair of Linear Equations",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Substitution Method",
+  "confidence": 0.8,
+  "rationale": "Substitution solves a pair of linear equations."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Pair of Linear Equations",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Elimination Method",
+  "confidence": 0.8,
+  "rationale": "Elimination solves a pair of linear equations."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Factorisation Using Identities",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Solution of a Quadratic Equation by Factorisation",
+  "confidence": 0.85,
+  "rationale": "Solving by factorisation needs factorising quadratics."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Quadratic Equations",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Solution of a Quadratic Equation by Factorisation",
+  "confidence": 0.8,
+  "rationale": "Needs the standard form of a quadratic equation."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Quadratic Equations",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Nature of Roots",
+  "confidence": 0.85,
+  "rationale": "The discriminant is read from the standard quadratic form."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Arithmetic Progressions",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Arithmetic Progressions",
+  "confidence": 0.9,
+  "rationale": "Class 10 APs extend the Class 9 introduction."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Arithmetic Progressions",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "nth Term of an AP",
+  "confidence": 0.85,
+  "rationale": "The nth-term formula uses first term and common difference."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "nth Term of an AP",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Sum of First n Terms of an AP",
+  "confidence": 0.75,
+  "rationale": "The sum formula uses the first and last (nth) terms."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Sum of the First n Natural Numbers",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Sum of First n Terms of an AP",
+  "confidence": 0.85,
+  "rationale": "Gauss's pairing trick for 1+...+n generalises to any AP."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Similar Figures",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Similarity of Triangles",
+  "confidence": 0.85,
+  "rationale": "Triangle similarity specialises similarity of figures."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Similarity of Triangles",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Criteria for Similarity of Triangles",
+  "confidence": 0.85,
+  "rationale": "Criteria test the similarity just defined."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "The 2-D Cartesian Coordinate System",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Introduction to Coordinate Geometry",
+  "confidence": 0.85,
+  "rationale": "Coordinate geometry works in the Cartesian plane."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Distance Between Two Points",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Distance Formula",
+  "confidence": 0.9,
+  "rationale": "The distance formula generalises Class 9 distance between points."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Coordinate Geometry",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Section Formula",
+  "confidence": 0.8,
+  "rationale": "Section formula is stated in coordinates."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Criteria for Similarity of Triangles",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Section Formula",
+  "confidence": 0.7,
+  "rationale": "The section formula is proved with similar triangles."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Similarity of Triangles",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Trigonometric Ratios",
+  "confidence": 0.8,
+  "rationale": "Trig ratios are well defined because similar right triangles have equal side ratios."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Ratios",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Trigonometric Ratios of Some Specific Angles",
+  "confidence": 0.9,
+  "rationale": "Specific values evaluate the ratios just defined."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Ratios",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Trigonometric Identities",
+  "confidence": 0.9,
+  "rationale": "Identities relate the trigonometric ratios."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Ratios",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Angles of Elevation and Depression",
+  "confidence": 0.8,
+  "rationale": "Elevation problems are solved with trig ratios."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Angles of Elevation and Depression",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Heights and Distances",
+  "confidence": 0.9,
+  "rationale": "Height problems are set up with angles of elevation/depression."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Ratios of Some Specific Angles",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Heights and Distances",
+  "confidence": 0.85,
+  "rationale": "Problems use the values at 30, 45 and 60 degrees."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Circle and Its Parts",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Introduction to Circles",
+  "confidence": 0.8,
+  "rationale": "Builds on circle vocabulary (centre, radius, chord)."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Circles",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Tangent to a Circle",
+  "confidence": 0.8,
+  "rationale": "A tangent is defined by its contact with a circle."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Tangent to a Circle",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Number of Tangents from a Point on a Circle",
+  "confidence": 0.9,
+  "rationale": "Counting tangents uses the tangent-radius property."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Circle and Its Parts",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Sector and Segment of a Circle",
+  "confidence": 0.8,
+  "rationale": "Sectors and segments are parts of a circle."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Area of a Sector of a Circle",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Area of a Sector and Length of an Arc",
+  "confidence": 0.9,
+  "rationale": "Revisits sector area from Class 9."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Length of an Arc of a Circle",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Area of a Sector and Length of an Arc",
+  "confidence": 0.85,
+  "rationale": "Revisits arc length from Class 9."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Area of a Sector and Length of an Arc",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Area of a Segment of a Circle",
+  "confidence": 0.9,
+  "rationale": "Segment area = sector area minus triangle area."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Area of a Triangle",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Area of a Segment of a Circle",
+  "confidence": 0.75,
+  "rationale": "The triangle part of the sector must be subtracted."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Area of a Circle",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Introduction to Surface Areas and Volumes",
+  "confidence": 0.7,
+  "rationale": "Surface areas of cylinders, cones and spheres use circle area."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Surface Areas and Volumes",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Surface Area of a Combination of Solids",
+  "confidence": 0.8,
+  "rationale": "Needs surface areas of the basic solids."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Surface Areas and Volumes",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Volume of a Combination of Solids",
+  "confidence": 0.8,
+  "rationale": "Needs volumes of the basic solids."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Statistics",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Mean of Grouped Data",
+  "confidence": 0.8,
+  "rationale": "Needs grouped frequency distributions."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Statistics",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Mode of Grouped Data",
+  "confidence": 0.75,
+  "rationale": "Needs grouped frequency distributions."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Statistics",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Median of Grouped Data",
+  "confidence": 0.75,
+  "rationale": "Needs grouped and cumulative frequency distributions."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Sample Space and Events",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Equally Likely Outcomes",
+  "confidence": 0.8,
+  "rationale": "Equally likely outcomes are elements of a sample space."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Equally Likely Outcomes",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Theoretical Probability",
+  "confidence": 0.85,
+  "rationale": "Classical probability assumes equally likely outcomes."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Theoretical Probability",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Theoretical Probability",
+  "confidence": 0.9,
+  "rationale": "Extends theoretical probability from Class 9."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Theoretical Probability",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Impossible, Sure and Complementary Events",
+  "confidence": 0.85,
+  "rationale": "P = 0, 1 and 1 - P(E) follow from the classical definition."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Theoretical Probability",
+  "post_grade": 10,
+  "post_subject": "Mathematics",
+  "post_topic": "Geometric Probability",
+  "confidence": 0.8,
+  "rationale": "Geometric probability extends the ratio of favourable to total."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Sets and Their Representations",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "The Empty Set",
+  "confidence": 0.75,
+  "rationale": "The empty set is a set with no elements."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Sets and Their Representations",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Finite and Infinite Sets",
+  "confidence": 0.75,
+  "rationale": "Classifies sets by number of elements."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Sets and Their Representations",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Equal Sets",
+  "confidence": 0.75,
+  "rationale": "Equality compares the elements of two sets."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Sets and Their Representations",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Subsets",
+  "confidence": 0.8,
+  "rationale": "Subset compares membership of elements."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Subsets",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Universal Set",
+  "confidence": 0.8,
+  "rationale": "All sets under study are subsets of the universal set."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Universal Set",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Venn Diagrams",
+  "confidence": 0.8,
+  "rationale": "Venn diagrams draw sets inside the universal rectangle."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Venn Diagrams",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Operations on Sets",
+  "confidence": 0.7,
+  "rationale": "Operations are illustrated with Venn diagrams."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Universal Set",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Complement of a Set",
+  "confidence": 0.9,
+  "rationale": "The complement is taken relative to the universal set."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Sets and Their Representations",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Cartesian Products of Sets",
+  "confidence": 0.85,
+  "rationale": "Cartesian product is an operation on sets."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "The 2-D Cartesian Coordinate System",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Cartesian Products of Sets",
+  "confidence": 0.7,
+  "rationale": "R x R is the coordinate plane of ordered pairs."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Cartesian Products of Sets",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Relations",
+  "confidence": 0.95,
+  "rationale": "A relation is a subset of a Cartesian product."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Relations",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Functions",
+  "confidence": 0.9,
+  "rationale": "A function is a special kind of relation."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Functions",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Some Functions and Their Graphs",
+  "confidence": 0.9,
+  "rationale": "Graphs plot specific functions."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Visualising Linear Relationships",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Some Functions and Their Graphs",
+  "confidence": 0.75,
+  "rationale": "Graphing linear functions was met in Class 9."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Functions",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Algebra of Real Functions",
+  "confidence": 0.9,
+  "rationale": "Sums and products are defined for functions."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Angles",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Radian Measure",
+  "confidence": 0.9,
+  "rationale": "Radian is a unit of angle measure."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Length of an Arc of a Circle",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Radian Measure",
+  "confidence": 0.85,
+  "rationale": "Radian measure is defined by arc length over radius."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Ratios",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Trigonometric Functions",
+  "confidence": 0.9,
+  "rationale": "Trig functions extend the right-triangle ratios to all angles."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Radian Measure",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Trigonometric Functions",
+  "confidence": 0.8,
+  "rationale": "Trig functions are defined for real numbers in radians."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Functions",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Domain and Range of Trigonometric Functions",
+  "confidence": 0.9,
+  "rationale": "Domain/range are properties of the trig functions."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Functions",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Domain and Range of Trigonometric Functions",
+  "confidence": 0.8,
+  "rationale": "Needs the general notion of domain and range."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Functions",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Trigonometric Functions of Sum and Difference of Two Angles",
+  "confidence": 0.9,
+  "rationale": "Compound-angle formulae relate trig functions."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Identities",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Trigonometric Functions of Sum and Difference of Two Angles",
+  "confidence": 0.75,
+  "rationale": "Manipulations rely on the basic identities."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Distance Formula",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Trigonometric Functions of Sum and Difference of Two Angles",
+  "confidence": 0.65,
+  "rationale": "The cos(x+y) proof equates distances on the unit circle."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Nature of Roots",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Complex Numbers",
+  "confidence": 0.85,
+  "rationale": "Complex numbers answer quadratics with negative discriminant."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Real Numbers and Their Decimal Expansions",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Complex Numbers",
+  "confidence": 0.75,
+  "rationale": "Complex numbers extend the real number system."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Complex Numbers",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Algebra of Complex Numbers",
+  "confidence": 0.9,
+  "rationale": "Operations are defined on complex numbers."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Algebra of Complex Numbers",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "The Modulus and the Conjugate of a Complex Number",
+  "confidence": 0.85,
+  "rationale": "Modulus and conjugate properties use complex arithmetic."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "The Modulus and the Conjugate of a Complex Number",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Argand Plane and Polar Representation",
+  "confidence": 0.85,
+  "rationale": "The modulus is the radius in polar form."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Functions",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Argand Plane and Polar Representation",
+  "confidence": 0.85,
+  "rationale": "Polar form uses cos and sin of the argument."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "The 2-D Cartesian Coordinate System",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Argand Plane and Polar Representation",
+  "confidence": 0.7,
+  "rationale": "The Argand plane is the Cartesian plane for complex numbers."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Inequalities",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Algebraic Solutions of Linear Inequalities in One Variable and Their Graphical Representation",
+  "confidence": 0.9,
+  "rationale": "Solving needs the definition and rules of inequalities."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Linear Polynomials",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Algebraic Solutions of Linear Inequalities in One Variable and Their Graphical Representation",
+  "confidence": 0.7,
+  "rationale": "The inequalities solved are linear expressions in one variable."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Tree Diagrams",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Fundamental Principle of Counting",
+  "confidence": 0.7,
+  "rationale": "Tree diagrams show the multiplication principle of counting."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Fundamental Principle of Counting",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Permutations",
+  "confidence": 0.95,
+  "rationale": "Permutation counts are derived from the multiplication principle."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Permutations",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Factorial Notation",
+  "confidence": 0.7,
+  "rationale": "Factorial notation expresses the permutation count compactly."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Factorial Notation",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Permutations When All the Objects Are Not Distinct",
+  "confidence": 0.85,
+  "rationale": "The formula n!/(p!q!) is written with factorials."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Permutations",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Combinations",
+  "confidence": 0.9,
+  "rationale": "nCr is derived from nPr by dividing out orderings."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Combinations",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Binomial Theorem for Positive Integral Indices",
+  "confidence": 0.9,
+  "rationale": "Binomial coefficients are the nCr values."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "More Identities",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Binomial Theorem for Positive Integral Indices",
+  "confidence": 0.75,
+  "rationale": "Generalises the (a+b)^2 and (a+b)^3 identities."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Binomial Theorem for Positive Integral Indices",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Binomial Theorem for Any Positive Integer n",
+  "confidence": 0.85,
+  "rationale": "The general statement extends the pattern seen for small n."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Binomial Theorem for Any Positive Integer n",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Some Special Cases",
+  "confidence": 0.85,
+  "rationale": "Special cases substitute into the general binomial theorem."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Explicit Rule for a Sequence",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Sequences",
+  "confidence": 0.8,
+  "rationale": "Class 11 sequences are given by a general term a_n, the Class 9 explicit rule."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Recursive Rule for a Sequence",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Sequences",
+  "confidence": 0.7,
+  "rationale": "Class 11 includes recursively defined sequences such as Fibonacci."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Sequences",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Series",
+  "confidence": 0.9,
+  "rationale": "A series is the sum of a sequence's terms."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Sum of First n Terms of an AP",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Series",
+  "confidence": 0.7,
+  "rationale": "Summing an AP is the first example of a series."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Geometric Progressions",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Geometric Progression",
+  "confidence": 0.9,
+  "rationale": "Class 11 GP extends the Class 9 introduction."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Series",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Geometric Progression",
+  "confidence": 0.75,
+  "rationale": "The sum of n terms of a GP is a series."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Geometric Progression",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Geometric Mean",
+  "confidence": 0.9,
+  "rationale": "The GM is defined via a three-term GP."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Geometric Mean",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Relationship Between A.M. and G.M.",
+  "confidence": 0.9,
+  "rationale": "Compares the GM with the AM."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Distance Formula",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Introduction to Coordinate Geometry",
+  "confidence": 0.8,
+  "rationale": "Revises the distance formula."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Section Formula",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Introduction to Coordinate Geometry",
+  "confidence": 0.8,
+  "rationale": "Revises the section formula."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Coordinate Geometry",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Slope of a Line",
+  "confidence": 0.85,
+  "rationale": "Slope is computed from coordinates of two points."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Ratios",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Slope of a Line",
+  "confidence": 0.8,
+  "rationale": "Slope is the tangent of the inclination."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Visualising Linear Relationships",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Slope of a Line",
+  "confidence": 0.75,
+  "rationale": "Class 9 already reads a in y = ax + b as the slope."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Slope of a Line",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Angle Between Two Lines",
+  "confidence": 0.9,
+  "rationale": "The angle formula uses the two slopes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Functions of Sum and Difference of Two Angles",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Angle Between Two Lines",
+  "confidence": 0.8,
+  "rationale": "Derivation uses tan(A - B)."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Slope of a Line",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Various Forms of the Equation of a Line",
+  "confidence": 0.9,
+  "rationale": "Point-slope and slope-intercept forms need slope."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Various Forms of the Equation of a Line",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Distance of a Point From a Line",
+  "confidence": 0.9,
+  "rationale": "Needs the general equation of a line."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Sections of a Cone",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Circle",
+  "confidence": 0.7,
+  "rationale": "The circle is introduced as a conic section."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Distance Formula",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Circle",
+  "confidence": 0.85,
+  "rationale": "The circle's equation is the distance from the centre."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Sections of a Cone",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Parabola",
+  "confidence": 0.75,
+  "rationale": "The parabola is introduced as a conic section."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Distance of a Point From a Line",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Parabola",
+  "confidence": 0.8,
+  "rationale": "Defined by equal distances from a focus and a directrix line."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Sections of a Cone",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Ellipse",
+  "confidence": 0.75,
+  "rationale": "The ellipse is introduced as a conic section."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Distance Formula",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Ellipse",
+  "confidence": 0.8,
+  "rationale": "Defined by the sum of distances from two foci."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Ellipse",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Hyperbola",
+  "confidence": 0.7,
+  "rationale": "Hyperbola mirrors the ellipse's foci, axes and eccentricity treatment."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "The 2-D Cartesian Coordinate System",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Coordinate Axes and Coordinate Planes in Three Dimensional Space",
+  "confidence": 0.85,
+  "rationale": "3-D axes extend the 2-D axes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Coordinate Axes and Coordinate Planes in Three Dimensional Space",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Coordinates of a Point in Space",
+  "confidence": 0.9,
+  "rationale": "Coordinates are measured from the coordinate planes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Coordinates of a Point in Space",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Distance between Two Points",
+  "confidence": 0.85,
+  "rationale": "Distance is computed from 3-D coordinates."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Distance Formula",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Distance between Two Points",
+  "confidence": 0.85,
+  "rationale": "The 3-D distance formula extends the 2-D one."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Slope of a Line",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Intuitive Idea of Derivatives",
+  "confidence": 0.75,
+  "rationale": "The derivative is the slope of the tangent."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Functions",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Intuitive Idea of Derivatives",
+  "confidence": 0.8,
+  "rationale": "Rate of change is of a function."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Some Functions and Their Graphs",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Limits",
+  "confidence": 0.8,
+  "rationale": "Limits are read from the behaviour of function graphs."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Limits",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Algebra of Limits",
+  "confidence": 0.9,
+  "rationale": "Rules for combining limits."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Algebra of Limits",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Limits of Trigonometric Functions",
+  "confidence": 0.85,
+  "rationale": "Trig limits are evaluated with limit rules."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Functions",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Limits of Trigonometric Functions",
+  "confidence": 0.85,
+  "rationale": "Needs the trigonometric functions themselves."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Area of a Sector of a Circle",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Limits of Trigonometric Functions",
+  "confidence": 0.65,
+  "rationale": "The sin x / x limit is proved by comparing triangle and sector areas."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Limits",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Derivatives",
+  "confidence": 0.95,
+  "rationale": "The derivative is defined as a limit."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Intuitive Idea of Derivatives",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Derivatives",
+  "confidence": 0.8,
+  "rationale": "Formalises the intuitive rate-of-change idea."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Derivatives",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Algebra of Derivative of Functions",
+  "confidence": 0.9,
+  "rationale": "Sum, product and quotient rules for derivatives."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Algebra of Limits",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Algebra of Derivative of Functions",
+  "confidence": 0.8,
+  "rationale": "Derivative rules are proved from limit rules."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Algebra of Derivative of Functions",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Derivative of Polynomials and Trigonometric Functions",
+  "confidence": 0.85,
+  "rationale": "Polynomial derivatives use the sum rule."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Limits of Trigonometric Functions",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Derivative of Polynomials and Trigonometric Functions",
+  "confidence": 0.85,
+  "rationale": "Derivative of sin x uses the standard trig limits."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Mean of Grouped Data",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Measures of Dispersion",
+  "confidence": 0.75,
+  "rationale": "Dispersion measures spread about a central value."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Measures of Dispersion",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Range",
+  "confidence": 0.8,
+  "rationale": "Range is the simplest measure of dispersion."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Measures of Dispersion",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Mean Deviation",
+  "confidence": 0.8,
+  "rationale": "Mean deviation is a measure of dispersion."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Median of Grouped Data",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Mean Deviation",
+  "confidence": 0.8,
+  "rationale": "Mean deviation is taken about the mean or median."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Mean Deviation",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Variance and Standard Deviation",
+  "confidence": 0.8,
+  "rationale": "Variance squares deviations to fix mean deviation's shortcomings."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Impossible, Sure and Complementary Events",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Events",
+  "confidence": 0.8,
+  "rationale": "Types of events extend impossible, sure and complementary events."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Events",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Algebra of Events",
+  "confidence": 0.9,
+  "rationale": "Operations combine events."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Operations on Sets",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Algebra of Events",
+  "confidence": 0.85,
+  "rationale": "Event operations are set union, intersection and difference."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Algebra of Events",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Mutually Exclusive and Exhaustive Events",
+  "confidence": 0.85,
+  "rationale": "Defined via intersections and unions of events."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Mutually Exclusive and Exhaustive Events",
+  "post_grade": 11,
+  "post_subject": "Mathematics",
+  "post_topic": "Axiomatic Approach to Probability",
+  "confidence": 0.85,
+  "rationale": "The addition axiom is stated for mutually exclusive events."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Relations",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Types of Relations",
+  "confidence": 0.9,
+  "rationale": "Classifies relations defined in Class 11."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Types of Functions",
+  "confidence": 0.9,
+  "rationale": "Classifies functions as one-one/onto."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Types of Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Composition of Functions and Invertible Function",
+  "confidence": 0.9,
+  "rationale": "Invertibility requires bijective functions."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Algebra of Real Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Composition of Functions and Invertible Function",
+  "confidence": 0.7,
+  "rationale": "Composition is a further way of combining functions."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Composition of Functions and Invertible Function",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Basic Concepts of Inverse Trigonometric Functions",
+  "confidence": 0.9,
+  "rationale": "Inverse trig functions are inverses of restricted trig functions."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Domain and Range of Trigonometric Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Basic Concepts of Inverse Trigonometric Functions",
+  "confidence": 0.9,
+  "rationale": "Domains are restricted to make trig functions bijective."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Basic Concepts of Inverse Trigonometric Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Properties of Inverse Trigonometric Functions",
+  "confidence": 0.9,
+  "rationale": "Properties are of the inverse functions just defined."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Functions of Sum and Difference of Two Angles",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Properties of Inverse Trigonometric Functions",
+  "confidence": 0.8,
+  "rationale": "Proofs use compound-angle formulae."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Matrix and Order of a Matrix",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Types of Matrices",
+  "confidence": 0.85,
+  "rationale": "Types are classified by order and entries."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Matrix and Order of a Matrix",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Operations on Matrices",
+  "confidence": 0.85,
+  "rationale": "Addition requires matrices of the same order."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Operations on Matrices",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Multiplication of Matrices",
+  "confidence": 0.85,
+  "rationale": "Matrix multiplication follows addition and scalar multiples."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Operations on Matrices",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Transpose of a Matrix",
+  "confidence": 0.8,
+  "rationale": "Transpose properties involve sums and scalar multiples."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Transpose of a Matrix",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Symmetric and Skew Symmetric Matrices",
+  "confidence": 0.95,
+  "rationale": "Defined by A' = A and A' = -A."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Multiplication of Matrices",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Invertible Matrices",
+  "confidence": 0.9,
+  "rationale": "An inverse satisfies AB = BA = I."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Types of Matrices",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Invertible Matrices",
+  "confidence": 0.75,
+  "rationale": "Needs the identity and square matrices."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Types of Matrices",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Determinant",
+  "confidence": 0.75,
+  "rationale": "Determinants are defined for square matrices."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Determinant",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Area of a Triangle",
+  "confidence": 0.9,
+  "rationale": "Area is written as a determinant."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Coordinate Geometry",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Area of a Triangle",
+  "confidence": 0.8,
+  "rationale": "Uses the coordinate formula for triangle area."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Determinant",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Minors and Cofactors",
+  "confidence": 0.9,
+  "rationale": "Minors are determinants of submatrices."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Minors and Cofactors",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Adjoint and Inverse of a Matrix",
+  "confidence": 0.9,
+  "rationale": "The adjoint is the transpose of the cofactor matrix."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Invertible Matrices",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Adjoint and Inverse of a Matrix",
+  "confidence": 0.85,
+  "rationale": "Computes the inverse defined earlier."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Adjoint and Inverse of a Matrix",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Applications of Determinants and Matrices",
+  "confidence": 0.9,
+  "rationale": "Solves AX = B as X = A^-1 B."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Pair of Linear Equations",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Applications of Determinants and Matrices",
+  "confidence": 0.75,
+  "rationale": "Consistency of linear systems extends pairs of linear equations."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Algebra of Limits",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Continuity",
+  "confidence": 0.85,
+  "rationale": "Continuity is defined by limits, and its algebra by limit rules."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Continuity",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Differentiability",
+  "confidence": 0.85,
+  "rationale": "Differentiable implies continuous."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Derivatives",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Differentiability",
+  "confidence": 0.9,
+  "rationale": "Differentiability is existence of the derivative."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Differentiability",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Derivatives of Composite Functions",
+  "confidence": 0.75,
+  "rationale": "The chain rule applies to differentiable functions."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Composition of Functions and Invertible Function",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Derivatives of Composite Functions",
+  "confidence": 0.85,
+  "rationale": "The chain rule differentiates compositions."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Derivative of Polynomials and Trigonometric Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Derivatives of Composite Functions",
+  "confidence": 0.75,
+  "rationale": "Chain-rule examples use known basic derivatives."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Derivatives of Composite Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Derivatives of Implicit Functions",
+  "confidence": 0.9,
+  "rationale": "Implicit differentiation applies the chain rule to y(x)."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Derivatives of Implicit Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Derivatives of Inverse Trigonometric Functions",
+  "confidence": 0.8,
+  "rationale": "Derived by implicit differentiation of sin y = x."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Basic Concepts of Inverse Trigonometric Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Derivatives of Inverse Trigonometric Functions",
+  "confidence": 0.85,
+  "rationale": "Needs the inverse trig functions and their domains."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Composition of Functions and Invertible Function",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Exponential and Logarithmic Functions",
+  "confidence": 0.75,
+  "rationale": "log is defined as the inverse of the exponential."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Differentiability",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Exponential and Logarithmic Functions",
+  "confidence": 0.7,
+  "rationale": "The section derives derivatives of e^x and log x."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Exponential and Logarithmic Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Logarithmic Differentiation",
+  "confidence": 0.9,
+  "rationale": "Takes logs before differentiating."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Derivatives of Composite Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Logarithmic Differentiation",
+  "confidence": 0.8,
+  "rationale": "d/dx log y = y'/y is the chain rule."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Derivatives of Composite Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Derivatives of Functions in Parametric Forms",
+  "confidence": 0.85,
+  "rationale": "dy/dx = (dy/dt)/(dx/dt) follows from the chain rule."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Differentiability",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Second Order Derivative",
+  "confidence": 0.8,
+  "rationale": "The second derivative differentiates the derivative."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Derivatives of Composite Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Rate of Change of Quantities",
+  "confidence": 0.8,
+  "rationale": "Related rates use the chain rule."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Differentiability",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Increasing and Decreasing Functions",
+  "confidence": 0.8,
+  "rationale": "The sign of f' decides monotonicity."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Derivative of Polynomials and Trigonometric Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Increasing and Decreasing Functions",
+  "confidence": 0.8,
+  "rationale": "Examples need derivatives of polynomials and trig functions."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Increasing and Decreasing Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Maxima and Minima",
+  "confidence": 0.9,
+  "rationale": "The first-derivative test uses change from increasing to decreasing."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Second Order Derivative",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Maxima and Minima",
+  "confidence": 0.9,
+  "rationale": "The second-derivative test."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Maxima and Minima",
+  "post_grade": 12,
+  "post_subject": "Mathematics_1",
+  "post_topic": "Maximum and Minimum Values of a Function in a Closed Interval",
+  "confidence": 0.9,
+  "rationale": "Absolute extrema compare local extrema with endpoints."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Exponential and Logarithmic Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Integration as an Inverse Process of Differentiation",
+  "confidence": 0.75,
+  "rationale": "Standard integrals include e^x and 1/x."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Derivatives of Inverse Trigonometric Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Integration as an Inverse Process of Differentiation",
+  "confidence": 0.75,
+  "rationale": "Standard integrals giving sin^-1 x and tan^-1 x reverse these derivatives."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Integration as an Inverse Process of Differentiation",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Integration by Substitution",
+  "confidence": 0.9,
+  "rationale": "Substitution transforms to known antiderivatives."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Derivatives of Composite Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Integration by Substitution",
+  "confidence": 0.9,
+  "rationale": "Substitution is the chain rule in reverse."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Integration as an Inverse Process of Differentiation",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Integration Using Trigonometric Identities",
+  "confidence": 0.85,
+  "rationale": "Reduces integrands to standard forms."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Functions of Sum and Difference of Two Angles",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Integration Using Trigonometric Identities",
+  "confidence": 0.85,
+  "rationale": "Uses product-to-sum and double-angle identities."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Integration by Substitution",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Integrals of Some Particular Functions",
+  "confidence": 0.85,
+  "rationale": "Standard forms are derived by substitution."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Integrals of Some Particular Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Integration by Partial Fractions",
+  "confidence": 0.75,
+  "rationale": "Partial fractions reduce to standard log/tan^-1 forms."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Simplifying Rational Expressions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Integration by Partial Fractions",
+  "confidence": 0.7,
+  "rationale": "Decomposes rational expressions."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Integration as an Inverse Process of Differentiation",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Integration by Parts",
+  "confidence": 0.85,
+  "rationale": "Needs antiderivatives."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Algebra of Derivative of Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Integration by Parts",
+  "confidence": 0.85,
+  "rationale": "Integration by parts reverses the product rule."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Integration as an Inverse Process of Differentiation",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Fundamental Theorem of Calculus",
+  "confidence": 0.9,
+  "rationale": "Evaluates definite integrals via antiderivatives."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Fundamental Theorem of Calculus",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Evaluation of Definite Integrals by Substitution",
+  "confidence": 0.9,
+  "rationale": "Definite integrals are evaluated by FTC."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Integration by Substitution",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Evaluation of Definite Integrals by Substitution",
+  "confidence": 0.9,
+  "rationale": "Applies substitution with changed limits."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Evaluation of Definite Integrals by Substitution",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Some Properties of Definite Integrals",
+  "confidence": 0.8,
+  "rationale": "Properties are proved by substitution in definite integrals."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Fundamental Theorem of Calculus",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Area under Simple Curves",
+  "confidence": 0.9,
+  "rationale": "Areas are computed as definite integrals."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Integrals of Some Particular Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Area under Simple Curves",
+  "confidence": 0.75,
+  "rationale": "Areas of circles and ellipses need the integral of sqrt(a^2 - x^2)."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Ellipse",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Area under Simple Curves",
+  "confidence": 0.65,
+  "rationale": "Examples find areas bounded by ellipses and parabolas."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Second Order Derivative",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Basic Concepts of Differential Equations",
+  "confidence": 0.8,
+  "rationale": "Order and degree refer to highest derivatives."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Basic Concepts of Differential Equations",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "General and Particular Solutions of a Differential Equation",
+  "confidence": 0.9,
+  "rationale": "Solutions of the equations just defined."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Integration as an Inverse Process of Differentiation",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "General and Particular Solutions of a Differential Equation",
+  "confidence": 0.8,
+  "rationale": "The arbitrary constant parallels the constant of integration."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "General and Particular Solutions of a Differential Equation",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Differential Equations with Variables Separable",
+  "confidence": 0.85,
+  "rationale": "Finds general/particular solutions by separation."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Integration by Substitution",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Differential Equations with Variables Separable",
+  "confidence": 0.7,
+  "rationale": "Separated sides are integrated, often by substitution."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Differential Equations with Variables Separable",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Homogeneous Differential Equations",
+  "confidence": 0.9,
+  "rationale": "y = vx reduces a homogeneous equation to separable form."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "General and Particular Solutions of a Differential Equation",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Linear Differential Equations",
+  "confidence": 0.8,
+  "rationale": "Finds solutions of first-order linear equations."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Integration by Parts",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Linear Differential Equations",
+  "confidence": 0.75,
+  "rationale": "Integrating Q times the integrating factor often needs parts."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Coordinates of a Point in Space",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Some Basic Concepts of Vectors",
+  "confidence": 0.75,
+  "rationale": "Position vectors are drawn to points in 3-D space."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Some Basic Concepts of Vectors",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Types of Vectors",
+  "confidence": 0.85,
+  "rationale": "Classifies vectors by magnitude and direction."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Types of Vectors",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Addition of Vectors",
+  "confidence": 0.8,
+  "rationale": "The triangle law uses equal (free) vectors."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Addition of Vectors",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Multiplication of a Vector by a Scalar",
+  "confidence": 0.8,
+  "rationale": "Component form xi + yj + zk combines scalar multiples and addition."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Multiplication of a Vector by a Scalar",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Section Formula",
+  "confidence": 0.85,
+  "rationale": "The vector section formula combines scaled position vectors."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Section Formula",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Section Formula",
+  "confidence": 0.85,
+  "rationale": "Vector form of the coordinate section formula."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Multiplication of a Vector by a Scalar",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Scalar (or Dot) Product of Two Vectors",
+  "confidence": 0.8,
+  "rationale": "Dot product is computed from components."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Functions",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Scalar (or Dot) Product of Two Vectors",
+  "confidence": 0.7,
+  "rationale": "Uses cos of angles from 0 to pi."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Scalar (or Dot) Product of Two Vectors",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Vector (or Cross) Product of Two Vectors",
+  "confidence": 0.75,
+  "rationale": "Cross product is developed after and contrasted with the dot product."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Determinant",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Vector (or Cross) Product of Two Vectors",
+  "confidence": 0.8,
+  "rationale": "Component form is a 3x3 determinant."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Some Basic Concepts of Vectors",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Direction Cosines and Direction Ratios of a Line",
+  "confidence": 0.85,
+  "rationale": "Direction cosines were introduced for vectors."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Direction Cosines and Direction Ratios of a Line",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Equation of a Line in Space",
+  "confidence": 0.9,
+  "rationale": "Line equations use direction ratios."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Multiplication of a Vector by a Scalar",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Equation of a Line in Space",
+  "confidence": 0.8,
+  "rationale": "Vector form r = a + lambda b."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Various Forms of the Equation of a Line",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Equation of a Line in Space",
+  "confidence": 0.7,
+  "rationale": "Extends point-direction equations of a line to 3-D."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Equation of a Line in Space",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Angle between Two Lines",
+  "confidence": 0.85,
+  "rationale": "Angle is between the lines' direction vectors."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Scalar (or Dot) Product of Two Vectors",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Angle between Two Lines",
+  "confidence": 0.85,
+  "rationale": "cos theta comes from the dot product."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Equation of a Line in Space",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Shortest Distance between Two Lines",
+  "confidence": 0.85,
+  "rationale": "Needs the lines in vector form."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Vector (or Cross) Product of Two Vectors",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Shortest Distance between Two Lines",
+  "confidence": 0.9,
+  "rationale": "The common perpendicular is b1 x b2."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Algebraic Solutions of Linear Inequalities in One Variable and Their Graphical Representation",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Linear Programming Problem and its Mathematical Formulation",
+  "confidence": 0.8,
+  "rationale": "Constraints are linear inequalities."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Linear Programming Problem and its Mathematical Formulation",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Graphical Method of Solving Linear Programming Problems",
+  "confidence": 0.9,
+  "rationale": "Solves the formulated LPP."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Graphical Method of Solution of a Pair of Linear Equations",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Graphical Method of Solving Linear Programming Problems",
+  "confidence": 0.8,
+  "rationale": "Corner points are intersections of boundary lines."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Axiomatic Approach to Probability",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Conditional Probability",
+  "confidence": 0.9,
+  "rationale": "Conditional probability is built on the probability axioms."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Conditional Probability",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Multiplication Theorem on Probability",
+  "confidence": 0.95,
+  "rationale": "P(A and B) = P(A) P(B|A)."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Multiplication Theorem on Probability",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Independent Events",
+  "confidence": 0.85,
+  "rationale": "Independence is P(A and B) = P(A) P(B)."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Multiplication Theorem on Probability",
+  "post_grade": 12,
+  "post_subject": "Mathematics_2",
+  "post_topic": "Bayes' Theorem",
+  "confidence": 0.85,
+  "rationale": "Bayes' theorem uses total probability built on the multiplication rule."
+ }
+]

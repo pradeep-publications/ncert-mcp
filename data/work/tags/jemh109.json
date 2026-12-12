@@ -1,0 +1,84 @@
+{
+ "source_file": "jemh109.pdf",
+ "chapter_title": "Some Applications of Trigonometry",
+ "topics": [
+  "Angles of Elevation and Depression",
+  "Heights and Distances",
+  "Exercises",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Angles of Elevation and Depression",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Angles of Elevation and Depression",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Heights and Distances",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Heights and Distances",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Heights and Distances",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Heights and Distances",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Heights and Distances",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 7,
+   "topic": "Heights and Distances",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 8,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 11,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

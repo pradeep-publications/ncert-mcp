@@ -1,0 +1,233 @@
+{
+ "source_file": "jesc104.pdf",
+ "chapter_title": "Carbon and its Compounds",
+ "topics": [
+  "Bonding in Carbon – The Covalent Bond",
+  "Versatile Nature of Carbon",
+  "Chains, Branches and Rings",
+  "Functional Groups and Homologous Series",
+  "Nomenclature of Carbon Compounds",
+  "Chemical Properties of Carbon Compounds",
+  "Ethanol and Ethanoic Acid",
+  "Soaps and Detergents",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Bonding in Carbon – The Covalent Bond",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Bonding in Carbon – The Covalent Bond",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Bonding in Carbon – The Covalent Bond",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Bonding in Carbon – The Covalent Bond",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Bonding in Carbon – The Covalent Bond",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Bonding in Carbon – The Covalent Bond",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Bonding in Carbon – The Covalent Bond",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Bonding in Carbon – The Covalent Bond",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Versatile Nature of Carbon",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Versatile Nature of Carbon",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Versatile Nature of Carbon",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Versatile Nature of Carbon",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Chains, Branches and Rings",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Chains, Branches and Rings",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Functional Groups and Homologous Series",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Functional Groups and Homologous Series",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Nomenclature of Carbon Compounds",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Nomenclature of Carbon Compounds",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Chemical Properties of Carbon Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Chemical Properties of Carbon Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Chemical Properties of Carbon Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Chemical Properties of Carbon Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Chemical Properties of Carbon Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Chemical Properties of Carbon Compounds",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Ethanol and Ethanoic Acid",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 25,
+   "topic": "Ethanol and Ethanoic Acid",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Ethanol and Ethanoic Acid",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Ethanol and Ethanoic Acid",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 28,
+   "topic": "Ethanol and Ethanoic Acid",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 29,
+   "topic": "Soaps and Detergents",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Soaps and Detergents",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 31,
+   "topic": "Soaps and Detergents",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 32,
+   "topic": "Soaps and Detergents",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 33,
+   "topic": "Soaps and Detergents",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 34,
+   "topic": "Soaps and Detergents",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 35,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  }
+ ]
+}

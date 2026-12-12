@@ -1,0 +1,73 @@
+{
+ "source_file": "jemh104.pdf",
+ "chapter_title": "Quadratic Equations",
+ "topics": [
+  "Introduction to Quadratic Equations",
+  "Quadratic Equations",
+  "Solution of a Quadratic Equation by Factorisation",
+  "Nature of Roots",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Introduction to Quadratic Equations",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Introduction to Quadratic Equations",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Quadratic Equations",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Quadratic Equations",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Solution of a Quadratic Equation by Factorisation",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Solution of a Quadratic Equation by Factorisation",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Solution of a Quadratic Equation by Factorisation",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Nature of Roots",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Nature of Roots",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Summary",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  }
+ ]
+}

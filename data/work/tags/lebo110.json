@@ -1,0 +1,134 @@
+{
+ "source_file": "lebo110.pdf",
+ "chapter_title": "Biotechnology and its Applications",
+ "topics": [
+  "Biotechnological Applications in Agriculture",
+  "Biotechnological Applications in Medicine",
+  "Transgenic Animals",
+  "Ethical Issues",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Biotechnological Applications in Agriculture",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Biotechnological Applications in Agriculture",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Biotechnological Applications in Agriculture",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 3,
+   "topic": "Biotechnological Applications in Agriculture",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Biotechnological Applications in Agriculture",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Biotechnological Applications in Agriculture",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Biotechnological Applications in Agriculture",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Biotechnological Applications in Medicine",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Biotechnological Applications in Medicine",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Biotechnological Applications in Medicine",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Biotechnological Applications in Medicine",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Biotechnological Applications in Medicine",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Transgenic Animals",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Transgenic Animals",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Ethical Issues",
+   "bloom_level": "evaluate",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Ethical Issues",
+   "bloom_level": "evaluate",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Ethical Issues",
+   "bloom_level": "evaluate",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 19,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  }
+ ]
+}

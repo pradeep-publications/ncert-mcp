@@ -1,0 +1,4162 @@
+[
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Introduction to Coordinates",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Describing Position",
+  "confidence": 0.65,
+  "rationale": "Position is a coordinate measured from a chosen origin."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Describing Position",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Distance and Displacement",
+  "confidence": 0.85,
+  "rationale": "Distance and displacement are measured from a chosen reference position."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Distance and Displacement",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Average Speed and Average Velocity",
+  "confidence": 0.9,
+  "rationale": "Average speed uses distance and average velocity uses displacement."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Average Speed and Average Velocity",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Average Acceleration",
+  "confidence": 0.9,
+  "rationale": "Acceleration is the rate of change of velocity."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Average Speed and Average Velocity",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Position-Time Graphs",
+  "confidence": 0.85,
+  "rationale": "The slope of a position-time graph gives velocity."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Visualising Linear Relationships",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Position-Time Graphs",
+  "confidence": 0.65,
+  "rationale": "Reading a straight-line graph and its slope comes from graphing linear relationships."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Average Acceleration",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Velocity-Time Graphs",
+  "confidence": 0.85,
+  "rationale": "The slope of a velocity-time graph is acceleration."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Position-Time Graphs",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Velocity-Time Graphs",
+  "confidence": 0.7,
+  "rationale": "Velocity-time graphs extend the graphical description begun with position-time graphs."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Velocity-Time Graphs",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Kinematic Equations of Motion",
+  "confidence": 0.9,
+  "rationale": "The kinematic equations are derived from the velocity-time graph of uniform acceleration."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Average Speed and Average Velocity",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Uniform Circular Motion",
+  "confidence": 0.8,
+  "rationale": "Circular motion at constant speed has a changing velocity direction."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Perimeter of a Circle and the Number π",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Uniform Circular Motion",
+  "confidence": 0.7,
+  "rationale": "Speed in circular motion uses the circumference 2πr."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "The Concept of Force",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Balanced and Unbalanced Forces",
+  "confidence": 0.9,
+  "rationale": "Balanced and unbalanced forces combine the idea of force with net effect."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "The Concept of Force",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Force of Friction",
+  "confidence": 0.8,
+  "rationale": "Friction is a contact force opposing relative motion."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Balanced and Unbalanced Forces",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Newton's First Law of Motion",
+  "confidence": 0.9,
+  "rationale": "The first law states that motion changes only under an unbalanced force."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Newton's First Law of Motion",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Newton's Second Law of Motion",
+  "confidence": 0.8,
+  "rationale": "The second law quantifies what the first law describes qualitatively."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Average Acceleration",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Newton's Second Law of Motion",
+  "confidence": 0.85,
+  "rationale": "F = ma needs acceleration."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "The Concept of Force",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Newton's Third Law of Motion",
+  "confidence": 0.8,
+  "rationale": "The third law describes forces as interactions between pairs of objects."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Newton's Second Law of Motion",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Forces Acting on a System of Objects",
+  "confidence": 0.85,
+  "rationale": "Systems of objects are analysed by applying the second law to each part."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Newton's Third Law of Motion",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Forces Acting on a System of Objects",
+  "confidence": 0.85,
+  "rationale": "Internal action-reaction pairs cancel within a system."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "The Concept of Force",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Work Done by a Constant Force",
+  "confidence": 0.85,
+  "rationale": "Work is defined from a force and the displacement it produces."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Distance and Displacement",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Work Done by a Constant Force",
+  "confidence": 0.8,
+  "rationale": "Work uses displacement along the force."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Work Done by a Constant Force",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "The Work-Energy Theorem",
+  "confidence": 0.9,
+  "rationale": "The theorem equates work done to energy transferred."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "The Work-Energy Theorem",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Kinetic Energy",
+  "confidence": 0.85,
+  "rationale": "Kinetic energy is obtained as the work done to accelerate a body from rest."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Kinematic Equations of Motion",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Kinetic Energy",
+  "confidence": 0.75,
+  "rationale": "The derivation of ½mv² uses v² − u² = 2as."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Work Done by a Constant Force",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Potential Energy",
+  "confidence": 0.85,
+  "rationale": "Potential energy is the work done against gravity in raising a body."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Kinetic Energy",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Conservation of Mechanical Energy",
+  "confidence": 0.9,
+  "rationale": "Mechanical energy is the sum of kinetic and potential energy."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Potential Energy",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Conservation of Mechanical Energy",
+  "confidence": 0.9,
+  "rationale": "Mechanical energy is the sum of kinetic and potential energy."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Work Done by a Constant Force",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Power",
+  "confidence": 0.85,
+  "rationale": "Power is the rate of doing work."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Work Done by a Constant Force",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Pulley",
+  "confidence": 0.7,
+  "rationale": "Mechanical advantage of a pulley is understood by comparing work input and output."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Work Done by a Constant Force",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Inclined Plane",
+  "confidence": 0.7,
+  "rationale": "An inclined plane trades a smaller force for a longer distance at equal work."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Work Done by a Constant Force",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Lever",
+  "confidence": 0.65,
+  "rationale": "Lever mechanical advantage is explained through work input and output."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Production of Sound",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Propagation of Sound",
+  "confidence": 0.85,
+  "rationale": "Sound propagates as vibrations passed through a medium."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Propagation of Sound",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Sound Waves",
+  "confidence": 0.85,
+  "rationale": "Sound waves are the compressions and rarefactions that propagate through the medium."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Sound Waves",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Energy of Sound Waves",
+  "confidence": 0.8,
+  "rationale": "Waves carry energy without carrying matter."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Forms of Energy",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Energy of Sound Waves",
+  "confidence": 0.6,
+  "rationale": "Sound energy is one of the forms of energy."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Sound Waves",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Graphical Representation of a Sound Wave",
+  "confidence": 0.85,
+  "rationale": "The graph plots density or pressure variations of the wave."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Graphical Representation of a Sound Wave",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Characteristics of a Sound Wave",
+  "confidence": 0.85,
+  "rationale": "Wavelength, amplitude and frequency are read from the wave graph."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Characteristics of a Sound Wave",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Speed of Sound",
+  "confidence": 0.85,
+  "rationale": "Speed is related to frequency and wavelength by v = fλ."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Characteristics of a Sound Wave",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Human Perception of Sound",
+  "confidence": 0.85,
+  "rationale": "Pitch and loudness correspond to frequency and amplitude."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Speed of Sound",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Reflection of Sound: Echo and Reverberation",
+  "confidence": 0.85,
+  "rationale": "Echo timing and minimum distance use the speed of sound."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Human Perception of Sound",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Ultrasonic and Infrasonic Waves and Their Applications",
+  "confidence": 0.8,
+  "rationale": "Ultrasonic and infrasonic are defined by the audible frequency range."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Reflection of Sound: Echo and Reverberation",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Ultrasonic and Infrasonic Waves and Their Applications",
+  "confidence": 0.8,
+  "rationale": "SONAR and ultrasound imaging use reflected sound."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Reflection of Light",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Spherical Mirrors",
+  "confidence": 0.85,
+  "rationale": "Spherical mirrors apply the laws of reflection to curved surfaces."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Spherical Mirrors",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Image Formation by Spherical Mirrors",
+  "confidence": 0.9,
+  "rationale": "Ray diagrams use the pole, focus and centre of curvature."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Image Formation by Spherical Mirrors",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Mirror Formula and Magnification",
+  "confidence": 0.9,
+  "rationale": "The mirror formula quantifies the image positions found by ray diagrams."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Refraction through a Rectangular Glass Slab",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "The Refractive Index",
+  "confidence": 0.85,
+  "rationale": "Refractive index quantifies the bending seen in the glass slab."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "The Refractive Index",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Refraction by Spherical Lenses",
+  "confidence": 0.8,
+  "rationale": "Lenses work by refraction at curved surfaces."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Refraction by Spherical Lenses",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Image Formation by Lenses",
+  "confidence": 0.9,
+  "rationale": "Ray diagrams for lenses use the optical centre and foci."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Image Formation by Lenses",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Lens Formula and Magnification",
+  "confidence": 0.9,
+  "rationale": "The lens formula quantifies the image positions found by ray diagrams."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Mirror Formula and Magnification",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Lens Formula and Magnification",
+  "confidence": 0.65,
+  "rationale": "The lens formula reuses the sign convention set up for mirrors."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Refraction by Spherical Lenses",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Power of a Lens",
+  "confidence": 0.8,
+  "rationale": "Power is the reciprocal of a lens's focal length."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Image Formation by Lenses",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "The Human Eye",
+  "confidence": 0.85,
+  "rationale": "The eye lens forms a real inverted image on the retina."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "The Human Eye",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Power of Accommodation",
+  "confidence": 0.85,
+  "rationale": "Accommodation is the eye lens changing its focal length."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Power of Accommodation",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Defects of Vision and Their Correction",
+  "confidence": 0.85,
+  "rationale": "Myopia and hypermetropia are failures of accommodation over the near and far points."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Power of a Lens",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Defects of Vision and Their Correction",
+  "confidence": 0.8,
+  "rationale": "Corrective lenses are specified by their power."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "The Refractive Index",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Refraction of Light through a Prism",
+  "confidence": 0.85,
+  "rationale": "Deviation in a prism is refraction at two inclined faces."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Refraction of Light through a Prism",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Dispersion of White Light by a Glass Prism",
+  "confidence": 0.9,
+  "rationale": "Dispersion arises because different colours refract by different amounts."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "The Refractive Index",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Atmospheric Refraction",
+  "confidence": 0.8,
+  "rationale": "Twinkling and advance sunrise come from varying refractive index of air."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Dispersion of White Light by a Glass Prism",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Scattering of Light",
+  "confidence": 0.65,
+  "rationale": "Explaining blue sky and red sunset needs white light as a mixture of colours."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Electric Current and Circuit",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Electric Potential and Potential Difference",
+  "confidence": 0.85,
+  "rationale": "Potential difference drives charge flow in a circuit."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Work Done by a Constant Force",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Electric Potential and Potential Difference",
+  "confidence": 0.75,
+  "rationale": "Potential difference is work done per unit charge."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Electric Potential and Potential Difference",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Ohm's Law",
+  "confidence": 0.9,
+  "rationale": "Ohm's law relates potential difference to current."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Ohm's Law",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Factors on which the Resistance of a Conductor Depends",
+  "confidence": 0.85,
+  "rationale": "Resistance is defined through Ohm's law."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Ohm's Law",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Resistance of a System of Resistors",
+  "confidence": 0.9,
+  "rationale": "Series and parallel formulas are derived by applying Ohm's law."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Ohm's Law",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Heating Effect of Electric Current",
+  "confidence": 0.85,
+  "rationale": "Joule's law H = I²Rt uses V = IR."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Heating Effect of Electric Current",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Electric Power",
+  "confidence": 0.75,
+  "rationale": "Electric power is the rate of electrical energy dissipation."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Power",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Electric Power",
+  "confidence": 0.75,
+  "rationale": "Electric power applies the general idea of power as rate of energy transfer."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Electric Current and Circuit",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Electric Current and Magnetism",
+  "confidence": 0.8,
+  "rationale": "Oersted's observation needs the idea of a current in a circuit."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Magnetic Field and Field Lines",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Magnetic Field due to a Current-carrying Conductor",
+  "confidence": 0.85,
+  "rationale": "Fields of wires, loops and solenoids are described with field lines."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Electric Current and Magnetism",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Magnetic Field due to a Current-carrying Conductor",
+  "confidence": 0.8,
+  "rationale": "Builds on the discovery that currents produce magnetic effects."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Magnetic Field due to a Current-carrying Conductor",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Force on a Current-carrying Conductor in a Magnetic Field",
+  "confidence": 0.8,
+  "rationale": "The force arises from the interaction of the conductor's field with the external field."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Electric Power",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Domestic Electric Circuits",
+  "confidence": 0.8,
+  "rationale": "Circuit ratings and overloading are understood through power."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Heating Effect of Electric Current",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Domestic Electric Circuits",
+  "confidence": 0.75,
+  "rationale": "Fuses work by the heating effect."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "The Language of Science: Symbols, Mathematics and Units",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "The International System of Units",
+  "confidence": 0.8,
+  "rationale": "SI units build on the Class 9 introduction to units and symbols."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The International System of Units",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Dimensions of Physical Quantities",
+  "confidence": 0.85,
+  "rationale": "Dimensions are expressed in terms of the base quantities of SI."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Dimensions of Physical Quantities",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Dimensional Analysis and Its Applications",
+  "confidence": 0.95,
+  "rationale": "Dimensional analysis applies the dimensions of quantities."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Average Speed and Average Velocity",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Instantaneous Velocity and Speed",
+  "confidence": 0.85,
+  "rationale": "Instantaneous velocity is the limit of the average velocity met in Class 9."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Position-Time Graphs",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Instantaneous Velocity and Speed",
+  "confidence": 0.75,
+  "rationale": "Instantaneous velocity is the slope of the x-t graph."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Derivatives",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Instantaneous Velocity and Speed",
+  "confidence": 0.8,
+  "rationale": "Instantaneous velocity is the derivative dx/dt."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Instantaneous Velocity and Speed",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Acceleration",
+  "confidence": 0.85,
+  "rationale": "Instantaneous acceleration is the rate of change of instantaneous velocity."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Average Acceleration",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Acceleration",
+  "confidence": 0.8,
+  "rationale": "Extends the Class 9 idea of average acceleration."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Acceleration",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Kinematic Equations for Uniformly Accelerated Motion",
+  "confidence": 0.85,
+  "rationale": "The equations describe motion at constant acceleration."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Kinematic Equations of Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Kinematic Equations for Uniformly Accelerated Motion",
+  "confidence": 0.85,
+  "rationale": "Revisits the Class 9 kinematic equations with sign conventions and calculus."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Distance and Displacement",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Scalars and Vectors",
+  "confidence": 0.8,
+  "rationale": "Displacement is the first example of a vector, distance of a scalar."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Scalars and Vectors",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Addition and Subtraction of Vectors — Graphical Method",
+  "confidence": 0.9,
+  "rationale": "Vector addition needs the definition of vectors."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Addition and Subtraction of Vectors — Graphical Method",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Resolution of Vectors",
+  "confidence": 0.85,
+  "rationale": "Resolution writes a vector as a sum of component vectors."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Ratios",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Resolution of Vectors",
+  "confidence": 0.9,
+  "rationale": "Components are A cos θ and A sin θ."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Resolution of Vectors",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Vector Addition — Analytical Method",
+  "confidence": 0.9,
+  "rationale": "Analytical addition adds components."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Resolution of Vectors",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Motion in a Plane",
+  "confidence": 0.85,
+  "rationale": "Position, velocity and acceleration are written in component form."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Instantaneous Velocity and Speed",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Motion in a Plane",
+  "confidence": 0.85,
+  "rationale": "Velocity in a plane generalises instantaneous velocity to two dimensions."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Motion in a Plane",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Motion in a Plane with Constant Acceleration",
+  "confidence": 0.85,
+  "rationale": "Applies vector kinematics to constant acceleration."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Kinematic Equations for Uniformly Accelerated Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Motion in a Plane with Constant Acceleration",
+  "confidence": 0.85,
+  "rationale": "The 1-D equations apply to each component."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Motion in a Plane with Constant Acceleration",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Projectile Motion",
+  "confidence": 0.9,
+  "rationale": "Projectile motion is 2-D motion with constant acceleration g."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Parabola",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Projectile Motion",
+  "confidence": 0.65,
+  "rationale": "The trajectory is shown to be a parabola."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Uniform Circular Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Uniform Circular Motion",
+  "confidence": 0.8,
+  "rationale": "Extends the Class 9 qualitative treatment to centripetal acceleration."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Motion in a Plane",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Uniform Circular Motion",
+  "confidence": 0.8,
+  "rationale": "Centripetal acceleration is derived from vector velocity changes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Radian Measure",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Uniform Circular Motion",
+  "confidence": 0.75,
+  "rationale": "v = rω and arc length use radian measure."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Force of Friction",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Aristotle's Fallacy",
+  "confidence": 0.65,
+  "rationale": "Friction explains why moving bodies appear to need a force to keep moving."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Newton's First Law of Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "The Law of Inertia",
+  "confidence": 0.85,
+  "rationale": "Revisits the Class 9 first law and inertia."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Law of Inertia",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Newton's First Law of Motion",
+  "confidence": 0.85,
+  "rationale": "Newton's first law formalises Galileo's law of inertia."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Newton's Second Law of Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Newton's Second Law of Motion",
+  "confidence": 0.85,
+  "rationale": "Extends F = ma from Class 9 to F = dp/dt in vector form."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Acceleration",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Newton's Second Law of Motion",
+  "confidence": 0.7,
+  "rationale": "Uses instantaneous acceleration."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Resolution of Vectors",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Newton's Second Law of Motion",
+  "confidence": 0.7,
+  "rationale": "The second law is applied component-wise."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Newton's Third Law of Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Newton's Third Law of Motion",
+  "confidence": 0.85,
+  "rationale": "Revisits action-reaction pairs from Class 9."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Newton's Second Law of Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Conservation of Momentum",
+  "confidence": 0.85,
+  "rationale": "Momentum change is caused by net external force."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Newton's Third Law of Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Conservation of Momentum",
+  "confidence": 0.85,
+  "rationale": "Internal forces cancel by the third law, conserving momentum."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Vector Addition — Analytical Method",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Equilibrium of a Particle",
+  "confidence": 0.8,
+  "rationale": "Equilibrium requires the vector sum of forces to be zero."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Balanced and Unbalanced Forces",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Equilibrium of a Particle",
+  "confidence": 0.7,
+  "rationale": "Equilibrium generalises balanced forces."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Force of Friction",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Common Forces in Mechanics",
+  "confidence": 0.8,
+  "rationale": "Extends friction to static, kinetic and rolling friction."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Newton's Third Law of Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Common Forces in Mechanics",
+  "confidence": 0.7,
+  "rationale": "Normal reaction and friction are contact-force pairs."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Uniform Circular Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Circular Motion",
+  "confidence": 0.9,
+  "rationale": "Dynamics of circular motion needs centripetal acceleration."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Newton's Second Law of Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Circular Motion",
+  "confidence": 0.8,
+  "rationale": "Centripetal force follows from the second law."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Common Forces in Mechanics",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Circular Motion",
+  "confidence": 0.7,
+  "rationale": "Banked roads and turning cars use friction and normal force."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Newton's Second Law of Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Solving Problems in Mechanics",
+  "confidence": 0.8,
+  "rationale": "Free-body diagrams are solved with the second law."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Common Forces in Mechanics",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Solving Problems in Mechanics",
+  "confidence": 0.75,
+  "rationale": "Problems involve normal, tension and friction forces."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Resolution of Vectors",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "The Scalar Product",
+  "confidence": 0.8,
+  "rationale": "The dot product is computed from components and the angle between vectors."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "The Work-Energy Theorem",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Work and Kinetic Energy",
+  "confidence": 0.85,
+  "rationale": "Generalises the Class 9 work-energy theorem."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Scalar Product",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Work and Kinetic Energy",
+  "confidence": 0.85,
+  "rationale": "Work is defined as F·d."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Work and Kinetic Energy",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Work Done by a Variable Force",
+  "confidence": 0.8,
+  "rationale": "Extends work by a constant force to a varying force."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Work Done by a Variable Force",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "The Work-Energy Theorem for a Variable Force",
+  "confidence": 0.9,
+  "rationale": "The theorem is proved for the work of a variable force."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Potential Energy",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "The Concept of Potential Energy",
+  "confidence": 0.85,
+  "rationale": "Generalises gravitational PE from Class 9."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Work Done by a Variable Force",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "The Concept of Potential Energy",
+  "confidence": 0.7,
+  "rationale": "Conservative force is related to potential energy through work."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Concept of Potential Energy",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "The Conservation of Mechanical Energy",
+  "confidence": 0.85,
+  "rationale": "Mechanical energy conservation holds for conservative forces."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Work-Energy Theorem for a Variable Force",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "The Conservation of Mechanical Energy",
+  "confidence": 0.75,
+  "rationale": "The proof uses the work-energy theorem."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Conservation of Mechanical Energy",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "The Conservation of Mechanical Energy",
+  "confidence": 0.75,
+  "rationale": "Revisits the Class 9 statement with a general proof."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Concept of Potential Energy",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "The Potential Energy of a Spring",
+  "confidence": 0.85,
+  "rationale": "Spring PE is a potential energy of a conservative force."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Work Done by a Variable Force",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "The Potential Energy of a Spring",
+  "confidence": 0.85,
+  "rationale": "½kx² is the work done by the variable spring force."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Power",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Power",
+  "confidence": 0.85,
+  "rationale": "Extends Class 9 power to instantaneous power."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Scalar Product",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Power",
+  "confidence": 0.7,
+  "rationale": "Instantaneous power is P = F·v."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Conservation of Momentum",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Collisions",
+  "confidence": 0.9,
+  "rationale": "Momentum is conserved in all collisions."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Work and Kinetic Energy",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Collisions",
+  "confidence": 0.8,
+  "rationale": "Elastic and inelastic collisions are distinguished by kinetic energy."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Motion in a Plane",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Centre of Mass",
+  "confidence": 0.6,
+  "rationale": "The centre of mass is defined with position vectors."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Centre of Mass",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Linear Momentum of a System of Particles",
+  "confidence": 0.85,
+  "rationale": "Total momentum equals total mass times velocity of the centre of mass."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Conservation of Momentum",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Linear Momentum of a System of Particles",
+  "confidence": 0.85,
+  "rationale": "Extends momentum conservation to a system of particles."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Resolution of Vectors",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Vector Product of Two Vectors",
+  "confidence": 0.75,
+  "rationale": "The cross product is evaluated with components and unit vectors."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Uniform Circular Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Angular Velocity and Its Relation with Linear Velocity",
+  "confidence": 0.85,
+  "rationale": "v = ωr was met in uniform circular motion."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Vector Product of Two Vectors",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Angular Velocity and Its Relation with Linear Velocity",
+  "confidence": 0.75,
+  "rationale": "The vector relation is v = ω × r."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Vector Product of Two Vectors",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Torque and Angular Momentum",
+  "confidence": 0.9,
+  "rationale": "Torque and angular momentum are defined as r × F and r × p."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Newton's Second Law of Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Torque and Angular Momentum",
+  "confidence": 0.7,
+  "rationale": "dL/dt = τ is the rotational analogue of dp/dt = F."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Lever",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Torque and Angular Momentum",
+  "confidence": 0.6,
+  "rationale": "Moment of a force was met in the lever."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Torque and Angular Momentum",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Equilibrium of a Rigid Body",
+  "confidence": 0.9,
+  "rationale": "Rotational equilibrium needs zero net torque."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Equilibrium of a Particle",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Equilibrium of a Rigid Body",
+  "confidence": 0.8,
+  "rationale": "Translational equilibrium needs zero net force."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Angular Velocity and Its Relation with Linear Velocity",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Moment of Inertia",
+  "confidence": 0.8,
+  "rationale": "Rotational KE ½Iω² comes from summing ½mv² with v = rω."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Work and Kinetic Energy",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Moment of Inertia",
+  "confidence": 0.7,
+  "rationale": "Moment of inertia appears through rotational kinetic energy."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Moment of Inertia",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Kinematics and Dynamics of Rotational Motion about a Fixed Axis",
+  "confidence": 0.85,
+  "rationale": "τ = Iα needs moment of inertia."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Torque and Angular Momentum",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Kinematics and Dynamics of Rotational Motion about a Fixed Axis",
+  "confidence": 0.85,
+  "rationale": "Rotational dynamics is driven by torque."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Kinematic Equations for Uniformly Accelerated Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Kinematics and Dynamics of Rotational Motion about a Fixed Axis",
+  "confidence": 0.7,
+  "rationale": "Rotational kinematic equations mirror the linear ones."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Kinematics and Dynamics of Rotational Motion about a Fixed Axis",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Angular Momentum in Case of Rotation about a Fixed Axis",
+  "confidence": 0.85,
+  "rationale": "L = Iω and its conservation follow from fixed-axis dynamics."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Ellipse",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Kepler's Laws",
+  "confidence": 0.8,
+  "rationale": "The first law states that orbits are ellipses with the Sun at a focus."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Kepler's Laws",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Universal Law of Gravitation",
+  "confidence": 0.7,
+  "rationale": "The inverse-square law is shown to be consistent with Kepler's third law."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Circular Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Universal Law of Gravitation",
+  "confidence": 0.7,
+  "rationale": "The argument uses centripetal force for circular orbits."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Universal Law of Gravitation",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "The Gravitational Constant",
+  "confidence": 0.9,
+  "rationale": "G is the constant in the law of gravitation."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Universal Law of Gravitation",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Acceleration due to Gravity of the Earth",
+  "confidence": 0.9,
+  "rationale": "g = GM/R² follows from the law of gravitation."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Newton's Second Law of Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Acceleration due to Gravity of the Earth",
+  "confidence": 0.7,
+  "rationale": "g is the acceleration produced by the gravitational force."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Acceleration due to Gravity of the Earth",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Acceleration due to Gravity Below and Above the Surface of Earth",
+  "confidence": 0.9,
+  "rationale": "Variation of g extends the surface value."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Binomial Theorem for Any Positive Integer n",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Acceleration due to Gravity Below and Above the Surface of Earth",
+  "confidence": 0.6,
+  "rationale": "The h ≪ R approximation uses a binomial expansion."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Concept of Potential Energy",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Gravitational Potential Energy",
+  "confidence": 0.85,
+  "rationale": "Gravitational PE applies the general potential-energy concept."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Universal Law of Gravitation",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Gravitational Potential Energy",
+  "confidence": 0.85,
+  "rationale": "−GMm/r comes from the inverse-square force."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Gravitational Potential Energy",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Escape Speed",
+  "confidence": 0.9,
+  "rationale": "Escape speed equates KE to the gravitational PE at the surface."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Conservation of Mechanical Energy",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Escape Speed",
+  "confidence": 0.8,
+  "rationale": "Derived using conservation of mechanical energy."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Circular Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Earth Satellites",
+  "confidence": 0.85,
+  "rationale": "Orbital speed comes from gravity providing centripetal force."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Universal Law of Gravitation",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Earth Satellites",
+  "confidence": 0.8,
+  "rationale": "The orbiting force is gravitational."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Earth Satellites",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Energy of an Orbiting Satellite",
+  "confidence": 0.9,
+  "rationale": "Uses orbital speed to get KE of the satellite."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Gravitational Potential Energy",
+  "post_grade": 11,
+  "post_subject": "Physics_1",
+  "post_topic": "Energy of an Orbiting Satellite",
+  "confidence": 0.85,
+  "rationale": "Total energy adds gravitational PE."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "The Concept of Force",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Stress and Strain",
+  "confidence": 0.6,
+  "rationale": "Stress and strain describe the change of shape a force produces."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Stress and Strain",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Hooke's Law and Stress-Strain Curve",
+  "confidence": 0.9,
+  "rationale": "Hooke's law relates stress to strain."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Potential Energy of a Spring",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Hooke's Law and Stress-Strain Curve",
+  "confidence": 0.6,
+  "rationale": "The spring force law F = −kx is the simplest form of Hooke's law."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Hooke's Law and Stress-Strain Curve",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Young's Modulus",
+  "confidence": 0.9,
+  "rationale": "Young's modulus is the Hooke's-law ratio for longitudinal stress."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Hooke's Law and Stress-Strain Curve",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Shear Modulus",
+  "confidence": 0.85,
+  "rationale": "Shear modulus is the Hooke's-law ratio for shearing stress."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Hooke's Law and Stress-Strain Curve",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Bulk Modulus",
+  "confidence": 0.85,
+  "rationale": "Bulk modulus is the Hooke's-law ratio for hydraulic stress."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Young's Modulus",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Poisson's Ratio and Elastic Potential Energy",
+  "confidence": 0.85,
+  "rationale": "Elastic energy per volume is ½ × stress × strain for a stretched wire."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Potential Energy of a Spring",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Poisson's Ratio and Elastic Potential Energy",
+  "confidence": 0.7,
+  "rationale": "Elastic PE is the work done against restoring force, like a spring."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Young's Modulus",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Applications of Elastic Behaviour of Materials",
+  "confidence": 0.8,
+  "rationale": "Beam and rope design uses Young's modulus."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Pressure and Pascal's Law",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Variation of Pressure with Depth",
+  "confidence": 0.9,
+  "rationale": "Builds on the definition of fluid pressure."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Equilibrium of a Particle",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Variation of Pressure with Depth",
+  "confidence": 0.65,
+  "rationale": "P = P0 + ρgh comes from force balance on a fluid column."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Variation of Pressure with Depth",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Atmospheric Pressure and Gauge Pressure",
+  "confidence": 0.85,
+  "rationale": "Barometers and gauge pressure use P = P0 + ρgh."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Pressure and Pascal's Law",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Hydraulic Machines",
+  "confidence": 0.9,
+  "rationale": "Hydraulic lifts apply Pascal's law."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Streamline Flow",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Bernoulli's Principle",
+  "confidence": 0.85,
+  "rationale": "Bernoulli's equation applies along a streamline using continuity."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Work-Energy Theorem for a Variable Force",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Bernoulli's Principle",
+  "confidence": 0.75,
+  "rationale": "It is derived with the work-energy theorem."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Variation of Pressure with Depth",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Bernoulli's Principle",
+  "confidence": 0.7,
+  "rationale": "The ρgh term and pressure are already defined."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Streamline Flow",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Viscosity",
+  "confidence": 0.75,
+  "rationale": "Viscosity is described for layers in laminar flow."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Shear Modulus",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Viscosity",
+  "confidence": 0.65,
+  "rationale": "Viscous stress is a shearing stress related to strain rate."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Variation of Pressure with Depth",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Surface Tension",
+  "confidence": 0.65,
+  "rationale": "Capillary rise and excess pressure balance against hydrostatic pressure."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Concept of Potential Energy",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Surface Tension",
+  "confidence": 0.6,
+  "rationale": "Surface tension is introduced as surface energy."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Forms of Energy",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Temperature and Heat",
+  "confidence": 0.65,
+  "rationale": "Heat is energy transferred because of temperature difference."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Temperature and Heat",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Measurement of Temperature",
+  "confidence": 0.85,
+  "rationale": "Thermometry needs the concept of temperature."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Measurement of Temperature",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Ideal-Gas Equation and Absolute Temperature",
+  "confidence": 0.8,
+  "rationale": "Absolute temperature extends the temperature scales."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Pressure and Pascal's Law",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Ideal-Gas Equation and Absolute Temperature",
+  "confidence": 0.65,
+  "rationale": "The gas law relates pressure, volume and temperature."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Measurement of Temperature",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Thermal Expansion",
+  "confidence": 0.75,
+  "rationale": "Expansion coefficients are per unit temperature change."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Temperature and Heat",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Specific Heat Capacity",
+  "confidence": 0.85,
+  "rationale": "Specific heat links heat supplied to temperature rise."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Specific Heat Capacity",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Calorimetry",
+  "confidence": 0.9,
+  "rationale": "Calorimetry balances heat gained and lost using specific heats."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Calorimetry",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Change of State",
+  "confidence": 0.8,
+  "rationale": "Latent heat is measured and used with heat balance."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Temperature and Heat",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Heat Transfer",
+  "confidence": 0.8,
+  "rationale": "Conduction, convection and radiation transfer heat across a temperature difference."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Heat Transfer",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Newton's Law of Cooling",
+  "confidence": 0.85,
+  "rationale": "Cooling rate is a heat-transfer rate."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Specific Heat Capacity",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Newton's Law of Cooling",
+  "confidence": 0.7,
+  "rationale": "The rate of fall of temperature uses mass and specific heat."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Temperature and Heat",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Thermal Equilibrium and Zeroth Law of Thermodynamics",
+  "confidence": 0.8,
+  "rationale": "Thermal equilibrium defines equality of temperature."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Thermal Equilibrium and Zeroth Law of Thermodynamics",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Heat, Internal Energy and Work",
+  "confidence": 0.75,
+  "rationale": "Builds on heat flow between bodies at different temperatures."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Work and Kinetic Energy",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Heat, Internal Energy and Work",
+  "confidence": 0.7,
+  "rationale": "Work done on or by a gas uses the mechanical definition of work."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Heat, Internal Energy and Work",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "First Law of Thermodynamics",
+  "confidence": 0.95,
+  "rationale": "ΔQ = ΔU + ΔW relates heat, internal energy and work."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Ideal-Gas Equation and Absolute Temperature",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Thermodynamic State Variables and Equation of State",
+  "confidence": 0.85,
+  "rationale": "The ideal-gas law is the example equation of state."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "First Law of Thermodynamics",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Thermodynamic Processes",
+  "confidence": 0.9,
+  "rationale": "Each process is analysed with the first law."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Thermodynamic State Variables and Equation of State",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Thermodynamic Processes",
+  "confidence": 0.85,
+  "rationale": "Processes are paths between equilibrium states."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Thermodynamic Processes",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Second Law of Thermodynamics",
+  "confidence": 0.75,
+  "rationale": "Heat engines and refrigerators are cyclic processes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Second Law of Thermodynamics",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Reversible and Irreversible Processes",
+  "confidence": 0.8,
+  "rationale": "Irreversibility is tied to the second law."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Thermodynamic Processes",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Reversible and Irreversible Processes",
+  "confidence": 0.75,
+  "rationale": "Reversibility needs quasi-static processes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Reversible and Irreversible Processes",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Carnot Engine",
+  "confidence": 0.9,
+  "rationale": "The Carnot engine is the ideal reversible engine."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Thermodynamic Processes",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Carnot Engine",
+  "confidence": 0.8,
+  "rationale": "The Carnot cycle uses isothermal and adiabatic steps."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Ideal-Gas Equation and Absolute Temperature",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Behaviour of Gases",
+  "confidence": 0.85,
+  "rationale": "Gas laws and PV = nRT were met in thermal properties."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Behaviour of Gases",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Kinetic Theory of an Ideal Gas",
+  "confidence": 0.8,
+  "rationale": "Kinetic theory explains the observed gas laws."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Collisions",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Kinetic Theory of an Ideal Gas",
+  "confidence": 0.75,
+  "rationale": "Pressure comes from momentum change in elastic wall collisions."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Kinetic Theory of an Ideal Gas",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Kinetic Interpretation of Temperature",
+  "confidence": 0.9,
+  "rationale": "Compares PV = ⅓Nmv² with the ideal-gas law."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Kinetic Interpretation of Temperature",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Law of Equipartition of Energy",
+  "confidence": 0.85,
+  "rationale": "Energy per degree of freedom generalises ½kT per translational mode."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Kinetic Theory of an Ideal Gas",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Mean Free Path",
+  "confidence": 0.75,
+  "rationale": "Mean free path refines the molecular collision picture."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Periodic and Oscillatory Motions",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Simple Harmonic Motion",
+  "confidence": 0.85,
+  "rationale": "SHM is a particular periodic motion."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Functions",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Simple Harmonic Motion",
+  "confidence": 0.8,
+  "rationale": "x = A cos(ωt + φ) uses trigonometric functions."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Simple Harmonic Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Simple Harmonic Motion and Uniform Circular Motion",
+  "confidence": 0.85,
+  "rationale": "Relates SHM to its reference circle."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Uniform Circular Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Simple Harmonic Motion and Uniform Circular Motion",
+  "confidence": 0.85,
+  "rationale": "SHM is the projection of uniform circular motion."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Simple Harmonic Motion and Uniform Circular Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Velocity and Acceleration in Simple Harmonic Motion",
+  "confidence": 0.8,
+  "rationale": "Velocity and acceleration are projected from circular motion."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Derivative of Polynomials and Trigonometric Functions",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Velocity and Acceleration in Simple Harmonic Motion",
+  "confidence": 0.75,
+  "rationale": "v and a are derivatives of A cos(ωt + φ)."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Velocity and Acceleration in Simple Harmonic Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Force Law for Simple Harmonic Motion",
+  "confidence": 0.85,
+  "rationale": "F = −kx follows from a = −ω²x."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Newton's Second Law of Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Force Law for Simple Harmonic Motion",
+  "confidence": 0.8,
+  "rationale": "Uses F = ma."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Force Law for Simple Harmonic Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Energy in Simple Harmonic Motion",
+  "confidence": 0.8,
+  "rationale": "PE ½kx² uses the force constant."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Potential Energy of a Spring",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Energy in Simple Harmonic Motion",
+  "confidence": 0.75,
+  "rationale": "Same potential energy as a spring."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Force Law for Simple Harmonic Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "The Simple Pendulum",
+  "confidence": 0.85,
+  "rationale": "Small oscillations reduce to the SHM force law."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Kinematics and Dynamics of Rotational Motion about a Fixed Axis",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "The Simple Pendulum",
+  "confidence": 0.7,
+  "rationale": "NCERT derives the period using τ = Iα."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Sound Waves",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Transverse and Longitudinal Waves",
+  "confidence": 0.8,
+  "rationale": "Sound was the first longitudinal wave met."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Transverse and Longitudinal Waves",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Displacement Relation in a Progressive Wave",
+  "confidence": 0.8,
+  "rationale": "The relation describes both wave types."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Simple Harmonic Motion",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Displacement Relation in a Progressive Wave",
+  "confidence": 0.8,
+  "rationale": "Each point of the medium executes SHM."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Displacement Relation in a Progressive Wave",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "The Speed of a Travelling Wave",
+  "confidence": 0.85,
+  "rationale": "v = ω/k = fλ follows from the wave relation."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Speed of Sound",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "The Speed of a Travelling Wave",
+  "confidence": 0.7,
+  "rationale": "Extends the Class 9 speed of sound."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Bulk Modulus",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "The Speed of a Travelling Wave",
+  "confidence": 0.75,
+  "rationale": "Speed of sound depends on bulk modulus."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Displacement Relation in a Progressive Wave",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "The Principle of Superposition of Waves",
+  "confidence": 0.85,
+  "rationale": "Superposition adds displacement functions."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Functions of Sum and Difference of Two Angles",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "The Principle of Superposition of Waves",
+  "confidence": 0.75,
+  "rationale": "Adding sinusoids uses sum formulas."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Displacement Relation in a Progressive Wave",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Reflection of Waves",
+  "confidence": 0.7,
+  "rationale": "Reflected waves are written with a phase change."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Reflection of Sound: Echo and Reverberation",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Reflection of Waves",
+  "confidence": 0.7,
+  "rationale": "Extends reflection of sound."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "The Principle of Superposition of Waves",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Standing Waves and Normal Modes",
+  "confidence": 0.9,
+  "rationale": "Standing waves are the superposition of opposite travelling waves."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Reflection of Waves",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Standing Waves and Normal Modes",
+  "confidence": 0.85,
+  "rationale": "The opposite wave arises by reflection at the boundary."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "The Principle of Superposition of Waves",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Beats",
+  "confidence": 0.9,
+  "rationale": "Beats are the superposition of close frequencies."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Characteristics of a Sound Wave",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Beats",
+  "confidence": 0.65,
+  "rationale": "Beat frequency is heard as loudness variation of a sound."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Electric Current and Circuit",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electric Charge",
+  "confidence": 0.6,
+  "rationale": "Charge and its unit were met with electric current in Class 10."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electric Charge",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Basic Properties of Electric Charge",
+  "confidence": 0.85,
+  "rationale": "Additivity, conservation and quantisation are properties of charge."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Basic Properties of Electric Charge",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Coulomb's Law",
+  "confidence": 0.8,
+  "rationale": "The force law is between point charges."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Universal Law of Gravitation",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Coulomb's Law",
+  "confidence": 0.7,
+  "rationale": "Coulomb's law is an inverse-square law like gravitation."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Coulomb's Law",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Forces between Multiple Charges",
+  "confidence": 0.9,
+  "rationale": "Superposition of Coulomb forces."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Vector Addition — Analytical Method",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Forces between Multiple Charges",
+  "confidence": 0.8,
+  "rationale": "Forces are added as vectors."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Forces between Multiple Charges",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electric Field",
+  "confidence": 0.85,
+  "rationale": "The field of a system of charges uses superposition of Coulomb forces."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electric Field",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electric Field Lines",
+  "confidence": 0.85,
+  "rationale": "Field lines picture the electric field."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Magnetic Field and Field Lines",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electric Field Lines",
+  "confidence": 0.65,
+  "rationale": "Field lines were first met for magnetic fields."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electric Field Lines",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electric Flux",
+  "confidence": 0.8,
+  "rationale": "Flux counts field lines through an area."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Scalar Product",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electric Flux",
+  "confidence": 0.85,
+  "rationale": "Flux is E·ΔS."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electric Field",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electric Dipole",
+  "confidence": 0.85,
+  "rationale": "Dipole field is the superposed field of two charges."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Binomial Theorem for Any Positive Integer n",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electric Dipole",
+  "confidence": 0.6,
+  "rationale": "The r ≫ a approximation uses a binomial expansion."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electric Flux",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Gauss's Law",
+  "confidence": 0.9,
+  "rationale": "Gauss's law relates total flux to enclosed charge."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Gauss's Law",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Applications of Gauss's Law",
+  "confidence": 0.95,
+  "rationale": "Applications use Gauss's law with symmetry."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Concept of Potential Energy",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electrostatic Potential",
+  "confidence": 0.85,
+  "rationale": "Potential is potential energy per unit charge of a conservative force."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electric Field",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electrostatic Potential",
+  "confidence": 0.85,
+  "rationale": "Potential is the work done against the electric field."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Electric Potential and Potential Difference",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electrostatic Potential",
+  "confidence": 0.7,
+  "rationale": "Builds on Class 10 potential difference."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electrostatic Potential",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Potential due to an Electric Dipole",
+  "confidence": 0.85,
+  "rationale": "Uses the point-charge potential."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electric Dipole",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Potential due to an Electric Dipole",
+  "confidence": 0.85,
+  "rationale": "Needs the dipole and its moment."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electrostatic Potential",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Potential due to a System of Charges",
+  "confidence": 0.9,
+  "rationale": "Superposes point-charge potentials."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electrostatic Potential",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Equipotential Surfaces",
+  "confidence": 0.85,
+  "rationale": "Equipotentials are surfaces of constant potential."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electric Field Lines",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Equipotential Surfaces",
+  "confidence": 0.75,
+  "rationale": "Field lines are perpendicular to equipotentials."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Potential due to a System of Charges",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Potential Energy of a System of Charges",
+  "confidence": 0.85,
+  "rationale": "PE is built up by bringing charges into existing potentials."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Potential Energy of a System of Charges",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Potential Energy in an External Field",
+  "confidence": 0.8,
+  "rationale": "Extends system PE to charges in an external potential."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electric Dipole",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Potential Energy in an External Field",
+  "confidence": 0.8,
+  "rationale": "Includes the PE of a dipole in a uniform field."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Applications of Gauss's Law",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electrostatics of Conductors",
+  "confidence": 0.8,
+  "rationale": "Field inside a conductor and surface charge follow from Gauss's law."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Equipotential Surfaces",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electrostatics of Conductors",
+  "confidence": 0.75,
+  "rationale": "A conductor's surface is an equipotential."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electric Dipole",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Dielectrics and Polarisation",
+  "confidence": 0.8,
+  "rationale": "Polarisation is induced dipole moment per volume."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electrostatics of Conductors",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Capacitors and Capacitance",
+  "confidence": 0.8,
+  "rationale": "A capacitor is two conductors with charge and potential difference."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Applications of Gauss's Law",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Capacitors and Capacitance",
+  "confidence": 0.8,
+  "rationale": "The parallel-plate field comes from the plane-sheet result."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Capacitors and Capacitance",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Combination of Capacitors",
+  "confidence": 0.9,
+  "rationale": "Combines capacitances."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Capacitors and Capacitance",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Energy Stored in a Capacitor",
+  "confidence": 0.9,
+  "rationale": "Energy uses Q, V and C of a capacitor."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Potential Energy of a System of Charges",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Energy Stored in a Capacitor",
+  "confidence": 0.7,
+  "rationale": "Stored energy is electrostatic PE of the charge configuration."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Electric Current and Circuit",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electric Current",
+  "confidence": 0.85,
+  "rationale": "Revisits Class 10 current as rate of flow of charge."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Ohm's Law",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Ohm's Law",
+  "confidence": 0.85,
+  "rationale": "Revisits Class 10 Ohm's law and resistance."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electric Current",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Ohm's Law",
+  "confidence": 0.75,
+  "rationale": "Current density form needs current."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Ohm's Law",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Drift of Electrons and the Origin of Resistivity",
+  "confidence": 0.85,
+  "rationale": "Drift explains Ohm's law microscopically."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electric Field",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Drift of Electrons and the Origin of Resistivity",
+  "confidence": 0.75,
+  "rationale": "Electrons drift under the field in the conductor."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Newton's Second Law of Motion",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Drift of Electrons and the Origin of Resistivity",
+  "confidence": 0.7,
+  "rationale": "Acceleration eE/m uses Newton's second law."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Factors on which the Resistance of a Conductor Depends",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Resistivity of Various Materials",
+  "confidence": 0.8,
+  "rationale": "Resistivity was introduced as a material property in Class 10."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Drift of Electrons and the Origin of Resistivity",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Resistivity of Various Materials",
+  "confidence": 0.7,
+  "rationale": "Resistivity depends on electron density and relaxation time."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Drift of Electrons and the Origin of Resistivity",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Temperature Dependence of Resistivity",
+  "confidence": 0.85,
+  "rationale": "Relaxation time falls with temperature."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Resistivity of Various Materials",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Temperature Dependence of Resistivity",
+  "confidence": 0.7,
+  "rationale": "Different materials behave differently with temperature."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Electric Power",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electrical Energy, Power",
+  "confidence": 0.8,
+  "rationale": "Revisits Class 10 electric power."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electrostatic Potential",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electrical Energy, Power",
+  "confidence": 0.7,
+  "rationale": "Energy is charge times potential difference."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Ohm's Law",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Cells, EMF, Internal Resistance",
+  "confidence": 0.85,
+  "rationale": "Terminal voltage V = ε − Ir uses Ohm's law."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electrostatic Potential",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Cells, EMF, Internal Resistance",
+  "confidence": 0.7,
+  "rationale": "EMF is a potential difference across the cell."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Cells, EMF, Internal Resistance",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Cells in Series and in Parallel",
+  "confidence": 0.9,
+  "rationale": "Combines EMFs and internal resistances."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Resistance of a System of Resistors",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Cells in Series and in Parallel",
+  "confidence": 0.7,
+  "rationale": "Uses series and parallel combination ideas."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Cells, EMF, Internal Resistance",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Kirchhoff's Rules",
+  "confidence": 0.8,
+  "rationale": "Loop rule sums EMFs and IR drops."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Basic Properties of Electric Charge",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Kirchhoff's Rules",
+  "confidence": 0.7,
+  "rationale": "The junction rule is conservation of charge."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Kirchhoff's Rules",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Wheatstone Bridge",
+  "confidence": 0.9,
+  "rationale": "Balance condition is derived with Kirchhoff's rules."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Force on a Current-carrying Conductor in a Magnetic Field",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Magnetic Force",
+  "confidence": 0.8,
+  "rationale": "Generalises the Class 10 force on a conductor to the Lorentz force."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Vector Product of Two Vectors",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Magnetic Force",
+  "confidence": 0.85,
+  "rationale": "F = q v × B is a cross product."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Magnetic Force",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Motion in a Magnetic Field",
+  "confidence": 0.9,
+  "rationale": "Uses the Lorentz force on a moving charge."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Circular Motion",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Motion in a Magnetic Field",
+  "confidence": 0.8,
+  "rationale": "Circular orbit radius from centripetal force."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Magnetic Field due to a Current-carrying Conductor",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Magnetic Field due to a Current Element, Biot-Savart Law",
+  "confidence": 0.8,
+  "rationale": "Quantifies the Class 10 fields of current-carrying wires."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Vector Product of Two Vectors",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Magnetic Field due to a Current Element, Biot-Savart Law",
+  "confidence": 0.8,
+  "rationale": "dB ∝ dl × r is a cross product."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Magnetic Field due to a Current Element, Biot-Savart Law",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Magnetic Field on the Axis of a Circular Current Loop",
+  "confidence": 0.9,
+  "rationale": "Field is found by summing Biot-Savart contributions."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Magnetic Field due to a Current Element, Biot-Savart Law",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Ampere's Circuital Law",
+  "confidence": 0.8,
+  "rationale": "Motivated by the Biot-Savart field of a long straight wire."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Ampere's Circuital Law",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "The Solenoid",
+  "confidence": 0.9,
+  "rationale": "The solenoid field is found with Ampere's law."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Magnetic Field due to a Current-carrying Conductor",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "The Solenoid",
+  "confidence": 0.65,
+  "rationale": "The solenoid's field pattern was met in Class 10."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Magnetic Force",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Force between Two Parallel Currents, the Ampere",
+  "confidence": 0.85,
+  "rationale": "Force on one wire in the other's field."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Ampere's Circuital Law",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Force between Two Parallel Currents, the Ampere",
+  "confidence": 0.8,
+  "rationale": "Uses the field of a long straight wire."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Magnetic Force",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Torque on Current Loop, Magnetic Dipole",
+  "confidence": 0.85,
+  "rationale": "Torque arises from forces on the sides of the loop."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Torque and Angular Momentum",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Torque on Current Loop, Magnetic Dipole",
+  "confidence": 0.85,
+  "rationale": "Uses τ = r × F."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electric Dipole",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Torque on Current Loop, Magnetic Dipole",
+  "confidence": 0.65,
+  "rationale": "Magnetic dipole moment is built by analogy with the electric dipole."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Torque on Current Loop, Magnetic Dipole",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "The Moving Coil Galvanometer",
+  "confidence": 0.9,
+  "rationale": "Deflection comes from torque on the coil."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Torque on Current Loop, Magnetic Dipole",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "The Bar Magnet",
+  "confidence": 0.8,
+  "rationale": "A bar magnet is treated as a magnetic dipole like a current loop."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Magnetic Field and Field Lines",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "The Bar Magnet",
+  "confidence": 0.75,
+  "rationale": "Field lines of a bar magnet were met in Class 10."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Bar Magnet",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Magnetism and Gauss's Law",
+  "confidence": 0.8,
+  "rationale": "Closed field lines of magnets give zero net flux."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Gauss's Law",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Magnetism and Gauss's Law",
+  "confidence": 0.85,
+  "rationale": "The magnetic version parallels Gauss's law for E."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Solenoid",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Magnetisation and Magnetic Intensity",
+  "confidence": 0.8,
+  "rationale": "H and M are defined using a material-filled solenoid."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Bar Magnet",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Magnetisation and Magnetic Intensity",
+  "confidence": 0.7,
+  "rationale": "Magnetisation is magnetic moment per unit volume."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Magnetisation and Magnetic Intensity",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Magnetic Properties of Materials",
+  "confidence": 0.9,
+  "rationale": "Dia-, para- and ferromagnetism are classified by susceptibility."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Magnetic Field due to a Current-carrying Conductor",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "The Experiments of Faraday and Henry",
+  "confidence": 0.65,
+  "rationale": "Experiments use coils and their magnetic fields."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Bar Magnet",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "The Experiments of Faraday and Henry",
+  "confidence": 0.65,
+  "rationale": "Experiments move a bar magnet relative to a coil."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Experiments of Faraday and Henry",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Faraday's Law of Induction",
+  "confidence": 0.85,
+  "rationale": "The law summarises the experiments."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electric Flux",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Faraday's Law of Induction",
+  "confidence": 0.75,
+  "rationale": "Magnetic flux is defined like electric flux."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Derivatives",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Faraday's Law of Induction",
+  "confidence": 0.7,
+  "rationale": "EMF is −dΦ/dt."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Faraday's Law of Induction",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Lenz's Law and Conservation of Energy",
+  "confidence": 0.9,
+  "rationale": "Lenz's law gives the sign in Faraday's law."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Conservation of Mechanical Energy",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Lenz's Law and Conservation of Energy",
+  "confidence": 0.6,
+  "rationale": "Justified through energy conservation."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Faraday's Law of Induction",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Motional Electromotive Force",
+  "confidence": 0.85,
+  "rationale": "Motional EMF is a case of changing flux."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Magnetic Force",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Motional Electromotive Force",
+  "confidence": 0.85,
+  "rationale": "Explained by the Lorentz force on charges in the rod."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Faraday's Law of Induction",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Inductance",
+  "confidence": 0.85,
+  "rationale": "Self and mutual induction are induced EMF from changing current."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "The Solenoid",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Inductance",
+  "confidence": 0.8,
+  "rationale": "Inductances are computed for solenoids."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Faraday's Law of Induction",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "AC Generator",
+  "confidence": 0.85,
+  "rationale": "The generator induces EMF by rotating a coil."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Derivative of Polynomials and Trigonometric Functions",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "AC Generator",
+  "confidence": 0.7,
+  "rationale": "EMF NBAω sin ωt is the derivative of NBA cos ωt."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "AC Generator",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "AC Voltage Applied to a Resistor",
+  "confidence": 0.75,
+  "rationale": "Sinusoidal voltage is produced by the generator."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Ohm's Law",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "AC Voltage Applied to a Resistor",
+  "confidence": 0.8,
+  "rationale": "Current in a resistor follows Ohm's law instantaneously."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electrical Energy, Power",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "AC Voltage Applied to a Resistor",
+  "confidence": 0.7,
+  "rationale": "rms values are defined via average power."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "AC Voltage Applied to a Resistor",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Representation of AC Current and Voltage by Rotating Vectors - Phasors",
+  "confidence": 0.8,
+  "rationale": "Phasors represent sinusoidal voltage and current."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Simple Harmonic Motion and Uniform Circular Motion",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Representation of AC Current and Voltage by Rotating Vectors - Phasors",
+  "confidence": 0.75,
+  "rationale": "A phasor is a rotating vector whose projection is sinusoidal."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Representation of AC Current and Voltage by Rotating Vectors - Phasors",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "AC Voltage Applied to an Inductor",
+  "confidence": 0.85,
+  "rationale": "Phase lag is shown with phasors."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Inductance",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "AC Voltage Applied to an Inductor",
+  "confidence": 0.9,
+  "rationale": "Uses EMF L dI/dt."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Representation of AC Current and Voltage by Rotating Vectors - Phasors",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "AC Voltage Applied to a Capacitor",
+  "confidence": 0.85,
+  "rationale": "Phase lead is shown with phasors."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Capacitors and Capacitance",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "AC Voltage Applied to a Capacitor",
+  "confidence": 0.85,
+  "rationale": "Uses q = CV."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "AC Voltage Applied to an Inductor",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "AC Voltage Applied to a Series LCR Circuit",
+  "confidence": 0.9,
+  "rationale": "Combines inductive reactance."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "AC Voltage Applied to a Capacitor",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "AC Voltage Applied to a Series LCR Circuit",
+  "confidence": 0.9,
+  "rationale": "Combines capacitive reactance."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "AC Voltage Applied to a Series LCR Circuit",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Power in AC Circuit: The Power Factor",
+  "confidence": 0.85,
+  "rationale": "Power factor is cos φ of the LCR phase angle."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Inductance",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Transformers",
+  "confidence": 0.85,
+  "rationale": "A transformer works by mutual induction."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "AC Voltage Applied to a Resistor",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Transformers",
+  "confidence": 0.65,
+  "rationale": "Transformers operate on alternating voltage."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Ampere's Circuital Law",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Displacement Current",
+  "confidence": 0.9,
+  "rationale": "Displacement current corrects Ampere's law."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Capacitors and Capacitance",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Displacement Current",
+  "confidence": 0.8,
+  "rationale": "The inconsistency is shown with a charging capacitor."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Displacement Current",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electromagnetic Waves",
+  "confidence": 0.85,
+  "rationale": "Changing E producing B lets fields propagate."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Displacement Relation in a Progressive Wave",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electromagnetic Waves",
+  "confidence": 0.8,
+  "rationale": "Fields are written as sinusoidal travelling waves."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electromagnetic Waves",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electromagnetic Spectrum",
+  "confidence": 0.85,
+  "rationale": "The spectrum classifies EM waves by wavelength."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Dispersion of White Light by a Glass Prism",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electromagnetic Spectrum",
+  "confidence": 0.6,
+  "rationale": "The visible band is the spectrum of white light."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Mirror Formula and Magnification",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Reflection of Light by Spherical Mirrors",
+  "confidence": 0.9,
+  "rationale": "Revisits and derives the Class 10 mirror formula."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "The Refractive Index",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Refraction",
+  "confidence": 0.85,
+  "rationale": "Snell's law and refractive index from Class 10."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Ratios",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Refraction",
+  "confidence": 0.7,
+  "rationale": "Snell's law uses sines of angles."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Refraction",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Total Internal Reflection",
+  "confidence": 0.9,
+  "rationale": "Critical angle comes from Snell's law."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Refraction",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Refraction at Spherical Surfaces and by Lenses",
+  "confidence": 0.85,
+  "rationale": "Refraction at a curved surface uses Snell's law."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Lens Formula and Magnification",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Refraction at Spherical Surfaces and by Lenses",
+  "confidence": 0.8,
+  "rationale": "Derives the lens formula met in Class 10."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Refraction at Spherical Surfaces and by Lenses",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Power of a Lens",
+  "confidence": 0.8,
+  "rationale": "Power uses the lensmaker's focal length."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Power of a Lens",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Power of a Lens",
+  "confidence": 0.8,
+  "rationale": "Revisits power in dioptres."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Power of a Lens",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Combination of Thin Lenses in Contact",
+  "confidence": 0.85,
+  "rationale": "Powers add for lenses in contact."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Refraction at Spherical Surfaces and by Lenses",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Combination of Thin Lenses in Contact",
+  "confidence": 0.8,
+  "rationale": "Derivation uses the lens formula twice."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Refraction of Light through a Prism",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Refraction through a Prism",
+  "confidence": 0.8,
+  "rationale": "Builds on Class 10 prism refraction."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Refraction",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Refraction through a Prism",
+  "confidence": 0.85,
+  "rationale": "Minimum deviation uses Snell's law."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Refraction at Spherical Surfaces and by Lenses",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "The Microscope",
+  "confidence": 0.85,
+  "rationale": "Magnification uses the lens formula."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Power of Accommodation",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "The Microscope",
+  "confidence": 0.7,
+  "rationale": "Uses the near point D = 25 cm."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Refraction at Spherical Surfaces and by Lenses",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Telescope",
+  "confidence": 0.85,
+  "rationale": "Telescope magnification uses objective and eyepiece focal lengths."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Reflection of Light by Spherical Mirrors",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Telescope",
+  "confidence": 0.7,
+  "rationale": "Reflecting telescopes use concave mirrors."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Displacement Relation in a Progressive Wave",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Huygens Principle",
+  "confidence": 0.7,
+  "rationale": "Wavefronts are surfaces of constant phase."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Huygens Principle",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Refraction and Reflection of Plane Waves Using Huygens Principle",
+  "confidence": 0.9,
+  "rationale": "Applies Huygens construction."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Refraction",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Refraction and Reflection of Plane Waves Using Huygens Principle",
+  "confidence": 0.8,
+  "rationale": "Derives Snell's law met in ray optics."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "The Principle of Superposition of Waves",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Coherent and Incoherent Addition of Waves",
+  "confidence": 0.9,
+  "rationale": "Intensity follows from superposing waves."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Mathematics",
+  "pre_topic": "Trigonometric Functions of Sum and Difference of Two Angles",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Coherent and Incoherent Addition of Waves",
+  "confidence": 0.65,
+  "rationale": "Resultant amplitude uses the cosine of phase difference."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Coherent and Incoherent Addition of Waves",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Interference of Light Waves and Young's Experiment",
+  "confidence": 0.9,
+  "rationale": "Fringes need coherent sources."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Huygens Principle",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Diffraction",
+  "confidence": 0.85,
+  "rationale": "Secondary wavelets from the slit produce diffraction."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Interference of Light Waves and Young's Experiment",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Diffraction",
+  "confidence": 0.75,
+  "rationale": "Diffraction is compared with interference fringes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Transverse and Longitudinal Waves",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Polarisation",
+  "confidence": 0.85,
+  "rationale": "Only transverse waves can be polarised."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electromagnetic Waves",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Polarisation",
+  "confidence": 0.8,
+  "rationale": "Polarisation is the direction of the E field."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Drift of Electrons and the Origin of Resistivity",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Electron Emission",
+  "confidence": 0.65,
+  "rationale": "Free electrons in metals are introduced in current electricity."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electrostatic Potential",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Electron Emission",
+  "confidence": 0.7,
+  "rationale": "Work function is measured in electron volts."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Electron Emission",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Photoelectric Effect",
+  "confidence": 0.85,
+  "rationale": "Photoemission is one kind of electron emission."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Photoelectric Effect",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Experimental Study of Photoelectric Effect",
+  "confidence": 0.9,
+  "rationale": "Studies the effect quantitatively."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electrostatic Potential",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Experimental Study of Photoelectric Effect",
+  "confidence": 0.7,
+  "rationale": "Stopping potential measures maximum KE."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Experimental Study of Photoelectric Effect",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Photoelectric Effect and Wave Theory of Light",
+  "confidence": 0.85,
+  "rationale": "The observed results contradict wave theory."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Electromagnetic Waves",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Photoelectric Effect and Wave Theory of Light",
+  "confidence": 0.7,
+  "rationale": "Wave theory treats light as a continuous EM wave."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Photoelectric Effect and Wave Theory of Light",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Einstein's Photoelectric Equation: Energy Quantum of Radiation",
+  "confidence": 0.85,
+  "rationale": "Einstein's equation resolves wave theory's failure."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Einstein's Photoelectric Equation: Energy Quantum of Radiation",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Particle Nature of Light: The Photon",
+  "confidence": 0.9,
+  "rationale": "The photon follows from energy quanta."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Particle Nature of Light: The Photon",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Wave Nature of Matter",
+  "confidence": 0.8,
+  "rationale": "De Broglie extends wave-particle duality to matter."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Coulomb's Law",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Alpha-Particle Scattering and Rutherford's Nuclear Model of Atom",
+  "confidence": 0.8,
+  "rationale": "Scattering is by Coulomb repulsion from the nucleus."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Potential Energy of a System of Charges",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Alpha-Particle Scattering and Rutherford's Nuclear Model of Atom",
+  "confidence": 0.75,
+  "rationale": "Distance of closest approach uses electrostatic PE."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Dispersion of White Light by a Glass Prism",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Atomic Spectra",
+  "confidence": 0.6,
+  "rationale": "Spectra are obtained by dispersing light."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Alpha-Particle Scattering and Rutherford's Nuclear Model of Atom",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Bohr Model of the Hydrogen Atom",
+  "confidence": 0.8,
+  "rationale": "Bohr fixes the instability of Rutherford's model."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Circular Motion",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Bohr Model of the Hydrogen Atom",
+  "confidence": 0.8,
+  "rationale": "Electron orbit uses centripetal force from Coulomb attraction."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Torque and Angular Momentum",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Bohr Model of the Hydrogen Atom",
+  "confidence": 0.75,
+  "rationale": "Quantises angular momentum."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Bohr Model of the Hydrogen Atom",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "The Line Spectra of the Hydrogen Atom",
+  "confidence": 0.9,
+  "rationale": "Lines come from transitions between Bohr levels."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Atomic Spectra",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "The Line Spectra of the Hydrogen Atom",
+  "confidence": 0.8,
+  "rationale": "Explains the observed series."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Particle Nature of Light: The Photon",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "The Line Spectra of the Hydrogen Atom",
+  "confidence": 0.75,
+  "rationale": "Emitted photon energy is hν."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Bohr Model of the Hydrogen Atom",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "De Broglie's Explanation of Bohr's Second Postulate of Quantisation",
+  "confidence": 0.85,
+  "rationale": "Explains Bohr's postulate."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Wave Nature of Matter",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "De Broglie's Explanation of Bohr's Second Postulate of Quantisation",
+  "confidence": 0.9,
+  "rationale": "Uses the de Broglie wavelength."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Standing Waves and Normal Modes",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "De Broglie's Explanation of Bohr's Second Postulate of Quantisation",
+  "confidence": 0.8,
+  "rationale": "Orbits are standing waves."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Alpha-Particle Scattering and Rutherford's Nuclear Model of Atom",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Atomic Masses and Composition of Nucleus",
+  "confidence": 0.7,
+  "rationale": "Builds on the nuclear model."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Alpha-Particle Scattering and Rutherford's Nuclear Model of Atom",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Size of the Nucleus",
+  "confidence": 0.8,
+  "rationale": "Nuclear size was estimated from scattering."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Atomic Masses and Composition of Nucleus",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Size of the Nucleus",
+  "confidence": 0.7,
+  "rationale": "R = R0 A^(1/3) uses mass number."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Atomic Masses and Composition of Nucleus",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Mass-Energy and Nuclear Binding Energy",
+  "confidence": 0.85,
+  "rationale": "Mass defect uses nucleon masses."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Mass-Energy and Nuclear Binding Energy",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Nuclear Force",
+  "confidence": 0.75,
+  "rationale": "Binding energy curve reveals the nuclear force."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Coulomb's Law",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Nuclear Force",
+  "confidence": 0.7,
+  "rationale": "Must overcome proton Coulomb repulsion."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Atomic Masses and Composition of Nucleus",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Radioactivity",
+  "confidence": 0.7,
+  "rationale": "Decays change Z and A."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Differential Equations with Variables Separable",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Radioactivity",
+  "confidence": 0.7,
+  "rationale": "Decay law solves dN/dt = −λN."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Exponential and Logarithmic Functions",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Radioactivity",
+  "confidence": 0.7,
+  "rationale": "N = N0 e^(−λt) and half-life use exp and ln."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Mass-Energy and Nuclear Binding Energy",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Nuclear Fission",
+  "confidence": 0.9,
+  "rationale": "Energy release from binding-energy difference."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Mass-Energy and Nuclear Binding Energy",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Nuclear Fusion",
+  "confidence": 0.9,
+  "rationale": "Energy release from binding-energy difference."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Coulomb's Law",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Nuclear Fusion",
+  "confidence": 0.65,
+  "rationale": "High temperatures are needed to overcome Coulomb repulsion."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "Resistivity of Various Materials",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Classification of Metals, Conductors and Semiconductors",
+  "confidence": 0.75,
+  "rationale": "Classification is by resistivity."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Bohr Model of the Hydrogen Atom",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Classification of Metals, Conductors and Semiconductors",
+  "confidence": 0.65,
+  "rationale": "Energy bands come from atomic energy levels."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Classification of Metals, Conductors and Semiconductors",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Intrinsic Semiconductor",
+  "confidence": 0.85,
+  "rationale": "Uses the band-gap picture."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Intrinsic Semiconductor",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Extrinsic Semiconductor",
+  "confidence": 0.9,
+  "rationale": "Doping modifies an intrinsic semiconductor."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Extrinsic Semiconductor",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "p-n Junction",
+  "confidence": 0.9,
+  "rationale": "A junction joins p- and n-type material."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "p-n Junction",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Semiconductor Diode",
+  "confidence": 0.9,
+  "rationale": "A diode is a biased p-n junction."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Semiconductor Diode",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Application of Junction Diode as a Rectifier",
+  "confidence": 0.9,
+  "rationale": "Uses one-way conduction of diodes."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Physics_1",
+  "pre_topic": "AC Voltage Applied to a Resistor",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Application of Junction Diode as a Rectifier",
+  "confidence": 0.7,
+  "rationale": "Rectifies an AC input."
+ }
+]

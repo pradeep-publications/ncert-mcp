@@ -1,0 +1,385 @@
+{
+ "source_file": "kech202.pdf",
+ "chapter_title": "Organic Chemistry – Some Basic Principles and Techniques",
+ "topics": [
+  "Tetravalence of Carbon: Shapes of Organic Compounds",
+  "Structural Representations of Organic Compounds",
+  "Classification of Organic Compounds",
+  "Nomenclature of Organic Compounds",
+  "Isomerism",
+  "Fundamental Concepts in Organic Reaction Mechanism",
+  "Methods of Purification of Organic Compounds",
+  "Qualitative Analysis of Organic Compounds",
+  "Quantitative Analysis",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Tetravalence of Carbon: Shapes of Organic Compounds",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Tetravalence of Carbon: Shapes of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Tetravalence of Carbon: Shapes of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 3,
+   "topic": "Structural Representations of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Structural Representations of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Structural Representations of Organic Compounds",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Structural Representations of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 7,
+   "topic": "Classification of Organic Compounds",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 8,
+   "topic": "Classification of Organic Compounds",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 9,
+   "topic": "Nomenclature of Organic Compounds",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 10,
+   "topic": "Nomenclature of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Nomenclature of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Nomenclature of Organic Compounds",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Nomenclature of Organic Compounds",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Nomenclature of Organic Compounds",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 15,
+   "topic": "Nomenclature of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Nomenclature of Organic Compounds",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Nomenclature of Organic Compounds",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Nomenclature of Organic Compounds",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Nomenclature of Organic Compounds",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Nomenclature of Organic Compounds",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Isomerism",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Fundamental Concepts in Organic Reaction Mechanism",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Fundamental Concepts in Organic Reaction Mechanism",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Fundamental Concepts in Organic Reaction Mechanism",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 25,
+   "topic": "Fundamental Concepts in Organic Reaction Mechanism",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Fundamental Concepts in Organic Reaction Mechanism",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Fundamental Concepts in Organic Reaction Mechanism",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 28,
+   "topic": "Fundamental Concepts in Organic Reaction Mechanism",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 29,
+   "topic": "Fundamental Concepts in Organic Reaction Mechanism",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Fundamental Concepts in Organic Reaction Mechanism",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 31,
+   "topic": "Fundamental Concepts in Organic Reaction Mechanism",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 32,
+   "topic": "Fundamental Concepts in Organic Reaction Mechanism",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 33,
+   "topic": "Fundamental Concepts in Organic Reaction Mechanism",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 34,
+   "topic": "Fundamental Concepts in Organic Reaction Mechanism",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 35,
+   "topic": "Fundamental Concepts in Organic Reaction Mechanism",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 36,
+   "topic": "Methods of Purification of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 37,
+   "topic": "Methods of Purification of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 38,
+   "topic": "Methods of Purification of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 39,
+   "topic": "Methods of Purification of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 40,
+   "topic": "Methods of Purification of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 41,
+   "topic": "Methods of Purification of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 42,
+   "topic": "Methods of Purification of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 43,
+   "topic": "Methods of Purification of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 44,
+   "topic": "Methods of Purification of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 45,
+   "topic": "Qualitative Analysis of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 46,
+   "topic": "Qualitative Analysis of Organic Compounds",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 47,
+   "topic": "Quantitative Analysis",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 48,
+   "topic": "Quantitative Analysis",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 49,
+   "topic": "Quantitative Analysis",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 50,
+   "topic": "Quantitative Analysis",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 51,
+   "topic": "Quantitative Analysis",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 52,
+   "topic": "Quantitative Analysis",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 53,
+   "topic": "Quantitative Analysis",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 54,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 55,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 56,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 57,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 58,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 59,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 60,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,326 @@
+{
+ "source_file": "leph201.pdf",
+ "chapter_title": "Ray Optics and Optical Instruments",
+ "topics": [
+  "Introduction",
+  "Reflection of Light by Spherical Mirrors",
+  "Refraction",
+  "Total Internal Reflection",
+  "Refraction at Spherical Surfaces and by Lenses",
+  "Power of a Lens",
+  "Combination of Thin Lenses in Contact",
+  "Refraction through a Prism",
+  "The Microscope",
+  "Telescope",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Introduction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Reflection of Light by Spherical Mirrors",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Reflection of Light by Spherical Mirrors",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Reflection of Light by Spherical Mirrors",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Reflection of Light by Spherical Mirrors",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Reflection of Light by Spherical Mirrors",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "Reflection of Light by Spherical Mirrors",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Reflection of Light by Spherical Mirrors",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Reflection of Light by Spherical Mirrors",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Refraction",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Refraction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Refraction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Total Internal Reflection",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Total Internal Reflection",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Total Internal Reflection",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 15,
+   "topic": "Total Internal Reflection",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 16,
+   "topic": "Total Internal Reflection",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 17,
+   "topic": "Total Internal Reflection",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 18,
+   "topic": "Refraction at Spherical Surfaces and by Lenses",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 19,
+   "topic": "Refraction at Spherical Surfaces and by Lenses",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 20,
+   "topic": "Refraction at Spherical Surfaces and by Lenses",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 21,
+   "topic": "Refraction at Spherical Surfaces and by Lenses",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 22,
+   "topic": "Refraction at Spherical Surfaces and by Lenses",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 23,
+   "topic": "Refraction at Spherical Surfaces and by Lenses",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Power of a Lens",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 25,
+   "topic": "Power of a Lens",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Power of a Lens",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Combination of Thin Lenses in Contact",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 28,
+   "topic": "Refraction through a Prism",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 29,
+   "topic": "Refraction through a Prism",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Refraction through a Prism",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 31,
+   "topic": "The Microscope",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 32,
+   "topic": "The Microscope",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 33,
+   "topic": "The Microscope",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 34,
+   "topic": "The Microscope",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 35,
+   "topic": "Telescope",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 36,
+   "topic": "Telescope",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 37,
+   "topic": "Telescope",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 38,
+   "topic": "Telescope",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 39,
+   "topic": "Telescope",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 40,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 41,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 42,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 43,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 44,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 45,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 46,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 47,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 48,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 49,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 50,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  }
+ ]
+}

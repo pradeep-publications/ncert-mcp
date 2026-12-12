@@ -1,0 +1,18 @@
+code	grade	subject	expected_chapters	book_title
+iemh1	9	Mathematics	8	Mathematics (Ganita Manjari)
+iesc1	9	Science	13	Science (Exploration)
+jemh1	10	Mathematics	14	Mathematics
+jesc1	10	Science	13	Science
+kemh1	11	Mathematics	14	Mathematics
+keph1	11	Physics_1	7	Physics Part I
+keph2	11	Physics_2	7	Physics Part II
+kech1	11	Chemistry_1	6	Chemistry Part I
+kech2	11	Chemistry_2	3	Chemistry Part II
+kebo1	11	Biology	19	Biology
+lemh1	12	Mathematics_1	6	Mathematics Part I
+lemh2	12	Mathematics_2	7	Mathematics Part II
+leph1	12	Physics_1	8	Physics Part I
+leph2	12	Physics_2	6	Physics Part II
+lech1	12	Chemistry_1	5	Chemistry Part I
+lech2	12	Chemistry_2	5	Chemistry Part II
+lebo1	12	Biology	13	Biology

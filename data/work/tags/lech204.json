@@ -1,0 +1,184 @@
+{
+ "source_file": "lech204.pdf",
+ "chapter_title": "Amines",
+ "topics": [
+  "Structure and Classification of Amines",
+  "Nomenclature of Amines",
+  "Preparation of Amines",
+  "Physical Properties of Amines",
+  "Chemical Reactions of Amines",
+  "Diazonium Salts",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Structure and Classification of Amines",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Structure and Classification of Amines",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Structure and Classification of Amines",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Nomenclature of Amines",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Preparation of Amines",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Preparation of Amines",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Preparation of Amines",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Physical Properties of Amines",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 8,
+   "topic": "Preparation of Amines",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Physical Properties of Amines",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Chemical Reactions of Amines",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Chemical Reactions of Amines",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 12,
+   "topic": "Chemical Reactions of Amines",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 13,
+   "topic": "Chemical Reactions of Amines",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 14,
+   "topic": "Chemical Reactions of Amines",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Chemical Reactions of Amines",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Chemical Reactions of Amines",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Chemical Reactions of Amines",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Diazonium Salts",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Chemical Reactions of Amines",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Diazonium Salts",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Diazonium Salts",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Diazonium Salts",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Diazonium Salts",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 25,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  }
+ ]
+}

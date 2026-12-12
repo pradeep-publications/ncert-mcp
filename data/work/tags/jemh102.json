@@ -1,0 +1,84 @@
+{
+ "source_file": "jemh102.pdf",
+ "chapter_title": "Polynomials",
+ "topics": [
+  "Introduction to Polynomials",
+  "Geometrical Meaning of the Zeroes of a Polynomial",
+  "Relationship between Zeroes and Coefficients of a Polynomial",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Introduction to Polynomials",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Introduction to Polynomials",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Geometrical Meaning of the Zeroes of a Polynomial",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Geometrical Meaning of the Zeroes of a Polynomial",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Geometrical Meaning of the Zeroes of a Polynomial",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Geometrical Meaning of the Zeroes of a Polynomial",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Relationship between Zeroes and Coefficients of a Polynomial",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 7,
+   "topic": "Relationship between Zeroes and Coefficients of a Polynomial",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Relationship between Zeroes and Coefficients of a Polynomial",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Relationship between Zeroes and Coefficients of a Polynomial",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Relationship between Zeroes and Coefficients of a Polynomial",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 11,
+   "topic": "Summary",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+# ── Environment & secrets ─────────────────────────────────────────────────────
+.env
+.env.local
+.dev.vars
+.agents/
+.codex/
+gpt description.md
+
+# ── Data & PDFs ───────────────────────────────────────────────────────────────
+# Local build: keep the built index and the work files, not the downloaded PDFs
+data/raw/
+*.pdf
+*.sqlite
+*.db
+!data/content.db
+.wrangler/
+
+# ── Node & Bun ────────────────────────────────────────────────────────────────
+node_modules/
+bun.lockb
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ── Vercel ────────────────────────────────────────────────────────────────────
+.vercel/
+build/
+dist/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ── Logs & temp ───────────────────────────────────────────────────────────────
+*.log
+/tmp/
+nohup.out

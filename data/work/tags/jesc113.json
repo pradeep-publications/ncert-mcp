@@ -1,0 +1,115 @@
+{
+ "source_file": "jesc113.pdf",
+ "chapter_title": "Our Environment",
+ "topics": [
+  "Ecosystem – What Are Its Components?",
+  "Food Chains and Webs",
+  "Ozone Layer and How It Is Getting Depleted",
+  "Managing the Garbage We Produce",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Ecosystem – What Are Its Components?",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Ecosystem – What Are Its Components?",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Ecosystem – What Are Its Components?",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Ecosystem – What Are Its Components?",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Food Chains and Webs",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Food Chains and Webs",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Food Chains and Webs",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Food Chains and Webs",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Ozone Layer and How It Is Getting Depleted",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Ozone Layer and How It Is Getting Depleted",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Managing the Garbage We Produce",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 11,
+   "topic": "Managing the Garbage We Produce",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 12,
+   "topic": "Managing the Garbage We Produce",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Managing the Garbage We Produce",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 14,
+   "topic": "Managing the Garbage We Produce",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 15,
+   "topic": "Managing the Garbage We Produce",
+   "bloom_level": "evaluate",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  }
+ ]
+}

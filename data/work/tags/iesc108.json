@@ -1,0 +1,230 @@
+{
+ "source_file": "iesc108.pdf",
+ "chapter_title": "Journey Inside the Atom",
+ "topics": [
+  "Rediscovering the Roots of Atomic Theory",
+  "Thomson's Model of an Atom",
+  "Rutherford's Gold Foil Experiment and Nuclear Model",
+  "Bohr's Model of the Atom",
+  "Mass of an Atom and Discovery of the Neutron",
+  "Symbols of Elements",
+  "Atomic Number and Mass Number",
+  "Distribution of Electrons in Shells",
+  "Valency",
+  "Isotopes and Isobars",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Rediscovering the Roots of Atomic Theory",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Rediscovering the Roots of Atomic Theory",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Rediscovering the Roots of Atomic Theory",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Thomson's Model of an Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Thomson's Model of an Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Rutherford's Gold Foil Experiment and Nuclear Model",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Rutherford's Gold Foil Experiment and Nuclear Model",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Rutherford's Gold Foil Experiment and Nuclear Model",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Rutherford's Gold Foil Experiment and Nuclear Model",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Rutherford's Gold Foil Experiment and Nuclear Model",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Rutherford's Gold Foil Experiment and Nuclear Model",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Bohr's Model of the Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Bohr's Model of the Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Mass of an Atom and Discovery of the Neutron",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Mass of an Atom and Discovery of the Neutron",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Symbols of Elements",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 16,
+   "topic": "Symbols of Elements",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 17,
+   "topic": "Symbols of Elements",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 18,
+   "topic": "Atomic Number and Mass Number",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Atomic Number and Mass Number",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Distribution of Electrons in Shells",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Distribution of Electrons in Shells",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Valency",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Valency",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Isotopes and Isobars",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 25,
+   "topic": "Isotopes and Isobars",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Isotopes and Isobars",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Isotopes and Isobars",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 28,
+   "topic": "Isotopes and Isobars",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 29,
+   "topic": "Bohr's Model of the Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 31,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 32,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 33,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 34,
+   "topic": "Exercises",
+   "bloom_level": "create",
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,254 @@
+{
+ "source_file": "iemh106.pdf",
+ "chapter_title": "Measuring Space: Perimeter and Area",
+ "topics": [
+  "Perimeter of a Shape",
+  "Perimeter of a Circle and the Number π",
+  "Length of an Arc of a Circle",
+  "Problems, Puzzles and Paradoxes on Perimeter",
+  "Area of a Rectangle and a Parallelogram",
+  "Area of a Triangle",
+  "Heron’s Formula and Brahmagupta’s Formula",
+  "Squaring a Rectangle",
+  "Area of a Circle",
+  "Area of a Sector of a Circle",
+  "Exercises",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Perimeter of a Shape",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Perimeter of a Shape",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Perimeter of a Circle and the Number π",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Perimeter of a Circle and the Number π",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Perimeter of a Circle and the Number π",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Perimeter of a Circle and the Number π",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "Perimeter of a Circle and the Number π",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 7,
+   "topic": "Perimeter of a Circle and the Number π",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Perimeter of a Circle and the Number π",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 9,
+   "topic": "Length of an Arc of a Circle",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 10,
+   "topic": "Length of an Arc of a Circle",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Problems, Puzzles and Paradoxes on Perimeter",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Problems, Puzzles and Paradoxes on Perimeter",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Problems, Puzzles and Paradoxes on Perimeter",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Area of a Rectangle and a Parallelogram",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 15,
+   "topic": "Area of a Triangle",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 16,
+   "topic": "Area of a Triangle",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Area of a Triangle",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Heron’s Formula and Brahmagupta’s Formula",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Heron’s Formula and Brahmagupta’s Formula",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Heron’s Formula and Brahmagupta’s Formula",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 21,
+   "topic": "Heron’s Formula and Brahmagupta’s Formula",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 22,
+   "topic": "Heron’s Formula and Brahmagupta’s Formula",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 23,
+   "topic": "Heron’s Formula and Brahmagupta’s Formula",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 24,
+   "topic": "Heron’s Formula and Brahmagupta’s Formula",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 25,
+   "topic": "Squaring a Rectangle",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Area of a Triangle",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Area of a Triangle",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 28,
+   "topic": "Area of a Circle",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 29,
+   "topic": "Area of a Circle",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Area of a Circle",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 31,
+   "topic": "Area of a Sector of a Circle",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 32,
+   "topic": "Area of a Sector of a Circle",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 33,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 34,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 35,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 36,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 37,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 38,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

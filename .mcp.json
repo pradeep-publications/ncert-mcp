@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ncert": {
+      "command": "bun",
+      "args": ["run", "src/mcp.ts"]
+    }
+  }
+}

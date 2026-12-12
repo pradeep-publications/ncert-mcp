@@ -1,0 +1,169 @@
+{
+ "source_file": "jesc101.pdf",
+ "chapter_title": "Chemical Reactions and Equations",
+ "topics": [
+  "Introduction to Chemical Reactions",
+  "Writing a Chemical Equation",
+  "Balanced Chemical Equations",
+  "Combination Reaction",
+  "Decomposition Reaction",
+  "Displacement Reaction",
+  "Double Displacement Reaction",
+  "Oxidation and Reduction",
+  "Corrosion and Rancidity",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Introduction to Chemical Reactions",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Introduction to Chemical Reactions",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Writing a Chemical Equation",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Writing a Chemical Equation",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Balanced Chemical Equations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Balanced Chemical Equations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Balanced Chemical Equations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Balanced Chemical Equations",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Combination Reaction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 9,
+   "topic": "Balanced Chemical Equations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Balanced Chemical Equations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Combination Reaction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 12,
+   "topic": "Combination Reaction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 13,
+   "topic": "Decomposition Reaction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 14,
+   "topic": "Decomposition Reaction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 15,
+   "topic": "Decomposition Reaction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 16,
+   "topic": "Displacement Reaction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 17,
+   "topic": "Decomposition Reaction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Oxidation and Reduction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Double Displacement Reaction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Oxidation and Reduction",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Corrosion and Rancidity",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 22,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 23,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "source_file": "jesc108.pdf",
+ "chapter_title": "Heredity",
+ "topics": [
+  "Accumulation of Variation During Reproduction",
+  "Inherited Traits",
+  "Rules for the Inheritance of Traits – Mendel's Contributions",
+  "How Do These Traits Get Expressed?",
+  "Sex Determination",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Accumulation of Variation During Reproduction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Accumulation of Variation During Reproduction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Inherited Traits",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Rules for the Inheritance of Traits – Mendel's Contributions",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Rules for the Inheritance of Traits – Mendel's Contributions",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Rules for the Inheritance of Traits – Mendel's Contributions",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Rules for the Inheritance of Traits – Mendel's Contributions",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 7,
+   "topic": "How Do These Traits Get Expressed?",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 8,
+   "topic": "How Do These Traits Get Expressed?",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 9,
+   "topic": "Sex Determination",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Sex Determination",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  }
+ ]
+}

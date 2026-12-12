@@ -1,0 +1,276 @@
+{
+ "source_file": "lech103.pdf",
+ "chapter_title": "Chemical Kinetics",
+ "topics": [
+  "Rate of a Chemical Reaction",
+  "Rate Law and Order of a Reaction",
+  "Molecularity of a Reaction",
+  "Integrated Rate Equations",
+  "Half-Life of a Reaction",
+  "Temperature Dependence of the Rate of a Reaction",
+  "Effect of Catalyst",
+  "Collision Theory of Chemical Reactions",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Rate of a Chemical Reaction",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Rate of a Chemical Reaction",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Rate of a Chemical Reaction",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Rate of a Chemical Reaction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Rate of a Chemical Reaction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Rate of a Chemical Reaction",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Rate of a Chemical Reaction",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Rate of a Chemical Reaction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Rate of a Chemical Reaction",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Rate of a Chemical Reaction",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Rate Law and Order of a Reaction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Rate Law and Order of a Reaction",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Rate Law and Order of a Reaction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Rate Law and Order of a Reaction",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Molecularity of a Reaction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Molecularity of a Reaction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Molecularity of a Reaction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Molecularity of a Reaction",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Molecularity of a Reaction",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Integrated Rate Equations",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 20,
+   "topic": "Integrated Rate Equations",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 21,
+   "topic": "Integrated Rate Equations",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 22,
+   "topic": "Integrated Rate Equations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Integrated Rate Equations",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 24,
+   "topic": "Half-Life of a Reaction",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 25,
+   "topic": "Half-Life of a Reaction",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Temperature Dependence of the Rate of a Reaction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Integrated Rate Equations",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 28,
+   "topic": "Temperature Dependence of the Rate of a Reaction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 29,
+   "topic": "Temperature Dependence of the Rate of a Reaction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Temperature Dependence of the Rate of a Reaction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 31,
+   "topic": "Temperature Dependence of the Rate of a Reaction",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 32,
+   "topic": "Effect of Catalyst",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 33,
+   "topic": "Collision Theory of Chemical Reactions",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 34,
+   "topic": "Collision Theory of Chemical Reactions",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 35,
+   "topic": "Collision Theory of Chemical Reactions",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 36,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 37,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 38,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 39,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 40,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 41,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 42,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  }
+ ]
+}

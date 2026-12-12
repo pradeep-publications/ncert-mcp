@@ -1,0 +1,3022 @@
+[
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Classification of Mixtures",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Concentration of a Solution",
+  "confidence": 0.7,
+  "rationale": "Concentration is defined for solutions, the homogeneous mixtures classified first."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Concentration of a Solution",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Solubility",
+  "confidence": 0.75,
+  "rationale": "Solubility is the maximum concentration a solvent can hold at a given temperature."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Solubility",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Crystallization",
+  "confidence": 0.85,
+  "rationale": "Crystallization relies on solubility falling as a saturated solution cools or evaporates."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Classification of Mixtures",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Distillation",
+  "confidence": 0.65,
+  "rationale": "Distillation separates components of a homogeneous liquid mixture."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Classification of Mixtures",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Separation of Heterogeneous Mixtures",
+  "confidence": 0.75,
+  "rationale": "Separation methods follow from recognising a mixture as heterogeneous."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Classification of Mixtures",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Suspensions",
+  "confidence": 0.75,
+  "rationale": "A suspension is a type of heterogeneous mixture."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Suspensions",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Colloids",
+  "confidence": 0.7,
+  "rationale": "Colloids are understood by particle size between solutions and suspensions."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Colloids",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Tyndall Effect",
+  "confidence": 0.9,
+  "rationale": "The Tyndall effect is light scattering by colloidal particles."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Rediscovering the Roots of Atomic Theory",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Thomson's Model of an Atom",
+  "confidence": 0.7,
+  "rationale": "Thomson's model builds on the idea of atoms as constituents of matter."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Thomson's Model of an Atom",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Rutherford's Gold Foil Experiment and Nuclear Model",
+  "confidence": 0.85,
+  "rationale": "Rutherford's experiment tested and overturned Thomson's model."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Rutherford's Gold Foil Experiment and Nuclear Model",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Bohr's Model of the Atom",
+  "confidence": 0.9,
+  "rationale": "Bohr's model fixes the stability problem of Rutherford's nuclear atom."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Rutherford's Gold Foil Experiment and Nuclear Model",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Mass of an Atom and Discovery of the Neutron",
+  "confidence": 0.7,
+  "rationale": "The neutron explains the mass of the nucleus found by Rutherford."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Mass of an Atom and Discovery of the Neutron",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Atomic Number and Mass Number",
+  "confidence": 0.85,
+  "rationale": "Mass number counts protons plus neutrons."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Bohr's Model of the Atom",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Distribution of Electrons in Shells",
+  "confidence": 0.85,
+  "rationale": "Shell filling uses Bohr's energy levels."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Distribution of Electrons in Shells",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Valency",
+  "confidence": 0.9,
+  "rationale": "Valency is read from the number of valence-shell electrons."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Atomic Number and Mass Number",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Isotopes and Isobars",
+  "confidence": 0.95,
+  "rationale": "Isotopes and isobars are defined by atomic and mass numbers."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Law of Conservation of Mass",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Dalton's Atomic Theory",
+  "confidence": 0.8,
+  "rationale": "Dalton's theory was proposed to explain the laws of chemical combination."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Law of Constant Proportions",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Dalton's Atomic Theory",
+  "confidence": 0.8,
+  "rationale": "Dalton's theory was proposed to explain the laws of chemical combination."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Valency",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Covalent Bonding",
+  "confidence": 0.85,
+  "rationale": "Covalent bonds form by sharing valence electrons to complete octets."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Valency",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Ionic Bonding",
+  "confidence": 0.85,
+  "rationale": "Ionic bonds form by transfer of valence electrons to reach octets."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Ionic Bonding",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Writing Chemical Formulae",
+  "confidence": 0.7,
+  "rationale": "Formulae of ionic compounds balance ion charges."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Ionic Bonding",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Properties of Ionic and Covalent Compounds",
+  "confidence": 0.85,
+  "rationale": "Properties of ionic compounds follow from ionic bonding."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Covalent Bonding",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Properties of Ionic and Covalent Compounds",
+  "confidence": 0.85,
+  "rationale": "Properties of covalent compounds follow from covalent bonding."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Writing Chemical Formulae",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Molecular Mass and Formula Unit Mass",
+  "confidence": 0.85,
+  "rationale": "Molecular mass is summed from the formula."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Atomic Number and Mass Number",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Molecular Mass and Formula Unit Mass",
+  "confidence": 0.7,
+  "rationale": "Molecular mass is built from atomic masses."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Introduction to Chemical Reactions",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Writing a Chemical Equation",
+  "confidence": 0.8,
+  "rationale": "An equation is the symbolic record of a chemical reaction."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Writing Chemical Formulae",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Writing a Chemical Equation",
+  "confidence": 0.9,
+  "rationale": "Chemical equations are written with correct formulae of reactants and products."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Writing a Chemical Equation",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Balanced Chemical Equations",
+  "confidence": 0.9,
+  "rationale": "Balancing starts from a skeletal equation."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Law of Conservation of Mass",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Balanced Chemical Equations",
+  "confidence": 0.85,
+  "rationale": "Equations are balanced because mass is conserved."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Writing a Chemical Equation",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Combination Reaction",
+  "confidence": 0.7,
+  "rationale": "Reaction types are classified from their equations."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Writing a Chemical Equation",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Decomposition Reaction",
+  "confidence": 0.7,
+  "rationale": "Reaction types are classified from their equations."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Writing a Chemical Equation",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Displacement Reaction",
+  "confidence": 0.7,
+  "rationale": "Reaction types are classified from their equations."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Displacement Reaction",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Double Displacement Reaction",
+  "confidence": 0.75,
+  "rationale": "Double displacement extends single displacement to an exchange of ions."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Combination Reaction",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Oxidation and Reduction",
+  "confidence": 0.65,
+  "rationale": "Oxidation is first met as gain of oxygen in combination reactions."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Oxidation and Reduction",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Corrosion and Rancidity",
+  "confidence": 0.9,
+  "rationale": "Corrosion and rancidity are everyday oxidation processes."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Acid-Base Indicators",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Chemical Properties of Acids and Bases",
+  "confidence": 0.7,
+  "rationale": "Indicators are used to detect acids and bases in their reactions."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Double Displacement Reaction",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Chemical Properties of Acids and Bases",
+  "confidence": 0.75,
+  "rationale": "Neutralisation is a double displacement reaction."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Chemical Properties of Acids and Bases",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "What Do All Acids and All Bases Have in Common?",
+  "confidence": 0.8,
+  "rationale": "The common H+ and OH- ions are inferred from shared reactions."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Properties of Ionic and Covalent Compounds",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "What Do All Acids and All Bases Have in Common?",
+  "confidence": 0.7,
+  "rationale": "Conduction by acid solutions is explained by ions, as for ionic compounds."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "What Do All Acids and All Bases Have in Common?",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Strength of Acid or Base Solutions: the pH Scale",
+  "confidence": 0.85,
+  "rationale": "pH measures the concentration of H+ ions."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Concentration of a Solution",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Strength of Acid or Base Solutions: the pH Scale",
+  "confidence": 0.65,
+  "rationale": "pH expresses a concentration of ions in solution."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Strength of Acid or Base Solutions: the pH Scale",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Importance of pH in Everyday Life",
+  "confidence": 0.9,
+  "rationale": "Everyday uses of pH need the pH scale."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Strength of Acid or Base Solutions: the pH Scale",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Family of Salts and pH of Salts",
+  "confidence": 0.85,
+  "rationale": "The pH of salt solutions is read on the pH scale."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Family of Salts and pH of Salts",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Chemicals from Common Salt",
+  "confidence": 0.7,
+  "rationale": "Chemicals from common salt extend the study of salts."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Crystallization",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Water of Crystallisation",
+  "confidence": 0.75,
+  "rationale": "Water of crystallisation is water held in crystals formed by crystallization."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Family of Salts and pH of Salts",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Water of Crystallisation",
+  "confidence": 0.65,
+  "rationale": "Hydrated salts are a feature of the salt family."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Chemical Properties of Acids and Bases",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Chemical Properties of Metals",
+  "confidence": 0.7,
+  "rationale": "Reactions of metals with acids extend acid properties."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Chemical Properties of Metals",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "The Reactivity Series",
+  "confidence": 0.9,
+  "rationale": "The reactivity series ranks metals by the reactions studied."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Ionic Bonding",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "How Do Metals and Non-metals React?",
+  "confidence": 0.9,
+  "rationale": "Metals and non-metals react by electron transfer to form ionic compounds."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "The Reactivity Series",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Occurrence and Extraction of Metals",
+  "confidence": 0.9,
+  "rationale": "The extraction method depends on the metal's place in the reactivity series."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Oxidation and Reduction",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Occurrence and Extraction of Metals",
+  "confidence": 0.85,
+  "rationale": "Extraction reduces metal oxides to metals."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Corrosion and Rancidity",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Corrosion and Its Prevention",
+  "confidence": 0.85,
+  "rationale": "Prevention of corrosion builds on corrosion as oxidation."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Chemical Properties of Metals",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Corrosion and Its Prevention",
+  "confidence": 0.7,
+  "rationale": "Corrosion is the reaction of metals with air and moisture."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Covalent Bonding",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Bonding in Carbon – The Covalent Bond",
+  "confidence": 0.95,
+  "rationale": "Carbon's bonding is covalent electron sharing."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Bonding in Carbon – The Covalent Bond",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Versatile Nature of Carbon",
+  "confidence": 0.85,
+  "rationale": "Catenation and tetravalence follow from carbon's covalent bonding."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Versatile Nature of Carbon",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Chains, Branches and Rings",
+  "confidence": 0.85,
+  "rationale": "Chains, branches and rings result from catenation."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Chains, Branches and Rings",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Functional Groups and Homologous Series",
+  "confidence": 0.8,
+  "rationale": "Functional groups are attached to carbon chains of a homologous series."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Functional Groups and Homologous Series",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Nomenclature of Carbon Compounds",
+  "confidence": 0.9,
+  "rationale": "Names are built from chain length and functional group."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Functional Groups and Homologous Series",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Chemical Properties of Carbon Compounds",
+  "confidence": 0.75,
+  "rationale": "Reactions of carbon compounds depend on their functional groups."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Oxidation and Reduction",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Chemical Properties of Carbon Compounds",
+  "confidence": 0.7,
+  "rationale": "Combustion and oxidation of carbon compounds are redox processes."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Functional Groups and Homologous Series",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Ethanol and Ethanoic Acid",
+  "confidence": 0.8,
+  "rationale": "Ethanol and ethanoic acid are studied as alcohol and carboxylic acid groups."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Chemical Properties of Acids and Bases",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Ethanol and Ethanoic Acid",
+  "confidence": 0.7,
+  "rationale": "Ethanoic acid's reactions with bases and carbonates are acid properties."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Ethanol and Ethanoic Acid",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Soaps and Detergents",
+  "confidence": 0.75,
+  "rationale": "Soaps are made by saponification of esters, met with ethanoic acid."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Classification of Mixtures",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Nature of Matter",
+  "confidence": 0.85,
+  "rationale": "Classification of matter into mixtures and pure substances is revisited."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "The Language of Science: Symbols, Mathematics and Units",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Properties of Matter and Their Measurement",
+  "confidence": 0.75,
+  "rationale": "Measurement in SI units builds on units met in Class 9."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Properties of Matter and Their Measurement",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Uncertainty in Measurement",
+  "confidence": 0.8,
+  "rationale": "Uncertainty and significant figures apply to measured quantities."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Dalton's Atomic Theory",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Laws of Chemical Combinations and Dalton's Atomic Theory",
+  "confidence": 0.9,
+  "rationale": "Class 11 extends the laws and theory met in Class 9."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Molecular Mass and Formula Unit Mass",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Atomic and Molecular Masses",
+  "confidence": 0.9,
+  "rationale": "Molecular and formula masses are extended with the atomic mass unit."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Isotopes and Isobars",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Atomic and Molecular Masses",
+  "confidence": 0.75,
+  "rationale": "Average atomic mass is weighted over isotopes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Atomic and Molecular Masses",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Mole Concept and Molar Masses",
+  "confidence": 0.9,
+  "rationale": "Molar mass is the atomic or molecular mass in grams per mole."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Mole Concept and Molar Masses",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Percentage Composition and Empirical Formula",
+  "confidence": 0.85,
+  "rationale": "Empirical formulae are found by converting mass percentages to moles."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Mole Concept and Molar Masses",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Stoichiometry and Stoichiometric Calculations",
+  "confidence": 0.9,
+  "rationale": "Stoichiometric calculations are done in moles."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Balanced Chemical Equations",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Stoichiometry and Stoichiometric Calculations",
+  "confidence": 0.9,
+  "rationale": "Stoichiometry reads mole ratios from balanced equations."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Mass of an Atom and Discovery of the Neutron",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Discovery of Sub-atomic Particles",
+  "confidence": 0.75,
+  "rationale": "The discovery of electron, proton and neutron is treated in more depth."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Discovery of Sub-atomic Particles",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Atomic Models",
+  "confidence": 0.75,
+  "rationale": "Atomic models arrange the discovered sub-atomic particles."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Atomic Models",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Developments Leading to the Bohr's Model of Atom",
+  "confidence": 0.7,
+  "rationale": "Shortcomings of Rutherford's model motivate the new developments."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Characteristics of a Sound Wave",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Developments Leading to the Bohr's Model of Atom",
+  "confidence": 0.65,
+  "rationale": "Wavelength, frequency and wave speed are used to describe radiation."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Dispersion of White Light by a Glass Prism",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Developments Leading to the Bohr's Model of Atom",
+  "confidence": 0.65,
+  "rationale": "Continuous and line spectra extend the spectrum seen with a prism."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Developments Leading to the Bohr's Model of Atom",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Bohr's Model for Hydrogen Atom",
+  "confidence": 0.9,
+  "rationale": "Bohr's model uses quantisation of energy and the hydrogen spectrum."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Bohr's Model of the Atom",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Bohr's Model for Hydrogen Atom",
+  "confidence": 0.85,
+  "rationale": "The qualitative Bohr model of Class 9 is made quantitative."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Bohr's Model for Hydrogen Atom",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Towards Quantum Mechanical Model of the Atom",
+  "confidence": 0.85,
+  "rationale": "Limitations of Bohr's model lead to dual nature and uncertainty."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Towards Quantum Mechanical Model of the Atom",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Quantum Mechanical Model of Atom",
+  "confidence": 0.9,
+  "rationale": "The quantum model rests on de Broglie's relation and the uncertainty principle."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Quantum Mechanical Model of Atom",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Orbitals and Quantum Numbers",
+  "confidence": 0.9,
+  "rationale": "Orbitals and quantum numbers come from solving the Schrodinger equation."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Orbitals and Quantum Numbers",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Shapes of Atomic Orbitals",
+  "confidence": 0.9,
+  "rationale": "Orbital shapes are labelled by l and m quantum numbers."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Orbitals and Quantum Numbers",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Energies of Orbitals",
+  "confidence": 0.85,
+  "rationale": "Orbital energies depend on n and l."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Energies of Orbitals",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Filling of Orbitals and Electronic Configuration of Atoms",
+  "confidence": 0.9,
+  "rationale": "The aufbau order follows orbital energies."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Distribution of Electrons in Shells",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Filling of Orbitals and Electronic Configuration of Atoms",
+  "confidence": 0.7,
+  "rationale": "Subshell configurations refine the shell distribution of Class 9."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Atomic and Molecular Masses",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Genesis of Periodic Classification",
+  "confidence": 0.7,
+  "rationale": "Early classifications, including Mendeleev's, ordered elements by atomic mass."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Genesis of Periodic Classification",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Modern Periodic Law and the Present Form of the Periodic Table",
+  "confidence": 0.8,
+  "rationale": "The modern law corrects Mendeleev's table."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Modern Periodic Law and the Present Form of the Periodic Table",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Nomenclature of Elements with Atomic Numbers > 100",
+  "confidence": 0.75,
+  "rationale": "IUPAC names follow the atomic-number ordering."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Filling of Orbitals and Electronic Configuration of Atoms",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Electronic Configurations of Elements and the Periodic Table",
+  "confidence": 0.95,
+  "rationale": "The periodic table is explained by electronic configurations."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Modern Periodic Law and the Present Form of the Periodic Table",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Electronic Configurations of Elements and the Periodic Table",
+  "confidence": 0.8,
+  "rationale": "Periods and groups are linked to configurations."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Electronic Configurations of Elements and the Periodic Table",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Electronic Configurations and Types of Elements: s-, p-, d-, f-Blocks",
+  "confidence": 0.9,
+  "rationale": "Blocks are defined by the subshell being filled."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Electronic Configurations of Elements and the Periodic Table",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Periodic Trends in Physical Properties",
+  "confidence": 0.85,
+  "rationale": "Trends in radius and ionisation enthalpy follow from configurations."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Periodic Trends in Physical Properties",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Periodic Trends in Chemical Properties",
+  "confidence": 0.8,
+  "rationale": "Chemical trends follow from ionisation enthalpy and electronegativity."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Covalent Bonding",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Kössel-Lewis Approach to Chemical Bonding",
+  "confidence": 0.85,
+  "rationale": "Lewis structures formalise the octet-based covalent bonding of Class 9."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Ionic Bonding",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Kössel-Lewis Approach to Chemical Bonding",
+  "confidence": 0.8,
+  "rationale": "Kössel's approach formalises electron transfer seen in Class 9."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Kössel-Lewis Approach to Chemical Bonding",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Ionic or Electrovalent Bond",
+  "confidence": 0.8,
+  "rationale": "The ionic bond is the Kössel electron-transfer case."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Periodic Trends in Physical Properties",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Ionic or Electrovalent Bond",
+  "confidence": 0.85,
+  "rationale": "Ionic bond formation depends on ionisation enthalpy and electron gain enthalpy."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Kössel-Lewis Approach to Chemical Bonding",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Bond Parameters",
+  "confidence": 0.75,
+  "rationale": "Bond order, resonance and polarity are read from Lewis structures."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Periodic Trends in Physical Properties",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Bond Parameters",
+  "confidence": 0.75,
+  "rationale": "Bond polarity and length use electronegativity and atomic radii."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Kössel-Lewis Approach to Chemical Bonding",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "The Valence Shell Electron Pair Repulsion (VSEPR) Theory",
+  "confidence": 0.85,
+  "rationale": "VSEPR counts bond pairs and lone pairs from Lewis structures."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Shapes of Atomic Orbitals",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Valence Bond Theory",
+  "confidence": 0.9,
+  "rationale": "Valence bond theory explains bonds as overlap of atomic orbitals."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Valence Bond Theory",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Hybridisation",
+  "confidence": 0.9,
+  "rationale": "Hybridisation extends orbital overlap to mixed orbitals."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "The Valence Shell Electron Pair Repulsion (VSEPR) Theory",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Hybridisation",
+  "confidence": 0.7,
+  "rationale": "Hybridisation explains the geometries predicted by VSEPR."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Shapes of Atomic Orbitals",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Molecular Orbital Theory",
+  "confidence": 0.8,
+  "rationale": "Molecular orbitals are linear combinations of atomic orbitals."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Filling of Orbitals and Electronic Configuration of Atoms",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Molecular Orbital Theory",
+  "confidence": 0.7,
+  "rationale": "MO filling uses aufbau, Pauli and Hund's rules."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Molecular Orbital Theory",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Bonding in Some Homonuclear Diatomic Molecules",
+  "confidence": 0.95,
+  "rationale": "MO diagrams are applied to H2, O2, N2 and others."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Bond Parameters",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Hydrogen Bonding",
+  "confidence": 0.75,
+  "rationale": "Hydrogen bonds arise from strongly polar bonds."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Forms of Energy",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Thermodynamic Terms",
+  "confidence": 0.7,
+  "rationale": "System, surroundings and internal energy build on forms of energy."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Heat, Internal Energy and Work",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Thermodynamic Terms",
+  "confidence": 0.7,
+  "rationale": "Internal energy, heat and work are the quantities defined as thermodynamic terms."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Thermodynamic Terms",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Applications of the First Law: Work and Enthalpy",
+  "confidence": 0.9,
+  "rationale": "Work and enthalpy are defined using state functions and the first law."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Ideal-Gas Equation and Absolute Temperature",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Applications of the First Law: Work and Enthalpy",
+  "confidence": 0.7,
+  "rationale": "ΔH = ΔU + ΔngRT uses the ideal-gas equation."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Applications of the First Law: Work and Enthalpy",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Measurement of ΔU and ΔH: Calorimetry",
+  "confidence": 0.8,
+  "rationale": "Calorimetry measures ΔU at constant volume and ΔH at constant pressure."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Specific Heat Capacity",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Measurement of ΔU and ΔH: Calorimetry",
+  "confidence": 0.75,
+  "rationale": "Calorimetry uses heat capacity to convert temperature change to heat."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Applications of the First Law: Work and Enthalpy",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Enthalpy Change, ΔrH of a Reaction",
+  "confidence": 0.9,
+  "rationale": "Reaction enthalpy applies enthalpy to chemical change."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Stoichiometry and Stoichiometric Calculations",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Enthalpy Change, ΔrH of a Reaction",
+  "confidence": 0.7,
+  "rationale": "Reaction enthalpies are per mole of balanced equation."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Enthalpy Change, ΔrH of a Reaction",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Enthalpies for Different Types of Reactions",
+  "confidence": 0.9,
+  "rationale": "Combustion, formation and bond enthalpies are special cases of ΔrH."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Enthalpy Change, ΔrH of a Reaction",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Spontaneity",
+  "confidence": 0.75,
+  "rationale": "Spontaneity weighs enthalpy against entropy."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Second Law of Thermodynamics",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Spontaneity",
+  "confidence": 0.7,
+  "rationale": "Entropy and the second law decide spontaneity."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Spontaneity",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Gibbs Energy Change and Equilibrium",
+  "confidence": 0.95,
+  "rationale": "Gibbs energy combines enthalpy and entropy to judge spontaneity."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Solubility",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Equilibrium in Physical Processes",
+  "confidence": 0.7,
+  "rationale": "Saturated solutions are a physical equilibrium."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Change of State",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Equilibrium in Physical Processes",
+  "confidence": 0.7,
+  "rationale": "Solid-liquid and liquid-vapour equilibria are changes of state."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Equilibrium in Physical Processes",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Equilibrium in Chemical Processes – Dynamic Equilibrium",
+  "confidence": 0.8,
+  "rationale": "Dynamic balance of opposing processes carries over to reactions."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Equilibrium in Chemical Processes – Dynamic Equilibrium",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Law of Chemical Equilibrium and Equilibrium Constant",
+  "confidence": 0.9,
+  "rationale": "The equilibrium constant quantifies dynamic equilibrium."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Mole Concept and Molar Masses",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Law of Chemical Equilibrium and Equilibrium Constant",
+  "confidence": 0.7,
+  "rationale": "Kc is written in molar concentrations."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Law of Chemical Equilibrium and Equilibrium Constant",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Homogeneous and Heterogeneous Equilibria",
+  "confidence": 0.85,
+  "rationale": "K expressions are written for homogeneous and heterogeneous systems."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Ideal-Gas Equation and Absolute Temperature",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Homogeneous and Heterogeneous Equilibria",
+  "confidence": 0.65,
+  "rationale": "The relation Kp = Kc(RT)^Δn uses the ideal-gas equation."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Law of Chemical Equilibrium and Equilibrium Constant",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Applications of Equilibrium Constants",
+  "confidence": 0.9,
+  "rationale": "Predicting direction and extent uses K and Q."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Applications of Equilibrium Constants",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Factors Affecting Equilibria",
+  "confidence": 0.8,
+  "rationale": "Le Chatelier shifts are explained by comparing Q with K."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "What Do All Acids and All Bases Have in Common?",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Acids, Bases and Salts",
+  "confidence": 0.9,
+  "rationale": "Arrhenius and Bronsted ideas extend the H+ and OH- picture of Class 10."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Acids, Bases and Salts",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Ionization of Acids and Bases",
+  "confidence": 0.85,
+  "rationale": "Ionization constants apply to the acid-base definitions."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Law of Chemical Equilibrium and Equilibrium Constant",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Ionization of Acids and Bases",
+  "confidence": 0.85,
+  "rationale": "Ka, Kb and Kw are equilibrium constants."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Strength of Acid or Base Solutions: the pH Scale",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Ionization of Acids and Bases",
+  "confidence": 0.8,
+  "rationale": "The pH scale is made quantitative through ionic product of water."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Ionization of Acids and Bases",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Buffer Solutions",
+  "confidence": 0.95,
+  "rationale": "Buffers rely on weak-acid ionization and the common-ion effect."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Homogeneous and Heterogeneous Equilibria",
+  "post_grade": 11,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Solubility Equilibria of Sparingly Soluble Salts",
+  "confidence": 0.8,
+  "rationale": "Ksp is a heterogeneous equilibrium constant."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Oxidation and Reduction",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Classical Idea of Redox Reactions: Oxidation and Reduction Reactions",
+  "confidence": 0.95,
+  "rationale": "The classical oxygen/hydrogen view of redox is from Class 10."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Classical Idea of Redox Reactions: Oxidation and Reduction Reactions",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Redox Reactions in Terms of Electron Transfer Reactions",
+  "confidence": 0.85,
+  "rationale": "The electron-transfer view generalises the classical definition."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Redox Reactions in Terms of Electron Transfer Reactions",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Oxidation Number",
+  "confidence": 0.8,
+  "rationale": "Oxidation numbers extend electron bookkeeping to covalent species."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Oxidation Number",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Types of Redox Reactions",
+  "confidence": 0.85,
+  "rationale": "Redox types are identified by changes in oxidation number."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Displacement Reaction",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Types of Redox Reactions",
+  "confidence": 0.7,
+  "rationale": "Displacement is one of the redox types."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Oxidation Number",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Balancing of Redox Reactions",
+  "confidence": 0.9,
+  "rationale": "The oxidation-number method balances redox equations."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Balanced Chemical Equations",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Balancing of Redox Reactions",
+  "confidence": 0.8,
+  "rationale": "Redox balancing extends ordinary equation balancing."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Balancing of Redox Reactions",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Redox Reactions as the Basis for Titrations",
+  "confidence": 0.85,
+  "rationale": "Titration calculations use balanced redox equations."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Stoichiometry and Stoichiometric Calculations",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Redox Reactions as the Basis for Titrations",
+  "confidence": 0.8,
+  "rationale": "Titration results are worked out stoichiometrically."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Redox Reactions in Terms of Electron Transfer Reactions",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Redox Reactions and Electrode Processes",
+  "confidence": 0.8,
+  "rationale": "Electrode processes separate electron loss and gain into half-cells."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "The Reactivity Series",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Redox Reactions and Electrode Processes",
+  "confidence": 0.75,
+  "rationale": "The electrochemical series parallels the reactivity series."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Bonding in Carbon – The Covalent Bond",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Tetravalence of Carbon: Shapes of Organic Compounds",
+  "confidence": 0.85,
+  "rationale": "Tetravalence is from Class 10 carbon bonding."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Hybridisation",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Tetravalence of Carbon: Shapes of Organic Compounds",
+  "confidence": 0.9,
+  "rationale": "Shapes of organic molecules are explained by sp3, sp2 and sp hybridisation."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Chains, Branches and Rings",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Structural Representations of Organic Compounds",
+  "confidence": 0.8,
+  "rationale": "Structural formulae depict chains, branches and rings."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Kössel-Lewis Approach to Chemical Bonding",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Structural Representations of Organic Compounds",
+  "confidence": 0.7,
+  "rationale": "Complete and condensed structures start from Lewis structures."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Functional Groups and Homologous Series",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Classification of Organic Compounds",
+  "confidence": 0.9,
+  "rationale": "Classification by functional group extends Class 10."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Nomenclature of Carbon Compounds",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Nomenclature of Organic Compounds",
+  "confidence": 0.9,
+  "rationale": "IUPAC rules extend the simple naming of Class 10."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Classification of Organic Compounds",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Nomenclature of Organic Compounds",
+  "confidence": 0.8,
+  "rationale": "Names depend on the class and functional group."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Structural Representations of Organic Compounds",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Isomerism",
+  "confidence": 0.85,
+  "rationale": "Isomers differ in structure, which needs structural formulae."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Tetravalence of Carbon: Shapes of Organic Compounds",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Isomerism",
+  "confidence": 0.7,
+  "rationale": "Stereoisomerism depends on the 3-D shape around carbon."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Bond Parameters",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Fundamental Concepts in Organic Reaction Mechanism",
+  "confidence": 0.8,
+  "rationale": "Inductive, resonance and electromeric effects rest on bond polarity and resonance."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Structural Representations of Organic Compounds",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Fundamental Concepts in Organic Reaction Mechanism",
+  "confidence": 0.7,
+  "rationale": "Mechanisms are drawn on structural formulae with curved arrows."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Distillation",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Methods of Purification of Organic Compounds",
+  "confidence": 0.85,
+  "rationale": "Simple, fractional and steam distillation extend Class 9 distillation."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Paper Chromatography",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Methods of Purification of Organic Compounds",
+  "confidence": 0.8,
+  "rationale": "Chromatographic purification extends paper chromatography."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Crystallization",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Methods of Purification of Organic Compounds",
+  "confidence": 0.8,
+  "rationale": "Crystallisation is a purification method."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Double Displacement Reaction",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Qualitative Analysis of Organic Compounds",
+  "confidence": 0.65,
+  "rationale": "Lassaigne tests detect elements through precipitation reactions."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Percentage Composition and Empirical Formula",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Quantitative Analysis",
+  "confidence": 0.9,
+  "rationale": "Elemental analysis gives percentage composition and empirical formula."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Classification of Organic Compounds",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Classification of Hydrocarbons",
+  "confidence": 0.85,
+  "rationale": "Hydrocarbons are classified as a case of organic classification."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Nomenclature of Organic Compounds",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Alkanes",
+  "confidence": 0.8,
+  "rationale": "Alkane nomenclature and isomers use IUPAC rules."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Fundamental Concepts in Organic Reaction Mechanism",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Alkanes",
+  "confidence": 0.75,
+  "rationale": "Free-radical halogenation needs homolytic fission."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Alkanes",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Conformations of Alkanes",
+  "confidence": 0.85,
+  "rationale": "Conformations are rotations about C-C bonds in alkanes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Valence Bond Theory",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Conformations of Alkanes",
+  "confidence": 0.7,
+  "rationale": "Free rotation follows from cylindrical sigma-bond overlap."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Alkanes",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Alkenes",
+  "confidence": 0.75,
+  "rationale": "Alkenes are compared with and prepared from saturated compounds."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Isomerism",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Alkenes",
+  "confidence": 0.75,
+  "rationale": "Geometrical isomerism of alkenes uses stereoisomerism."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Alkenes",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Alkynes",
+  "confidence": 0.85,
+  "rationale": "Alkyne additions parallel alkene additions."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Alkenes",
+  "post_grade": 11,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Aromatic Hydrocarbons",
+  "confidence": 0.7,
+  "rationale": "Benzene's resistance to addition is contrasted with alkenes."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Classification of Mixtures",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Types of Solutions",
+  "confidence": 0.8,
+  "rationale": "Solutions are homogeneous mixtures."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Concentration of a Solution",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Expressing Concentration of Solutions",
+  "confidence": 0.85,
+  "rationale": "Concentration terms extend Class 9 mass and volume percentages."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Mole Concept and Molar Masses",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Expressing Concentration of Solutions",
+  "confidence": 0.9,
+  "rationale": "Molarity, molality and mole fraction need the mole."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Equilibrium in Physical Processes",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Solubility",
+  "confidence": 0.75,
+  "rationale": "Dissolution and Henry's law describe a dynamic equilibrium."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Expressing Concentration of Solutions",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Vapour Pressure of Liquid Solutions",
+  "confidence": 0.85,
+  "rationale": "Raoult's law uses mole fraction."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Equilibrium in Physical Processes",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Vapour Pressure of Liquid Solutions",
+  "confidence": 0.8,
+  "rationale": "Vapour pressure is a liquid-vapour equilibrium."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Vapour Pressure of Liquid Solutions",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Ideal and Non-ideal Solutions",
+  "confidence": 0.9,
+  "rationale": "Ideal solutions are defined by obeying Raoult's law."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Hydrogen Bonding",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Ideal and Non-ideal Solutions",
+  "confidence": 0.65,
+  "rationale": "Deviations come from changed intermolecular forces such as H-bonding."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Vapour Pressure of Liquid Solutions",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Relative Lowering of Vapour Pressure",
+  "confidence": 0.9,
+  "rationale": "Lowering of vapour pressure follows from Raoult's law."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Relative Lowering of Vapour Pressure",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Elevation of Boiling Point",
+  "confidence": 0.85,
+  "rationale": "Boiling point rises because the solution's vapour pressure is lowered."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Relative Lowering of Vapour Pressure",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Depression of Freezing Point",
+  "confidence": 0.85,
+  "rationale": "Freezing point falls because the solution's vapour pressure is lowered."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Expressing Concentration of Solutions",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Osmosis and Osmotic Pressure",
+  "confidence": 0.75,
+  "rationale": "Osmotic pressure is proportional to molar concentration."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Ideal-Gas Equation and Absolute Temperature",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Osmosis and Osmotic Pressure",
+  "confidence": 0.75,
+  "rationale": "πV = nRT is modelled on the ideal-gas equation."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Depression of Freezing Point",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Abnormal Molar Masses",
+  "confidence": 0.8,
+  "rationale": "Abnormal molar masses appear when colligative data are used to find molar mass."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Ionization of Acids and Bases",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Abnormal Molar Masses",
+  "confidence": 0.8,
+  "rationale": "The van't Hoff factor accounts for dissociation of solutes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Redox Reactions and Electrode Processes",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Electrochemical Cells",
+  "confidence": 0.95,
+  "rationale": "Electrochemical cells develop the electrode processes of Class 11 redox."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Electrochemical Cells",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Galvanic Cells",
+  "confidence": 0.85,
+  "rationale": "Galvanic cells are electrochemical cells converting chemical energy to electrical."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Electric Potential and Potential Difference",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Galvanic Cells",
+  "confidence": 0.7,
+  "rationale": "Cell potential is a potential difference."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Galvanic Cells",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Nernst Equation",
+  "confidence": 0.9,
+  "rationale": "The Nernst equation gives electrode and cell potential at non-standard conditions."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Exponential and Logarithmic Functions",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Nernst Equation",
+  "confidence": 0.7,
+  "rationale": "The Nernst equation is logarithmic in the reaction quotient."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Gibbs Energy Change and Equilibrium",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Nernst Equation",
+  "confidence": 0.8,
+  "rationale": "ΔG = -nFE links cell potential with Gibbs energy and K."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Factors on which the Resistance of a Conductor Depends",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Conductance of Electrolytic Solutions",
+  "confidence": 0.85,
+  "rationale": "Conductivity is the reciprocal of resistivity."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Ionization of Acids and Bases",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Conductance of Electrolytic Solutions",
+  "confidence": 0.7,
+  "rationale": "Electrolytic conduction is by ions formed on dissociation."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Conductance of Electrolytic Solutions",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Variation of Conductivity and Molar Conductivity with Concentration",
+  "confidence": 0.9,
+  "rationale": "Variation with concentration needs conductivity and molar conductivity."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Electrochemical Cells",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Electrolytic Cells and Electrolysis",
+  "confidence": 0.8,
+  "rationale": "Electrolytic cells are the driven counterpart of galvanic cells."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Electric Current and Circuit",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Electrolytic Cells and Electrolysis",
+  "confidence": 0.7,
+  "rationale": "Faraday's laws use charge as current times time."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Stoichiometry and Stoichiometric Calculations",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Electrolytic Cells and Electrolysis",
+  "confidence": 0.75,
+  "rationale": "Faraday's laws relate charge to moles of product."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Galvanic Cells",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Batteries",
+  "confidence": 0.85,
+  "rationale": "Batteries are practical galvanic cells."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Galvanic Cells",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Fuel Cells",
+  "confidence": 0.8,
+  "rationale": "Fuel cells are galvanic cells fed with fuel."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Galvanic Cells",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Corrosion",
+  "confidence": 0.75,
+  "rationale": "Corrosion is explained as a tiny galvanic cell on the metal surface."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Corrosion and Its Prevention",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Corrosion",
+  "confidence": 0.85,
+  "rationale": "The electrochemical theory explains Class 10 rusting and its prevention."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Rate of Change of Quantities",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Rate of a Chemical Reaction",
+  "confidence": 0.8,
+  "rationale": "Instantaneous rate is a derivative of concentration with time."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Expressing Concentration of Solutions",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Rate of a Chemical Reaction",
+  "confidence": 0.65,
+  "rationale": "Rate is expressed as change in molar concentration."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Rate of a Chemical Reaction",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Rate Law and Order of a Reaction",
+  "confidence": 0.9,
+  "rationale": "The rate law relates rate to concentrations."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Rate Law and Order of a Reaction",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Molecularity of a Reaction",
+  "confidence": 0.8,
+  "rationale": "Molecularity is distinguished from order."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Rate Law and Order of a Reaction",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Integrated Rate Equations",
+  "confidence": 0.9,
+  "rationale": "Integrated equations come from the differential rate law."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_2",
+  "pre_topic": "Differential Equations with Variables Separable",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Integrated Rate Equations",
+  "confidence": 0.85,
+  "rationale": "Rate laws are solved by separating variables and integrating."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Integrated Rate Equations",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Half-Life of a Reaction",
+  "confidence": 0.95,
+  "rationale": "Half-life is derived from the integrated rate equations."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Rate of a Chemical Reaction",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Temperature Dependence of the Rate of a Reaction",
+  "confidence": 0.75,
+  "rationale": "The effect of temperature is on the rate constant."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Exponential and Logarithmic Functions",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Temperature Dependence of the Rate of a Reaction",
+  "confidence": 0.8,
+  "rationale": "The Arrhenius equation is exponential and is used in log form."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Temperature Dependence of the Rate of a Reaction",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Effect of Catalyst",
+  "confidence": 0.8,
+  "rationale": "A catalyst works by lowering activation energy."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Factors Affecting Equilibria",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Effect of Catalyst",
+  "confidence": 0.6,
+  "rationale": "A catalyst speeds both directions without shifting equilibrium."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Temperature Dependence of the Rate of a Reaction",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Collision Theory of Chemical Reactions",
+  "confidence": 0.85,
+  "rationale": "Collision theory explains activation energy and the Arrhenius factor."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Kinetic Theory of an Ideal Gas",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Collision Theory of Chemical Reactions",
+  "confidence": 0.7,
+  "rationale": "Collision frequency comes from the kinetic picture of molecules."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Electronic Configurations and Types of Elements: s-, p-, d-, f-Blocks",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Position in the Periodic Table",
+  "confidence": 0.9,
+  "rationale": "The d-block position is from the Class 11 block classification."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Position in the Periodic Table",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Electronic Configurations of the d-Block Elements",
+  "confidence": 0.7,
+  "rationale": "Configurations follow the position in the d-block."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Periodic Trends in Physical Properties",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Physical Properties, Atomic Sizes and Ionisation Enthalpies of Transition Elements",
+  "confidence": 0.85,
+  "rationale": "Trends in radius and ionisation enthalpy are applied to the d-block."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Electronic Configurations of the d-Block Elements",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Physical Properties, Atomic Sizes and Ionisation Enthalpies of Transition Elements",
+  "confidence": 0.8,
+  "rationale": "Sizes and ionisation enthalpies depend on d-electron configuration."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Electronic Configurations of the d-Block Elements",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Oxidation States and Electrode Potentials of Transition Elements",
+  "confidence": 0.8,
+  "rationale": "Variable oxidation states come from (n-1)d and ns electrons."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Galvanic Cells",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Oxidation States and Electrode Potentials of Transition Elements",
+  "confidence": 0.8,
+  "rationale": "Standard electrode potentials are used to compare stabilities."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Oxidation Number",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Oxidation States and Electrode Potentials of Transition Elements",
+  "confidence": 0.75,
+  "rationale": "Oxidation states are oxidation numbers."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Electronic Configurations of the d-Block Elements",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Magnetic Properties and Formation of Coloured Ions",
+  "confidence": 0.85,
+  "rationale": "Magnetic moment and colour depend on unpaired d electrons."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Bonding in Some Homonuclear Diatomic Molecules",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Magnetic Properties and Formation of Coloured Ions",
+  "confidence": 0.65,
+  "rationale": "Paramagnetism from unpaired electrons is first met with O2."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Oxidation States and Electrode Potentials of Transition Elements",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Complex Formation, Catalytic Properties, Interstitial Compounds and Alloys",
+  "confidence": 0.7,
+  "rationale": "Catalysis and complexation rely on variable oxidation states."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Effect of Catalyst",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Complex Formation, Catalytic Properties, Interstitial Compounds and Alloys",
+  "confidence": 0.75,
+  "rationale": "Catalytic properties assume how catalysts act."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Oxidation States and Electrode Potentials of Transition Elements",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Some Important Compounds of Transition Elements",
+  "confidence": 0.85,
+  "rationale": "K2Cr2O7 and KMnO4 chemistry is about oxidation states."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Balancing of Redox Reactions",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Some Important Compounds of Transition Elements",
+  "confidence": 0.8,
+  "rationale": "Their oxidising reactions are balanced redox equations."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Physical Properties, Atomic Sizes and Ionisation Enthalpies of Transition Elements",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "The Lanthanoids",
+  "confidence": 0.7,
+  "rationale": "Lanthanoid contraction is understood against d-block size trends."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "The Lanthanoids",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "The Actinoids",
+  "confidence": 0.8,
+  "rationale": "Actinoids are studied by comparison with lanthanoids."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Complex Formation, Catalytic Properties, Interstitial Compounds and Alloys",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Some Applications of d- and f-Block Elements",
+  "confidence": 0.7,
+  "rationale": "Applications draw on catalytic and alloy-forming properties."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Complex Formation, Catalytic Properties, Interstitial Compounds and Alloys",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Werner's Theory of Coordination Compounds",
+  "confidence": 0.75,
+  "rationale": "Werner's theory explains the complexes formed by transition metals."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Werner's Theory of Coordination Compounds",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Definitions of Some Important Terms Pertaining to Coordination Compounds",
+  "confidence": 0.85,
+  "rationale": "Terms like coordination number formalise Werner's secondary valence."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Definitions of Some Important Terms Pertaining to Coordination Compounds",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Nomenclature of Coordination Compounds",
+  "confidence": 0.9,
+  "rationale": "Names use ligands, central atom and oxidation state."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Definitions of Some Important Terms Pertaining to Coordination Compounds",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Isomerism in Coordination Compounds",
+  "confidence": 0.8,
+  "rationale": "Isomers are classified by ligand arrangement and coordination sphere."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Isomerism",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Isomerism in Coordination Compounds",
+  "confidence": 0.8,
+  "rationale": "Structural and stereoisomerism carry over from organic compounds."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Hybridisation",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Valence Bond Theory",
+  "confidence": 0.9,
+  "rationale": "VBT of complexes uses hybridisation of metal orbitals."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Definitions of Some Important Terms Pertaining to Coordination Compounds",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Valence Bond Theory",
+  "confidence": 0.75,
+  "rationale": "Bonding is described for ligands and coordination number."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Magnetic Properties and Formation of Coloured Ions",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Crystal Field Theory",
+  "confidence": 0.75,
+  "rationale": "CFT explains colour and magnetism of complexes."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Definitions of Some Important Terms Pertaining to Coordination Compounds",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Crystal Field Theory",
+  "confidence": 0.75,
+  "rationale": "Splitting depends on ligands and geometry."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Molecular Orbital Theory",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Bonding in Metal Carbonyls",
+  "confidence": 0.7,
+  "rationale": "Synergic bonding uses pi back-donation into CO antibonding orbitals."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Definitions of Some Important Terms Pertaining to Coordination Compounds",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Bonding in Metal Carbonyls",
+  "confidence": 0.7,
+  "rationale": "Carbonyls are complexes with CO ligands."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Definitions of Some Important Terms Pertaining to Coordination Compounds",
+  "post_grade": 12,
+  "post_subject": "Chemistry_1",
+  "post_topic": "Importance and Applications of Coordination Compounds",
+  "confidence": 0.65,
+  "rationale": "Applications use chelating ligands and complex formation."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Classification of Organic Compounds",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Classification",
+  "confidence": 0.85,
+  "rationale": "Classification of halo, hydroxy compounds extends organic classification."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Nomenclature of Organic Compounds",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Nomenclature",
+  "confidence": 0.9,
+  "rationale": "IUPAC naming of functional classes uses Class 11 rules."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Alkenes",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Methods of Preparation of Haloalkanes",
+  "confidence": 0.8,
+  "rationale": "Haloalkanes are prepared by adding HX to alkenes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Aromatic Hydrocarbons",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Preparation of Haloarenes",
+  "confidence": 0.85,
+  "rationale": "Haloarenes are made by electrophilic substitution of arenes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Bond Parameters",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Physical Properties",
+  "confidence": 0.7,
+  "rationale": "Physical properties follow from the polar C-X bond."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Fundamental Concepts in Organic Reaction Mechanism",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Reactions of Haloalkanes",
+  "confidence": 0.9,
+  "rationale": "SN1, SN2 and elimination need nucleophiles, carbocations and fission types."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Isomerism",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Reactions of Haloalkanes",
+  "confidence": 0.8,
+  "rationale": "Stereochemistry of substitution uses optical isomerism."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Aromatic Hydrocarbons",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Reactions of Haloarenes",
+  "confidence": 0.85,
+  "rationale": "Electrophilic substitution of haloarenes uses aromatic reactivity."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Reactions of Haloalkanes",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Reactions of Haloarenes",
+  "confidence": 0.7,
+  "rationale": "Low reactivity of haloarenes is explained against haloalkanes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Alkanes",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Polyhalogen Compounds",
+  "confidence": 0.6,
+  "rationale": "Chloroform and CCl4 arise from successive halogenation of methane."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Alkenes",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Preparation of Alcohols",
+  "confidence": 0.85,
+  "rationale": "Alcohols are prepared by hydration and hydroboration of alkenes."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Reactions of Haloalkanes",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Preparation of Alcohols",
+  "confidence": 0.8,
+  "rationale": "Hydrolysis of haloalkanes gives alcohols."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Reactions of Haloarenes",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Preparation of Phenols",
+  "confidence": 0.8,
+  "rationale": "Phenol is made from chlorobenzene by Dow's process."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Hydrogen Bonding",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Physical Properties of Alcohols and Phenols",
+  "confidence": 0.9,
+  "rationale": "High boiling points and solubility come from hydrogen bonding."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Ionization of Acids and Bases",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Chemical Reactions of Alcohols and Phenols",
+  "confidence": 0.75,
+  "rationale": "Acidity of phenol is compared through pKa values."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Aromatic Hydrocarbons",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Chemical Reactions of Alcohols and Phenols",
+  "confidence": 0.75,
+  "rationale": "Phenol undergoes electrophilic aromatic substitution."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Preparation of Alcohols",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Some Commercially Important Alcohols",
+  "confidence": 0.65,
+  "rationale": "Manufacture of methanol and ethanol uses preparation methods."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Chemical Reactions of Alcohols and Phenols",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Ethers",
+  "confidence": 0.75,
+  "rationale": "Ethers are prepared by dehydration of alcohols and from alkoxides."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Reactions of Haloalkanes",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Ethers",
+  "confidence": 0.8,
+  "rationale": "Williamson synthesis is an SN2 reaction of haloalkanes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Nomenclature of Organic Compounds",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Nomenclature and Structure of Carbonyl Group",
+  "confidence": 0.85,
+  "rationale": "Carbonyl naming uses IUPAC rules."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Hybridisation",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Nomenclature and Structure of Carbonyl Group",
+  "confidence": 0.75,
+  "rationale": "The carbonyl carbon is sp2 with a pi bond."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Chemical Reactions of Alcohols and Phenols",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Preparation of Aldehydes and Ketones",
+  "confidence": 0.85,
+  "rationale": "Aldehydes and ketones are made by oxidising or dehydrogenating alcohols."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Alkynes",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Preparation of Aldehydes and Ketones",
+  "confidence": 0.75,
+  "rationale": "Hydration of alkynes gives carbonyl compounds."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Nomenclature and Structure of Carbonyl Group",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Physical Properties of Aldehydes and Ketones",
+  "confidence": 0.75,
+  "rationale": "Properties follow from the polar carbonyl group."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Physical Properties of Alcohols and Phenols",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Physical Properties of Aldehydes and Ketones",
+  "confidence": 0.65,
+  "rationale": "Boiling points are compared with H-bonded alcohols."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Nomenclature and Structure of Carbonyl Group",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Chemical Reactions of Aldehydes and Ketones",
+  "confidence": 0.85,
+  "rationale": "Reactivity comes from the polarity of the carbonyl group."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Fundamental Concepts in Organic Reaction Mechanism",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Chemical Reactions of Aldehydes and Ketones",
+  "confidence": 0.85,
+  "rationale": "Nucleophilic addition uses nucleophiles and electronic effects."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Nomenclature and Structure of Carbonyl Group",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Nomenclature and Structure of Carboxyl Group",
+  "confidence": 0.8,
+  "rationale": "The carboxyl group is treated as a carbonyl with an OH."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Ethanol and Ethanoic Acid",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Nomenclature and Structure of Carboxyl Group",
+  "confidence": 0.65,
+  "rationale": "Ethanoic acid is the first carboxylic acid met."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Chemical Reactions of Aldehydes and Ketones",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Methods of Preparation of Carboxylic Acids",
+  "confidence": 0.8,
+  "rationale": "Oxidation of aldehydes gives carboxylic acids."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Chemical Reactions of Alcohols and Phenols",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Methods of Preparation of Carboxylic Acids",
+  "confidence": 0.75,
+  "rationale": "Oxidation of primary alcohols gives carboxylic acids."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Hydrogen Bonding",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Physical Properties of Carboxylic Acids",
+  "confidence": 0.85,
+  "rationale": "Dimer formation and high boiling points come from hydrogen bonding."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Nomenclature and Structure of Carboxyl Group",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Physical Properties of Carboxylic Acids",
+  "confidence": 0.7,
+  "rationale": "Properties follow from the carboxyl group structure."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Ionization of Acids and Bases",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Chemical Reactions of Carboxylic Acids",
+  "confidence": 0.85,
+  "rationale": "Acid strength is compared through Ka and pKa."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Nomenclature and Structure of Carboxyl Group",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Chemical Reactions of Carboxylic Acids",
+  "confidence": 0.75,
+  "rationale": "Reactions involve the O-H and C-OH of the carboxyl group."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Fundamental Concepts in Organic Reaction Mechanism",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Chemical Reactions of Carboxylic Acids",
+  "confidence": 0.8,
+  "rationale": "Substituent effects on acidity use inductive and resonance effects."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Classification of Organic Compounds",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Structure and Classification of Amines",
+  "confidence": 0.8,
+  "rationale": "Amines are classified as an organic functional class."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Hybridisation",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Structure and Classification of Amines",
+  "confidence": 0.7,
+  "rationale": "The pyramidal amine nitrogen is sp3 hybridised."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Structure and Classification of Amines",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Nomenclature of Amines",
+  "confidence": 0.8,
+  "rationale": "Naming depends on primary, secondary or tertiary class."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Nomenclature of Organic Compounds",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Nomenclature of Amines",
+  "confidence": 0.85,
+  "rationale": "Amine naming uses IUPAC rules."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Reactions of Haloalkanes",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Preparation of Amines",
+  "confidence": 0.85,
+  "rationale": "Ammonolysis and Gabriel synthesis are substitutions of haloalkanes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Aromatic Hydrocarbons",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Preparation of Amines",
+  "confidence": 0.75,
+  "rationale": "Aniline is made by reducing nitrobenzene from nitration."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Hydrogen Bonding",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Physical Properties of Amines",
+  "confidence": 0.85,
+  "rationale": "Boiling points and solubility depend on N-H hydrogen bonding."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Ionization of Acids and Bases",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Chemical Reactions of Amines",
+  "confidence": 0.85,
+  "rationale": "Basicity of amines is compared through Kb and pKb."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Structure and Classification of Amines",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Chemical Reactions of Amines",
+  "confidence": 0.75,
+  "rationale": "Reactivity depends on the nitrogen lone pair and amine class."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Fundamental Concepts in Organic Reaction Mechanism",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Chemical Reactions of Amines",
+  "confidence": 0.7,
+  "rationale": "Basicity order uses inductive, resonance and solvation effects."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Chemical Reactions of Amines",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Diazonium Salts",
+  "confidence": 0.9,
+  "rationale": "Diazonium salts are made by diazotising primary aromatic amines."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Chemical Reactions of Aldehydes and Ketones",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Carbohydrates",
+  "confidence": 0.8,
+  "rationale": "Glucose reactions and ring structure are aldehyde and hemiacetal chemistry."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Isomerism",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Carbohydrates",
+  "confidence": 0.75,
+  "rationale": "D/L configuration and anomers need optical isomerism."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Chemical Reactions of Carboxylic Acids",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Proteins",
+  "confidence": 0.75,
+  "rationale": "The peptide bond is an amide formed from carboxyl and amino groups."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Chemical Reactions of Amines",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Proteins",
+  "confidence": 0.7,
+  "rationale": "Amino acids carry a basic amino group."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Hydrogen Bonding",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Proteins",
+  "confidence": 0.75,
+  "rationale": "Secondary structure is held by hydrogen bonds."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Proteins",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Enzymes",
+  "confidence": 0.85,
+  "rationale": "Enzymes are globular proteins."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Effect of Catalyst",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Enzymes",
+  "confidence": 0.8,
+  "rationale": "Enzymes are biological catalysts."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Carbohydrates",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Nucleic Acids",
+  "confidence": 0.8,
+  "rationale": "Nucleotides contain pentose sugars."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Hydrogen Bonding",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Nucleic Acids",
+  "confidence": 0.75,
+  "rationale": "Base pairing in DNA is by hydrogen bonds."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Hormones in Animals",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Hormones",
+  "confidence": 0.7,
+  "rationale": "Hormones as chemical messengers are introduced in Class 10."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Nutrition in Human Beings",
+  "post_grade": 12,
+  "post_subject": "Chemistry_2",
+  "post_topic": "Vitamins",
+  "confidence": 0.6,
+  "rationale": "Vitamins are dietary nutrients first met with human nutrition."
+ }
+]

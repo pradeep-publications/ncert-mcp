@@ -1,0 +1,52 @@
+{
+ "source_file": "lemh202.pdf",
+ "chapter_title": "Application of Integrals",
+ "topics": [
+  "Area under Simple Curves",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Area under Simple Curves",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Area under Simple Curves",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 2,
+   "topic": "Area under Simple Curves",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 3,
+   "topic": "Area under Simple Curves",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Area under Simple Curves",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

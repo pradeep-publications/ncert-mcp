@@ -1,0 +1,221 @@
+{
+ "source_file": "lemh204.pdf",
+ "chapter_title": "Vector Algebra",
+ "topics": [
+  "Some Basic Concepts of Vectors",
+  "Types of Vectors",
+  "Addition of Vectors",
+  "Multiplication of a Vector by a Scalar",
+  "Section Formula",
+  "Scalar (or Dot) Product of Two Vectors",
+  "Vector (or Cross) Product of Two Vectors",
+  "Exercises",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Some Basic Concepts of Vectors",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Some Basic Concepts of Vectors",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Some Basic Concepts of Vectors",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Types of Vectors",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Types of Vectors",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Addition of Vectors",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "Addition of Vectors",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 7,
+   "topic": "Addition of Vectors",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 8,
+   "topic": "Multiplication of a Vector by a Scalar",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Multiplication of a Vector by a Scalar",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Multiplication of a Vector by a Scalar",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Multiplication of a Vector by a Scalar",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Multiplication of a Vector by a Scalar",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Section Formula",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Section Formula",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Section Formula",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Scalar (or Dot) Product of Two Vectors",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Scalar (or Dot) Product of Two Vectors",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Scalar (or Dot) Product of Two Vectors",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Scalar (or Dot) Product of Two Vectors",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Scalar (or Dot) Product of Two Vectors",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Scalar (or Dot) Product of Two Vectors",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Scalar (or Dot) Product of Two Vectors",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Vector (or Cross) Product of Two Vectors",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Vector (or Cross) Product of Two Vectors",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 25,
+   "topic": "Vector (or Cross) Product of Two Vectors",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Vector (or Cross) Product of Two Vectors",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 28,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 29,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 30,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 31,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 32,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 33,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

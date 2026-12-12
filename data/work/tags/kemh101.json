@@ -1,0 +1,259 @@
+{
+ "source_file": "kemh101.pdf",
+ "chapter_title": "Sets",
+ "topics": [
+  "Sets and Their Representations",
+  "The Empty Set",
+  "Finite and Infinite Sets",
+  "Equal Sets",
+  "Subsets",
+  "Universal Set",
+  "Venn Diagrams",
+  "Operations on Sets",
+  "Complement of a Set",
+  "Exercises",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Sets and Their Representations",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Sets and Their Representations",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Sets and Their Representations",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Sets and Their Representations",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Sets and Their Representations",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Sets and Their Representations",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "Sets and Their Representations",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 7,
+   "topic": "Sets and Their Representations",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 8,
+   "topic": "The Empty Set",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 9,
+   "topic": "The Empty Set",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 10,
+   "topic": "Finite and Infinite Sets",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 11,
+   "topic": "Finite and Infinite Sets",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 12,
+   "topic": "Equal Sets",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 13,
+   "topic": "Equal Sets",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 14,
+   "topic": "Finite and Infinite Sets",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 15,
+   "topic": "Subsets",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 16,
+   "topic": "Subsets",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 17,
+   "topic": "Subsets",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 18,
+   "topic": "Subsets",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 19,
+   "topic": "Subsets",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Subsets",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 21,
+   "topic": "Universal Set",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 22,
+   "topic": "Subsets",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Venn Diagrams",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 24,
+   "topic": "Operations on Sets",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 25,
+   "topic": "Operations on Sets",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 26,
+   "topic": "Operations on Sets",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 27,
+   "topic": "Operations on Sets",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 28,
+   "topic": "Operations on Sets",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 29,
+   "topic": "Operations on Sets",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Operations on Sets",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 31,
+   "topic": "Complement of a Set",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 32,
+   "topic": "Complement of a Set",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 33,
+   "topic": "Complement of a Set",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 34,
+   "topic": "Complement of a Set",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 35,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 36,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 37,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 38,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 39,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

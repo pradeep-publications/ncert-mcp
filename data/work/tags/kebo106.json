@@ -1,0 +1,80 @@
+{
+ "source_file": "kebo106.pdf",
+ "chapter_title": "Anatomy of Flowering Plants",
+ "topics": [
+  "The Tissue System",
+  "Dicotyledonous and Monocotyledonous Root",
+  "Dicotyledonous and Monocotyledonous Stem",
+  "Dorsiventral and Isobilateral Leaf",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "The Tissue System",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "The Tissue System",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 2,
+   "topic": "The Tissue System",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 3,
+   "topic": "The Tissue System",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Dicotyledonous and Monocotyledonous Root",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Dicotyledonous and Monocotyledonous Stem",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Dicotyledonous and Monocotyledonous Stem",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Dorsiventral and Isobilateral Leaf",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Dorsiventral and Isobilateral Leaf",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 10,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  }
+ ]
+}

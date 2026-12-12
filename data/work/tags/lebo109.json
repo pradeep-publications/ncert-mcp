@@ -1,0 +1,151 @@
+{
+ "source_file": "lebo109.pdf",
+ "chapter_title": "Biotechnology: Principles and Processes",
+ "topics": [
+  "Principles of Biotechnology",
+  "Tools of Recombinant DNA Technology",
+  "Processes of Recombinant DNA Technology",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Principles of Biotechnology",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Principles of Biotechnology",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Principles of Biotechnology",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Principles of Biotechnology",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Principles of Biotechnology",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Principles of Biotechnology",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Tools of Recombinant DNA Technology",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 7,
+   "topic": "Tools of Recombinant DNA Technology",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 8,
+   "topic": "Tools of Recombinant DNA Technology",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 9,
+   "topic": "Tools of Recombinant DNA Technology",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 10,
+   "topic": "Tools of Recombinant DNA Technology",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 11,
+   "topic": "Tools of Recombinant DNA Technology",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 12,
+   "topic": "Tools of Recombinant DNA Technology",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 13,
+   "topic": "Tools of Recombinant DNA Technology",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 14,
+   "topic": "Tools of Recombinant DNA Technology",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 15,
+   "topic": "Tools of Recombinant DNA Technology",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 16,
+   "topic": "Processes of Recombinant DNA Technology",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 17,
+   "topic": "Processes of Recombinant DNA Technology",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 18,
+   "topic": "Processes of Recombinant DNA Technology",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 19,
+   "topic": "Processes of Recombinant DNA Technology",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 20,
+   "topic": "Processes of Recombinant DNA Technology",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 21,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  }
+ ]
+}

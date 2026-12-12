@@ -1,0 +1,55 @@
+{
+ "source_file": "jemh111.pdf",
+ "chapter_title": "Areas Related to Circles",
+ "topics": [
+  "Sector and Segment of a Circle",
+  "Area of a Sector and Length of an Arc",
+  "Area of a Segment of a Circle",
+  "Exercises",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Sector and Segment of a Circle",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Area of a Sector and Length of an Arc",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Area of a Sector and Length of an Arc",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Area of a Segment of a Circle",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 6,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

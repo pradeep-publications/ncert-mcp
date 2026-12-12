@@ -1,0 +1,150 @@
+{
+ "source_file": "iemh104.pdf",
+ "chapter_title": "Exploring Algebraic Identities",
+ "topics": [
+  "Introduction to Algebraic Identities",
+  "Visualising Identities",
+  "Factorisation Using Identities",
+  "More Identities",
+  "Factorisation Using Algebra Tiles",
+  "Factorisation Without Using Algebra Tiles",
+  "Finding New Identities",
+  "Simplifying Rational Expressions",
+  "Exercises",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Introduction to Algebraic Identities",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Visualising Identities",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Visualising Identities",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Visualising Identities",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Visualising Identities",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Factorisation Using Identities",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "More Identities",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "More Identities",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "More Identities",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Factorisation Using Algebra Tiles",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 10,
+   "topic": "Factorisation Using Algebra Tiles",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Factorisation Without Using Algebra Tiles",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Factorisation Without Using Algebra Tiles",
+   "bloom_level": "evaluate",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Finding New Identities",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Finding New Identities",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Finding New Identities",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 16,
+   "topic": "Finding New Identities",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 17,
+   "topic": "Simplifying Rational Expressions",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Factorisation Without Using Algebra Tiles",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 21,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

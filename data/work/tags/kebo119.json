@@ -1,0 +1,139 @@
+{
+ "source_file": "kebo119.pdf",
+ "chapter_title": "Chemical Coordination and Integration",
+ "topics": [
+  "Endocrine Glands and Hormones",
+  "The Hypothalamus",
+  "The Pituitary Gland",
+  "Pineal, Thyroid and Parathyroid Glands",
+  "Thymus and Adrenal Gland",
+  "Pancreas",
+  "Testis and Ovary",
+  "Hormones of Heart, Kidney and Gastrointestinal Tract",
+  "Mechanism of Hormone Action",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Endocrine Glands and Hormones",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "The Hypothalamus",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 2,
+   "topic": "The Hypothalamus",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 3,
+   "topic": "The Pituitary Gland",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "The Pituitary Gland",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "The Pituitary Gland",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Pineal, Thyroid and Parathyroid Glands",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Pineal, Thyroid and Parathyroid Glands",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Pineal, Thyroid and Parathyroid Glands",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Thymus and Adrenal Gland",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Thymus and Adrenal Gland",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Pancreas",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Testis and Ovary",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Testis and Ovary",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Hormones of Heart, Kidney and Gastrointestinal Tract",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Mechanism of Hormone Action",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 16,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 17,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 18,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 19,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  }
+ ]
+}

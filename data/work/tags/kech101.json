@@ -1,0 +1,362 @@
+{
+ "source_file": "kech101.pdf",
+ "chapter_title": "Some Basic Concepts of Chemistry",
+ "topics": [
+  "Development of Chemistry",
+  "Importance of Chemistry",
+  "Nature of Matter",
+  "Properties of Matter and Their Measurement",
+  "Uncertainty in Measurement",
+  "Laws of Chemical Combinations and Dalton's Atomic Theory",
+  "Atomic and Molecular Masses",
+  "Mole Concept and Molar Masses",
+  "Percentage Composition and Empirical Formula",
+  "Stoichiometry and Stoichiometric Calculations",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Development of Chemistry",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Development of Chemistry",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Development of Chemistry",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Development of Chemistry",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Development of Chemistry",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Development of Chemistry",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "Development of Chemistry",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 7,
+   "topic": "Importance of Chemistry",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 8,
+   "topic": "Importance of Chemistry",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 9,
+   "topic": "Importance of Chemistry",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 10,
+   "topic": "Nature of Matter",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 11,
+   "topic": "Nature of Matter",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 12,
+   "topic": "Nature of Matter",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 13,
+   "topic": "Nature of Matter",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 14,
+   "topic": "Properties of Matter and Their Measurement",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 15,
+   "topic": "Properties of Matter and Their Measurement",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 16,
+   "topic": "Properties of Matter and Their Measurement",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Properties of Matter and Their Measurement",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Properties of Matter and Their Measurement",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Properties of Matter and Their Measurement",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Properties of Matter and Their Measurement",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 21,
+   "topic": "Properties of Matter and Their Measurement",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 22,
+   "topic": "Properties of Matter and Their Measurement",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 23,
+   "topic": "Uncertainty in Measurement",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 24,
+   "topic": "Properties of Matter and Their Measurement",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 25,
+   "topic": "Properties of Matter and Their Measurement",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Uncertainty in Measurement",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Uncertainty in Measurement",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 28,
+   "topic": "Uncertainty in Measurement",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 29,
+   "topic": "Uncertainty in Measurement",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Laws of Chemical Combinations and Dalton's Atomic Theory",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 31,
+   "topic": "Laws of Chemical Combinations and Dalton's Atomic Theory",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 32,
+   "topic": "Laws of Chemical Combinations and Dalton's Atomic Theory",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 33,
+   "topic": "Laws of Chemical Combinations and Dalton's Atomic Theory",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 34,
+   "topic": "Atomic and Molecular Masses",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 35,
+   "topic": "Atomic and Molecular Masses",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 36,
+   "topic": "Atomic and Molecular Masses",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 37,
+   "topic": "Atomic and Molecular Masses",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 38,
+   "topic": "Mole Concept and Molar Masses",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 39,
+   "topic": "Mole Concept and Molar Masses",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 40,
+   "topic": "Percentage Composition and Empirical Formula",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 41,
+   "topic": "Percentage Composition and Empirical Formula",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 42,
+   "topic": "Stoichiometry and Stoichiometric Calculations",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 43,
+   "topic": "Stoichiometry and Stoichiometric Calculations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 44,
+   "topic": "Stoichiometry and Stoichiometric Calculations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 45,
+   "topic": "Stoichiometry and Stoichiometric Calculations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 46,
+   "topic": "Stoichiometry and Stoichiometric Calculations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 47,
+   "topic": "Stoichiometry and Stoichiometric Calculations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 48,
+   "topic": "Stoichiometry and Stoichiometric Calculations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 49,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 50,
+   "topic": "Stoichiometry and Stoichiometric Calculations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 51,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 52,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 53,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 54,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 55,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 56,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  }
+ ]
+}

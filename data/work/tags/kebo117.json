@@ -1,0 +1,123 @@
+{
+ "source_file": "kebo117.pdf",
+ "chapter_title": "Locomotion and Movement",
+ "topics": [
+  "Types of Movement",
+  "Muscle",
+  "Skeletal System",
+  "Joints",
+  "Disorders of Muscular and Skeletal System",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Types of Movement",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Types of Movement",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Muscle",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 3,
+   "topic": "Muscle",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Muscle",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Muscle",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 6,
+   "topic": "Muscle",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 7,
+   "topic": "Muscle",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 8,
+   "topic": "Skeletal System",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Skeletal System",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Skeletal System",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Skeletal System",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Joints",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Joints",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Disorders of Muscular and Skeletal System",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 15,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 16,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 17,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  }
+ ]
+}

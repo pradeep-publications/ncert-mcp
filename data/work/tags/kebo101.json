@@ -1,0 +1,102 @@
+{
+ "source_file": "kebo101.pdf",
+ "chapter_title": "The Living World",
+ "topics": [
+  "Diversity in the Living World",
+  "Taxonomic Categories",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Diversity in the Living World",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Diversity in the Living World",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Diversity in the Living World",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Diversity in the Living World",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Diversity in the Living World",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Diversity in the Living World",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "Diversity in the Living World",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 7,
+   "topic": "Taxonomic Categories",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Taxonomic Categories",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 9,
+   "topic": "Taxonomic Categories",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 10,
+   "topic": "Taxonomic Categories",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 11,
+   "topic": "Taxonomic Categories",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 12,
+   "topic": "Taxonomic Categories",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 13,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 14,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  }
+ ]
+}

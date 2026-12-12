@@ -1,0 +1,142 @@
+{
+ "source_file": "kebo112.pdf",
+ "chapter_title": "Respiration in Plants",
+ "topics": [
+  "Do Plants Breathe?",
+  "Glycolysis",
+  "Fermentation",
+  "Aerobic Respiration",
+  "The Respiratory Balance Sheet",
+  "Amphibolic Pathway",
+  "Respiratory Quotient",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Do Plants Breathe?",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Do Plants Breathe?",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 2,
+   "topic": "Do Plants Breathe?",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 3,
+   "topic": "Do Plants Breathe?",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Glycolysis",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 5,
+   "topic": "Glycolysis",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 6,
+   "topic": "Glycolysis",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 7,
+   "topic": "Fermentation",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Fermentation",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Aerobic Respiration",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 10,
+   "topic": "Aerobic Respiration",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 11,
+   "topic": "Aerobic Respiration",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 12,
+   "topic": "Aerobic Respiration",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 13,
+   "topic": "Aerobic Respiration",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 14,
+   "topic": "Aerobic Respiration",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 15,
+   "topic": "The Respiratory Balance Sheet",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 16,
+   "topic": "The Respiratory Balance Sheet",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 17,
+   "topic": "Amphibolic Pathway",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Amphibolic Pathway",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Respiratory Quotient",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,3302 @@
+[
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "How to Study Cells?",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Cell Theory",
+  "confidence": 0.7,
+  "rationale": "Cell theory was built on what microscopes revealed about cells."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "The Cell Interior",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Cell Organelles",
+  "confidence": 0.7,
+  "rationale": "Organelles are the parts of the cell interior described first."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "The Cell Interior",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Cell Growth and Division",
+  "confidence": 0.65,
+  "rationale": "Division needs the nucleus and chromosomes met in the cell interior."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Cell Growth and Division",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Meristematic Tissue",
+  "confidence": 0.75,
+  "rationale": "Meristems are tissues of actively dividing cells."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Cell Wall",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Why are Plant and Animal Tissues Different?",
+  "confidence": 0.65,
+  "rationale": "Plant tissues differ from animal ones largely because plant cells have rigid walls."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Cell Wall",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Permanent Tissues",
+  "confidence": 0.7,
+  "rationale": "Collenchyma and sclerenchyma are told apart by thickening of the cell wall."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Muscular and Nervous Tissue",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "The Musculoskeletal System",
+  "confidence": 0.8,
+  "rationale": "Muscles moving bones assumes muscle tissue."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Connective Tissue",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Skeletal System",
+  "confidence": 0.8,
+  "rationale": "Bone and cartilage are connective tissues."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Skeletal System",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Types of Joints",
+  "confidence": 0.8,
+  "rationale": "Joints are where bones of the skeleton meet."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Cell Growth and Division",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Asexual Reproduction",
+  "confidence": 0.75,
+  "rationale": "Fission and budding rest on cell division."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Cell Growth and Division",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Sexual Reproduction and Meiosis",
+  "confidence": 0.85,
+  "rationale": "Meiosis is introduced as a special kind of cell division."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Sexual Reproduction and Meiosis",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Sexual Reproduction in Flowering Plants",
+  "confidence": 0.75,
+  "rationale": "Gamete formation by meiosis underlies sexual reproduction in plants."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Sexual Reproduction in Flowering Plants",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Pollination, Fertilisation and Seed Formation",
+  "confidence": 0.85,
+  "rationale": "Pollination needs the flower parts described first."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Sexual Reproduction and Meiosis",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Sexual Reproduction in Animals",
+  "confidence": 0.75,
+  "rationale": "Animal sexual reproduction relies on haploid gametes from meiosis."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Sexual Reproduction in Animals",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Human Reproductive System",
+  "confidence": 0.7,
+  "rationale": "The human system is a case of animal sexual reproduction."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Human Reproductive System",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Gametes, Fertilisation and the Menstrual Cycle",
+  "confidence": 0.85,
+  "rationale": "Gametes and the cycle are produced by the organs just described."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Gametes, Fertilisation and the Menstrual Cycle",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Pregnancy and Childbirth",
+  "confidence": 0.85,
+  "rationale": "Pregnancy follows fertilisation and implantation."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Gametes, Fertilisation and the Menstrual Cycle",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Reproductive Health and Responsible Sexual Behaviour",
+  "confidence": 0.7,
+  "rationale": "Contraception works by preventing fertilisation."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Biodiversity and India as a Biodiversity Hotspot",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "The Need for Classification",
+  "confidence": 0.65,
+  "rationale": "The need to classify arises from the sheer diversity of life."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "The Cell Interior",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Criteria for Classifying Organisms",
+  "confidence": 0.65,
+  "rationale": "Presence of a nucleus and organelles is a key classification criterion."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Criteria for Classifying Organisms",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Classification Systems Over Time",
+  "confidence": 0.75,
+  "rationale": "Successive systems apply these criteria differently."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Classification Systems Over Time",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Kingdoms Monera, Protista and Fungi",
+  "confidence": 0.8,
+  "rationale": "These kingdoms come from the five-kingdom system."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Classification Systems Over Time",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Kingdom Plantae",
+  "confidence": 0.75,
+  "rationale": "Kingdom Plantae is one group of the five-kingdom system."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Permanent Tissues",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Kingdom Plantae",
+  "confidence": 0.65,
+  "rationale": "Plant groups are separated by presence of vascular tissue."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Classification Systems Over Time",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Kingdom Animalia",
+  "confidence": 0.75,
+  "rationale": "Kingdom Animalia is one group of the five-kingdom system."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Classification Systems Over Time",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Adaptations and the Hierarchy of Classification",
+  "confidence": 0.7,
+  "rationale": "The hierarchy refines the kingdoms into lower ranks."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Adaptations and the Hierarchy of Classification",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Binomial Nomenclature",
+  "confidence": 0.75,
+  "rationale": "Binomial names use the genus and species ranks."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Biodiversity and India as a Biodiversity Hotspot",
+  "post_grade": 9,
+  "post_subject": "Science",
+  "post_topic": "Biodiversity Under Threat",
+  "confidence": 0.75,
+  "rationale": "Threats are understood against what biodiversity is."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Cell Organelles",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Autotrophic Nutrition",
+  "confidence": 0.8,
+  "rationale": "Photosynthesis takes place in chloroplasts."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Heterotrophic Nutrition",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Nutrition in Human Beings",
+  "confidence": 0.75,
+  "rationale": "Human nutrition is a case of holozoic heterotrophic nutrition."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Strength of Acid or Base Solutions: the pH Scale",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Nutrition in Human Beings",
+  "confidence": 0.65,
+  "rationale": "Digestion depends on acidic stomach and alkaline intestinal conditions."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Cell Organelles",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Respiration",
+  "confidence": 0.75,
+  "rationale": "Aerobic breakdown of pyruvate happens in mitochondria."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Connective Tissue",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Transportation in Human Beings",
+  "confidence": 0.8,
+  "rationale": "Blood, the transport medium, is a connective tissue."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Permanent Tissues",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Transportation in Plants",
+  "confidence": 0.85,
+  "rationale": "Transport in plants is through xylem and phloem."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Transportation in Human Beings",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Excretion",
+  "confidence": 0.7,
+  "rationale": "Kidneys work by filtering blood from the circulation."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Muscular and Nervous Tissue",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Animals – Nervous System",
+  "confidence": 0.85,
+  "rationale": "The nervous system is made of nervous tissue and neurons."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Animals – Nervous System",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Reflex Actions",
+  "confidence": 0.85,
+  "rationale": "Reflex arcs are pathways of sensory and motor neurons."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Animals – Nervous System",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Human Brain",
+  "confidence": 0.8,
+  "rationale": "The brain is the main coordinating centre of the nervous system."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "The Cell Interior",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Do Organisms Create Exact Copies of Themselves?",
+  "confidence": 0.7,
+  "rationale": "DNA copying assumes chromosomes in the nucleus carry inherited information."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Asexual Reproduction",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Modes of Reproduction Used by Single Organisms",
+  "confidence": 0.85,
+  "rationale": "Fission, budding and fragmentation were introduced in Class 9."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Sexual Reproduction and Meiosis",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Why the Sexual Mode of Reproduction?",
+  "confidence": 0.8,
+  "rationale": "Halving chromosomes in gametes is the basis of the argument."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Pollination, Fertilisation and Seed Formation",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Sexual Reproduction in Flowering Plants",
+  "confidence": 0.85,
+  "rationale": "Builds directly on Class 9 pollination and fertilisation."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Pregnancy and Childbirth",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Reproduction in Human Beings",
+  "confidence": 0.8,
+  "rationale": "Extends the Class 9 account of human reproduction."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Reproductive Health and Responsible Sexual Behaviour",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Reproductive Health",
+  "confidence": 0.85,
+  "rationale": "Revisits contraception and sexually transmitted diseases."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Why the Sexual Mode of Reproduction?",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Accumulation of Variation During Reproduction",
+  "confidence": 0.8,
+  "rationale": "Variation arises from sexual reproduction."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Accumulation of Variation During Reproduction",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Inherited Traits",
+  "confidence": 0.7,
+  "rationale": "Inherited traits are the variations passed on."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Inherited Traits",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Rules for the Inheritance of Traits – Mendel's Contributions",
+  "confidence": 0.8,
+  "rationale": "Mendel explains how inherited traits pass on."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Rules for the Inheritance of Traits – Mendel's Contributions",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "How Do These Traits Get Expressed?",
+  "confidence": 0.75,
+  "rationale": "Gene expression explains the traits Mendel tracked."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Rules for the Inheritance of Traits – Mendel's Contributions",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Sex Determination",
+  "confidence": 0.7,
+  "rationale": "Sex chromosomes are inherited like other paired factors."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Autotrophic Nutrition",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Ecosystem – What Are Its Components?",
+  "confidence": 0.75,
+  "rationale": "Producers are the autotrophs of an ecosystem."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Ecosystem – What Are Its Components?",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Food Chains and Webs",
+  "confidence": 0.85,
+  "rationale": "Food chains link producers, consumers and decomposers."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Latitude, Earth's Shape and the Role of the Atmosphere",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Ozone Layer and How It Is Getting Depleted",
+  "confidence": 0.75,
+  "rationale": "Class 9 introduced the stratospheric ozone layer absorbing UV."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Ecosystem – What Are Its Components?",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Managing the Garbage We Produce",
+  "confidence": 0.65,
+  "rationale": "Biodegradability depends on decomposers in the ecosystem."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Binomial Nomenclature",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Diversity in the Living World",
+  "confidence": 0.85,
+  "rationale": "The section teaches nomenclature rules met in Class 9."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Biodiversity and India as a Biodiversity Hotspot",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Diversity in the Living World",
+  "confidence": 0.7,
+  "rationale": "Builds on the idea of biodiversity."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Adaptations and the Hierarchy of Classification",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Taxonomic Categories",
+  "confidence": 0.85,
+  "rationale": "Taxonomic categories are the hierarchy of classification."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Classification Systems Over Time",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Five Kingdom Classification",
+  "confidence": 0.9,
+  "rationale": "Whittaker's system was introduced in Class 9."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Kingdoms Monera, Protista and Fungi",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Kingdom Monera",
+  "confidence": 0.85,
+  "rationale": "Extends the Class 9 account of Monera."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Kingdoms Monera, Protista and Fungi",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Kingdom Protista",
+  "confidence": 0.85,
+  "rationale": "Extends the Class 9 account of Protista."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Kingdoms Monera, Protista and Fungi",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Kingdom Fungi",
+  "confidence": 0.85,
+  "rationale": "Extends the Class 9 account of Fungi."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Kingdom Plantae",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Kingdom Plantae and Kingdom Animalia",
+  "confidence": 0.8,
+  "rationale": "Revisits Kingdom Plantae."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Kingdom Animalia",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Kingdom Plantae and Kingdom Animalia",
+  "confidence": 0.8,
+  "rationale": "Revisits Kingdom Animalia."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Five Kingdom Classification",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Viruses, Viroids, Prions and Lichens",
+  "confidence": 0.7,
+  "rationale": "Viruses are discussed as falling outside the five kingdoms."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Kingdom Fungi",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Viruses, Viroids, Prions and Lichens",
+  "confidence": 0.7,
+  "rationale": "Lichens are associations of algae and fungi."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Kingdom Plantae and Kingdom Animalia",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Algae",
+  "confidence": 0.75,
+  "rationale": "Algae are the first group of Kingdom Plantae."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Kingdom Plantae and Kingdom Animalia",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Bryophytes",
+  "confidence": 0.7,
+  "rationale": "Bryophytes are a group within Kingdom Plantae."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Bryophytes",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Pteridophytes",
+  "confidence": 0.7,
+  "rationale": "Pteridophytes are contrasted with bryophytes as the first vascular plants."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Pteridophytes",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Gymnosperms",
+  "confidence": 0.75,
+  "rationale": "Heterospory in pteridophytes leads to the seed habit."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Gymnosperms",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Angiosperms",
+  "confidence": 0.7,
+  "rationale": "Angiosperms are contrasted with gymnosperms by enclosed seeds."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Pollination, Fertilisation and Seed Formation",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Angiosperms",
+  "confidence": 0.75,
+  "rationale": "Double fertilisation and seed formation characterise angiosperms."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Kingdom Animalia",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Basis of Classification",
+  "confidence": 0.85,
+  "rationale": "Builds on the Class 9 criteria for grouping animals."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Basis of Classification",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Phyla Porifera, Coelenterata and Ctenophora",
+  "confidence": 0.85,
+  "rationale": "Phyla are placed by symmetry, germ layers and coelom."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Basis of Classification",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Phyla Platyhelminthes, Aschelminthes and Annelida",
+  "confidence": 0.85,
+  "rationale": "Phyla are placed by symmetry, germ layers and coelom."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Basis of Classification",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Phyla Arthropoda, Mollusca, Echinodermata and Hemichordata",
+  "confidence": 0.85,
+  "rationale": "Phyla are placed by symmetry, germ layers and coelom."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Basis of Classification",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Phylum Chordata",
+  "confidence": 0.8,
+  "rationale": "Chordates are defined by notochord and other basic features."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Angiosperms",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Root",
+  "confidence": 0.65,
+  "rationale": "Tap and fibrous roots follow the dicot-monocot divide."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Stem",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Inflorescence",
+  "confidence": 0.65,
+  "rationale": "Inflorescence types depend on growth of the main floral axis."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Sexual Reproduction in Flowering Plants",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Flower",
+  "confidence": 0.85,
+  "rationale": "Flower parts were introduced in Class 9."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Flower",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Fruit",
+  "confidence": 0.75,
+  "rationale": "The fruit develops from the ovary of the flower."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Pollination, Fertilisation and Seed Formation",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Fruit",
+  "confidence": 0.75,
+  "rationale": "Fruits form after fertilisation."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Pollination, Fertilisation and Seed Formation",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Seed",
+  "confidence": 0.8,
+  "rationale": "Seeds form from fertilised ovules."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Autotrophic Nutrition",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Leaf",
+  "confidence": 0.65,
+  "rationale": "The leaf is described as the organ of photosynthesis."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Flower",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Semi-technical Description of a Typical Flowering Plant",
+  "confidence": 0.8,
+  "rationale": "Floral formulae and diagrams describe flower parts."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Semi-technical Description of a Typical Flowering Plant",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Description of Some Important Families",
+  "confidence": 0.85,
+  "rationale": "Families are described using floral formulae."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Meristematic Tissue",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Tissue System",
+  "confidence": 0.8,
+  "rationale": "Builds on meristems."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Permanent Tissues",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Tissue System",
+  "confidence": 0.85,
+  "rationale": "Tissue systems are made of the permanent tissues."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Tissue System",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Dicotyledonous and Monocotyledonous Root",
+  "confidence": 0.85,
+  "rationale": "Root anatomy arranges the tissue systems."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Root",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Dicotyledonous and Monocotyledonous Root",
+  "confidence": 0.7,
+  "rationale": "Anatomy follows root morphology."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Tissue System",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Dicotyledonous and Monocotyledonous Stem",
+  "confidence": 0.85,
+  "rationale": "Stem anatomy arranges the tissue systems."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Stem",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Dicotyledonous and Monocotyledonous Stem",
+  "confidence": 0.7,
+  "rationale": "Anatomy follows stem morphology."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Tissue System",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Dorsiventral and Isobilateral Leaf",
+  "confidence": 0.85,
+  "rationale": "Leaf anatomy arranges the tissue systems."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Leaf",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Dorsiventral and Isobilateral Leaf",
+  "confidence": 0.7,
+  "rationale": "Anatomy follows leaf morphology."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Epithelial Tissue",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Organ and Organ System",
+  "confidence": 0.75,
+  "rationale": "Organs are built from the four animal tissues."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Connective Tissue",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Organ and Organ System",
+  "confidence": 0.75,
+  "rationale": "Organs are built from the four animal tissues."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Muscular and Nervous Tissue",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Organ and Organ System",
+  "confidence": 0.75,
+  "rationale": "Organs are built from the four animal tissues."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Phylum Chordata",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Morphology of Frog",
+  "confidence": 0.7,
+  "rationale": "The frog is studied as an amphibian chordate."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Morphology of Frog",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Anatomy of Frog",
+  "confidence": 0.7,
+  "rationale": "Internal anatomy follows external morphology."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Organ and Organ System",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Anatomy of Frog",
+  "confidence": 0.75,
+  "rationale": "Frog anatomy is a survey of organ systems."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Cell Theory",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Cell Theory",
+  "confidence": 0.9,
+  "rationale": "Revisits cell theory from Class 9."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Cell Organelles",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "An Overview of Cell",
+  "confidence": 0.8,
+  "rationale": "The overview recalls organelles met in Class 9."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "An Overview of Cell",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Prokaryotic Cells",
+  "confidence": 0.8,
+  "rationale": "Prokaryotic cells are one of the two cell types introduced."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Kingdom Monera",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Prokaryotic Cells",
+  "confidence": 0.75,
+  "rationale": "Bacteria are the prokaryotes described."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "An Overview of Cell",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Eukaryotic Cells",
+  "confidence": 0.8,
+  "rationale": "Eukaryotic cells are one of the two cell types introduced."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Cell Membrane",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Cell Membrane and Cell Wall",
+  "confidence": 0.85,
+  "rationale": "Extends the Class 9 cell membrane."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Cell Wall",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Cell Membrane and Cell Wall",
+  "confidence": 0.85,
+  "rationale": "Extends the Class 9 cell wall."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Eukaryotic Cells",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Endomembrane System",
+  "confidence": 0.75,
+  "rationale": "The endomembrane system is a eukaryotic feature."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Eukaryotic Cells",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Mitochondria and Plastids",
+  "confidence": 0.7,
+  "rationale": "These are organelles of eukaryotic cells."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Eukaryotic Cells",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Ribosomes, Cytoskeleton, Cilia, Flagella and Centrioles",
+  "confidence": 0.7,
+  "rationale": "These are structures of eukaryotic cells."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "The Cell Interior",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Nucleus",
+  "confidence": 0.8,
+  "rationale": "The nucleus and chromosomes were introduced in Class 9."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Functional Groups and Homologous Series",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "How to Analyse Chemical Composition?",
+  "confidence": 0.7,
+  "rationale": "Biomolecule structures are read through functional groups."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "How to Analyse Chemical Composition?",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Primary and Secondary Metabolites",
+  "confidence": 0.65,
+  "rationale": "Metabolites are the acid-soluble compounds found by analysis."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "How to Analyse Chemical Composition?",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Biomacromolecules",
+  "confidence": 0.75,
+  "rationale": "Macromolecules are the acid-insoluble fraction."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Biomacromolecules",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Proteins",
+  "confidence": 0.75,
+  "rationale": "Proteins are a class of biomacromolecule."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Biomacromolecules",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Polysaccharides",
+  "confidence": 0.75,
+  "rationale": "Polysaccharides are a class of biomacromolecule."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Biomacromolecules",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Nucleic Acids",
+  "confidence": 0.75,
+  "rationale": "Nucleic acids are a class of biomacromolecule."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Proteins",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Structure of Proteins",
+  "confidence": 0.85,
+  "rationale": "Protein structure builds on amino acids and peptide chains."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Structure of Proteins",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Enzymes",
+  "confidence": 0.8,
+  "rationale": "Enzymes are proteins whose tertiary structure forms the active site."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Enzymes",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Factors Affecting Enzyme Activity",
+  "confidence": 0.85,
+  "rationale": "Factors act on enzyme function."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Strength of Acid or Base Solutions: the pH Scale",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Factors Affecting Enzyme Activity",
+  "confidence": 0.75,
+  "rationale": "pH optimum needs the pH scale."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Enzymes",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Classification and Nomenclature of Enzymes and Co-factors",
+  "confidence": 0.8,
+  "rationale": "Classification groups enzymes by the reaction they catalyse."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Oxidation and Reduction",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Classification and Nomenclature of Enzymes and Co-factors",
+  "confidence": 0.65,
+  "rationale": "Oxidoreductases are defined by oxidation and reduction."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Cell Growth and Division",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Cell Cycle",
+  "confidence": 0.85,
+  "rationale": "Extends Class 9 cell division."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Cell Cycle",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "M Phase",
+  "confidence": 0.85,
+  "rationale": "M phase is a phase of the cell cycle."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Nucleus",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "M Phase",
+  "confidence": 0.7,
+  "rationale": "Mitosis tracks chromosomes and centromeres described with the nucleus."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "M Phase",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Significance of Mitosis",
+  "confidence": 0.85,
+  "rationale": "Significance follows the process."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "M Phase",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Meiosis",
+  "confidence": 0.8,
+  "rationale": "Meiosis is contrasted with mitosis."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Sexual Reproduction and Meiosis",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Meiosis",
+  "confidence": 0.85,
+  "rationale": "Extends the Class 9 idea of meiosis."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Meiosis",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Significance of Meiosis",
+  "confidence": 0.85,
+  "rationale": "Significance follows the process."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Autotrophic Nutrition",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "What do we Know?",
+  "confidence": 0.85,
+  "rationale": "Recalls photosynthesis from Class 10."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "What do we Know?",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Early Experiments",
+  "confidence": 0.65,
+  "rationale": "Experiments refine the basic picture."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Isotopes and Isobars",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Early Experiments",
+  "confidence": 0.65,
+  "rationale": "Tracing O2 to water used an oxygen isotope."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Mitochondria and Plastids",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Where does Photosynthesis take place?",
+  "confidence": 0.85,
+  "rationale": "Photosynthesis happens in chloroplast grana and stroma."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Where does Photosynthesis take place?",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "How many Pigments are involved in Photosynthesis?",
+  "confidence": 0.65,
+  "rationale": "Pigments sit in thylakoid membranes."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Dispersion of White Light by a Glass Prism",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "How many Pigments are involved in Photosynthesis?",
+  "confidence": 0.7,
+  "rationale": "Absorption and action spectra need the colour spectrum of light."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "How many Pigments are involved in Photosynthesis?",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "What is Light Reaction?",
+  "confidence": 0.85,
+  "rationale": "Light reaction uses pigment photosystems."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "What is Light Reaction?",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Electron Transport",
+  "confidence": 0.85,
+  "rationale": "Electron transport follows photoexcitation."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Redox Reactions in Terms of Electron Transfer Reactions",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Electron Transport",
+  "confidence": 0.75,
+  "rationale": "Electron carriers are oxidised and reduced in turn."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Electron Transport",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Where are the ATP and NADPH Used?",
+  "confidence": 0.85,
+  "rationale": "The Calvin cycle uses ATP and NADPH from light reaction."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Where are the ATP and NADPH Used?",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The C4 Pathway",
+  "confidence": 0.85,
+  "rationale": "C4 pathway is contrasted with the Calvin cycle."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Dorsiventral and Isobilateral Leaf",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The C4 Pathway",
+  "confidence": 0.7,
+  "rationale": "Kranz anatomy builds on leaf anatomy."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Where are the ATP and NADPH Used?",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Photorespiration",
+  "confidence": 0.85,
+  "rationale": "Photorespiration arises from RuBisCO oxygenation."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The C4 Pathway",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Factors affecting Photosynthesis",
+  "confidence": 0.65,
+  "rationale": "C3 and C4 plants respond differently to CO2 and temperature."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Respiration",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Do Plants Breathe?",
+  "confidence": 0.85,
+  "rationale": "Recalls respiration from Class 10."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Do Plants Breathe?",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Glycolysis",
+  "confidence": 0.7,
+  "rationale": "Glycolysis is the first step of cellular respiration."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Glycolysis",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Fermentation",
+  "confidence": 0.85,
+  "rationale": "Fermentation is the fate of pyruvate without oxygen."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Glycolysis",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Aerobic Respiration",
+  "confidence": 0.85,
+  "rationale": "The Krebs cycle oxidises pyruvate from glycolysis."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Mitochondria and Plastids",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Aerobic Respiration",
+  "confidence": 0.8,
+  "rationale": "Aerobic respiration takes place in mitochondria."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_2",
+  "pre_topic": "Redox Reactions in Terms of Electron Transfer Reactions",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Aerobic Respiration",
+  "confidence": 0.75,
+  "rationale": "The electron transport system is a chain of redox steps."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Aerobic Respiration",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Respiratory Balance Sheet",
+  "confidence": 0.85,
+  "rationale": "The balance sheet totals ATP from each stage."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Aerobic Respiration",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Amphibolic Pathway",
+  "confidence": 0.8,
+  "rationale": "Amphibolic pathway links respiration intermediates to synthesis."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Aerobic Respiration",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Respiratory Quotient",
+  "confidence": 0.75,
+  "rationale": "RQ compares CO2 released to O2 used."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Stoichiometry and Stoichiometric Calculations",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Respiratory Quotient",
+  "confidence": 0.7,
+  "rationale": "RQ is read from balanced equations of substrates."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Meristematic Tissue",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Growth",
+  "confidence": 0.8,
+  "rationale": "Plant growth is localised at meristems."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Growth",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Differentiation, Dedifferentiation and Redifferentiation",
+  "confidence": 0.7,
+  "rationale": "Differentiation follows cell growth."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Tissue System",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Differentiation, Dedifferentiation and Redifferentiation",
+  "confidence": 0.7,
+  "rationale": "Examples are tissues like tracheary elements and cambia."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Differentiation, Dedifferentiation and Redifferentiation",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Development",
+  "confidence": 0.75,
+  "rationale": "Development comprises growth and differentiation."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Coordination in Plants",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Plant Growth Regulators",
+  "confidence": 0.85,
+  "rationale": "Plant hormones were introduced in Class 10."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Plant Growth Regulators",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Physiological Effects of Plant Growth Regulators",
+  "confidence": 0.85,
+  "rationale": "Effects follow the regulators."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Respiration",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Respiratory Organs",
+  "confidence": 0.8,
+  "rationale": "Human respiratory organs were met in Class 10."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Respiratory Organs",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Mechanism of Breathing",
+  "confidence": 0.85,
+  "rationale": "Breathing movements use the organs described."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Atmospheric Pressure and Gauge Pressure",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Mechanism of Breathing",
+  "confidence": 0.65,
+  "rationale": "Air flows because lung pressure drops below atmospheric pressure."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Respiratory Organs",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Exchange of Gases",
+  "confidence": 0.8,
+  "rationale": "Exchange occurs across alveoli."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Physics_2",
+  "pre_topic": "Behaviour of Gases",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Exchange of Gases",
+  "confidence": 0.7,
+  "rationale": "Exchange is driven by partial pressure gradients."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Exchange of Gases",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Transport of Gases",
+  "confidence": 0.8,
+  "rationale": "Transport carries gases exchanged in lungs and tissues."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Transportation in Human Beings",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Transport of Gases",
+  "confidence": 0.7,
+  "rationale": "Haemoglobin in blood carries oxygen."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Mechanism of Breathing",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Regulation of Respiration and Respiratory Disorders",
+  "confidence": 0.7,
+  "rationale": "Regulation controls the rhythm of breathing."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Human Brain",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Regulation of Respiration and Respiratory Disorders",
+  "confidence": 0.65,
+  "rationale": "The respiratory centre is in the medulla."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Transportation in Human Beings",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Blood",
+  "confidence": 0.8,
+  "rationale": "Extends Class 10 blood and its components."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Blood",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Lymph (Tissue Fluid)",
+  "confidence": 0.75,
+  "rationale": "Lymph is compared with blood plasma."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Transportation in Human Beings",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Circulatory Pathways",
+  "confidence": 0.8,
+  "rationale": "Extends the Class 10 heart and blood vessels."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Phylum Chordata",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Circulatory Pathways",
+  "confidence": 0.65,
+  "rationale": "Heart chambers are compared across vertebrate classes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Circulatory Pathways",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Cardiac Cycle",
+  "confidence": 0.8,
+  "rationale": "The cardiac cycle needs heart structure."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Cardiac Cycle",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Electrocardiogram (ECG)",
+  "confidence": 0.85,
+  "rationale": "ECG waves map events of the cardiac cycle."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Circulatory Pathways",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Double Circulation",
+  "confidence": 0.8,
+  "rationale": "Double circulation follows the heart chambers."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Cardiac Cycle",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Regulation of Cardiac Activity",
+  "confidence": 0.75,
+  "rationale": "Regulation adjusts the cardiac cycle."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Hormones in Animals",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Regulation of Cardiac Activity",
+  "confidence": 0.65,
+  "rationale": "Adrenal hormones raise heart rate."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Circulatory Pathways",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Disorders of Circulatory System",
+  "confidence": 0.7,
+  "rationale": "Disorders affect heart and vessels."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Excretion",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Human Excretory System",
+  "confidence": 0.85,
+  "rationale": "Extends Class 10 excretion."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Human Excretory System",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Urine Formation",
+  "confidence": 0.85,
+  "rationale": "Urine formation happens in nephrons."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Urine Formation",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Function of the Tubules",
+  "confidence": 0.85,
+  "rationale": "Tubular reabsorption follows filtration."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Function of the Tubules",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Mechanism of Concentration of the Filtrate",
+  "confidence": 0.85,
+  "rationale": "The counter-current builds on tubule function."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Cell Membrane",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Mechanism of Concentration of the Filtrate",
+  "confidence": 0.65,
+  "rationale": "Water leaves the filtrate by osmosis."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Mechanism of Concentration of the Filtrate",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Regulation of Kidney Function",
+  "confidence": 0.75,
+  "rationale": "ADH and RAAS adjust concentration of urine."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Human Excretory System",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Micturition",
+  "confidence": 0.7,
+  "rationale": "Micturition involves the bladder and urethra."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Reflex Actions",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Micturition",
+  "confidence": 0.7,
+  "rationale": "Micturition is a reflex."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Human Excretory System",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Role of other Organs in Excretion",
+  "confidence": 0.65,
+  "rationale": "Other organs are contrasted with the kidneys."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Urine Formation",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Disorders of the Excretory System",
+  "confidence": 0.7,
+  "rationale": "Disorders like uremia follow failure of filtration."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Ribosomes, Cytoskeleton, Cilia, Flagella and Centrioles",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Types of Movement",
+  "confidence": 0.75,
+  "rationale": "Ciliary and amoeboid movement use cilia and cytoskeleton."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Muscular and Nervous Tissue",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Muscle",
+  "confidence": 0.85,
+  "rationale": "Extends Class 9 muscle tissue."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Skeletal System",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Skeletal System",
+  "confidence": 0.85,
+  "rationale": "Extends the Class 9 skeletal system."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Types of Joints",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Joints",
+  "confidence": 0.85,
+  "rationale": "Extends the Class 9 types of joints."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Muscle",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Disorders of Muscular and Skeletal System",
+  "confidence": 0.7,
+  "rationale": "Myasthenia gravis and tetany are muscle disorders."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Joints",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Disorders of Muscular and Skeletal System",
+  "confidence": 0.7,
+  "rationale": "Arthritis and gout are joint disorders."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Animals – Nervous System",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Neural System and Human Neural System",
+  "confidence": 0.85,
+  "rationale": "Extends the Class 10 nervous system."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Muscular and Nervous Tissue",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Neuron as Structural and Functional Unit of Neural System",
+  "confidence": 0.8,
+  "rationale": "Neurons were introduced as nervous tissue."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Neuron as Structural and Functional Unit of Neural System",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Generation and Conduction of Nerve Impulse",
+  "confidence": 0.85,
+  "rationale": "Impulses travel along the neuron."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Electric Potential and Potential Difference",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Generation and Conduction of Nerve Impulse",
+  "confidence": 0.7,
+  "rationale": "Resting and action potentials are potential differences across the membrane."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Generation and Conduction of Nerve Impulse",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Transmission of Impulses",
+  "confidence": 0.85,
+  "rationale": "Synaptic transmission follows impulse conduction."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Human Brain",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Central Neural System",
+  "confidence": 0.85,
+  "rationale": "Extends the Class 10 brain."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Hormones in Animals",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Endocrine Glands and Hormones",
+  "confidence": 0.85,
+  "rationale": "Extends Class 10 hormones."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Endocrine Glands and Hormones",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Hypothalamus",
+  "confidence": 0.75,
+  "rationale": "The hypothalamus is studied as an endocrine gland."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Central Neural System",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Hypothalamus",
+  "confidence": 0.75,
+  "rationale": "The hypothalamus is part of the forebrain."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Hypothalamus",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "The Pituitary Gland",
+  "confidence": 0.85,
+  "rationale": "Pituitary secretion is controlled by hypothalamic hormones."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Endocrine Glands and Hormones",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Pineal, Thyroid and Parathyroid Glands",
+  "confidence": 0.75,
+  "rationale": "Applies the idea of endocrine glands."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Endocrine Glands and Hormones",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Thymus and Adrenal Gland",
+  "confidence": 0.75,
+  "rationale": "Applies the idea of endocrine glands."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Endocrine Glands and Hormones",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Pancreas",
+  "confidence": 0.75,
+  "rationale": "Applies the idea of endocrine glands."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Endocrine Glands and Hormones",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Testis and Ovary",
+  "confidence": 0.75,
+  "rationale": "Applies the idea of endocrine glands."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Human Reproductive System",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Testis and Ovary",
+  "confidence": 0.7,
+  "rationale": "Testis and ovary were met as reproductive organs."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Endocrine Glands and Hormones",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Hormones of Heart, Kidney and Gastrointestinal Tract",
+  "confidence": 0.7,
+  "rationale": "Extends hormones to non-endocrine organs."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Endocrine Glands and Hormones",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Mechanism of Hormone Action",
+  "confidence": 0.7,
+  "rationale": "Mechanism explains how the hormones act."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Cell Membrane and Cell Wall",
+  "post_grade": 11,
+  "post_subject": "Biology",
+  "post_topic": "Mechanism of Hormone Action",
+  "confidence": 0.7,
+  "rationale": "Membrane and intracellular receptors depend on membrane structure."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Flower",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Flower – A Fascinating Organ of Angiosperms",
+  "confidence": 0.85,
+  "rationale": "Builds on flower morphology."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Flower – A Fascinating Organ of Angiosperms",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Stamen, Microsporangium and Pollen Grain",
+  "confidence": 0.75,
+  "rationale": "The stamen is the male organ of the flower."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Meiosis",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Stamen, Microsporangium and Pollen Grain",
+  "confidence": 0.8,
+  "rationale": "Microsporogenesis is meiotic."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Flower – A Fascinating Organ of Angiosperms",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "The Pistil, Megasporangium (Ovule) and Embryo Sac",
+  "confidence": 0.75,
+  "rationale": "The pistil is the female organ of the flower."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Meiosis",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "The Pistil, Megasporangium (Ovule) and Embryo Sac",
+  "confidence": 0.8,
+  "rationale": "Megasporogenesis is meiotic."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Stamen, Microsporangium and Pollen Grain",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Pollination",
+  "confidence": 0.75,
+  "rationale": "Pollination transfers the pollen grains."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Pollination, Fertilisation and Seed Formation",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Pollination",
+  "confidence": 0.85,
+  "rationale": "Extends Class 9 pollination."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Pollination",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Double Fertilisation",
+  "confidence": 0.8,
+  "rationale": "Fertilisation follows pollen tube growth."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "The Pistil, Megasporangium (Ovule) and Embryo Sac",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Double Fertilisation",
+  "confidence": 0.8,
+  "rationale": "Syngamy and triple fusion occur in the embryo sac."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Double Fertilisation",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Post-fertilisation: Structures and Events",
+  "confidence": 0.85,
+  "rationale": "Endosperm and embryo arise from double fertilisation."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Seed",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Post-fertilisation: Structures and Events",
+  "confidence": 0.65,
+  "rationale": "Seed structure was described in morphology."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Post-fertilisation: Structures and Events",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Apomixis and Polyembryony",
+  "confidence": 0.75,
+  "rationale": "Apomixis is seed formation without fertilisation."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Reproduction in Human Beings",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "The Male Reproductive System",
+  "confidence": 0.8,
+  "rationale": "Extends the Class 10 male reproductive system."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Reproduction in Human Beings",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "The Female Reproductive System",
+  "confidence": 0.8,
+  "rationale": "Extends the Class 10 female reproductive system."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Meiosis",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Gametogenesis",
+  "confidence": 0.85,
+  "rationale": "Spermatogenesis and oogenesis involve meiosis."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "The Male Reproductive System",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Gametogenesis",
+  "confidence": 0.7,
+  "rationale": "Spermatogenesis takes place in seminiferous tubules."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "The Female Reproductive System",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Gametogenesis",
+  "confidence": 0.7,
+  "rationale": "Oogenesis takes place in ovarian follicles."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "The Female Reproductive System",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Menstrual Cycle",
+  "confidence": 0.75,
+  "rationale": "The cycle involves ovary and uterus."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Testis and Ovary",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Menstrual Cycle",
+  "confidence": 0.75,
+  "rationale": "Oestrogen and progesterone drive the cycle."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "The Pituitary Gland",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Menstrual Cycle",
+  "confidence": 0.75,
+  "rationale": "LH and FSH control the cycle."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Gametogenesis",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Fertilisation and Implantation",
+  "confidence": 0.8,
+  "rationale": "Fertilisation joins the gametes produced."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Menstrual Cycle",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Fertilisation and Implantation",
+  "confidence": 0.7,
+  "rationale": "Fertilisation depends on ovulation timing."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Fertilisation and Implantation",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Pregnancy and Embryonic Development",
+  "confidence": 0.85,
+  "rationale": "Development follows implantation."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Pregnancy and Embryonic Development",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Parturition and Lactation",
+  "confidence": 0.8,
+  "rationale": "Parturition ends pregnancy."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Reproductive Health",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Reproductive Health – Problems and Strategies",
+  "confidence": 0.8,
+  "rationale": "Extends Class 10 reproductive health."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Fertilisation and Implantation",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Population Stabilisation and Birth Control",
+  "confidence": 0.75,
+  "rationale": "Contraceptives act by preventing ovulation, fertilisation or implantation."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Reproductive Health",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Population Stabilisation and Birth Control",
+  "confidence": 0.7,
+  "rationale": "Contraceptive methods were introduced in Class 10."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Pregnancy and Embryonic Development",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Medical Termination of Pregnancy (MTP)",
+  "confidence": 0.7,
+  "rationale": "MTP is timed by stage of pregnancy."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Reproductive Health",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Sexually Transmitted Infections (STIs)",
+  "confidence": 0.75,
+  "rationale": "STDs were introduced in Class 10."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Fertilisation and Implantation",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Infertility",
+  "confidence": 0.75,
+  "rationale": "ART techniques recreate fertilisation and implantation."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Rules for the Inheritance of Traits – Mendel's Contributions",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Mendel's Laws of Inheritance",
+  "confidence": 0.9,
+  "rationale": "Extends Mendel from Class 10."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Mendel's Laws of Inheritance",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Inheritance of One Gene",
+  "confidence": 0.8,
+  "rationale": "Monohybrid crosses apply Mendel's method."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Inheritance of One Gene",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Inheritance of Two Genes",
+  "confidence": 0.85,
+  "rationale": "Dihybrid crosses extend monohybrid crosses."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Inheritance of Two Genes",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Chromosomal Theory of Inheritance",
+  "confidence": 0.75,
+  "rationale": "Chromosome behaviour explains segregation and independent assortment."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Meiosis",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Chromosomal Theory of Inheritance",
+  "confidence": 0.85,
+  "rationale": "The theory rests on chromosome behaviour in meiosis."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Chromosomal Theory of Inheritance",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Linkage and Recombination",
+  "confidence": 0.85,
+  "rationale": "Linkage concerns genes on the same chromosome."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Inheritance of Two Genes",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Polygenic Inheritance",
+  "confidence": 0.75,
+  "rationale": "Polygenic traits extend multi-gene crosses."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Sex Determination",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Sex Determination",
+  "confidence": 0.85,
+  "rationale": "Extends Class 10 sex determination."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Chromosomal Theory of Inheritance",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Sex Determination",
+  "confidence": 0.7,
+  "rationale": "Sex is determined by sex chromosomes."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Chromosomal Theory of Inheritance",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Mutation",
+  "confidence": 0.7,
+  "rationale": "Chromosomal aberrations change chromosomes."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Mutation",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Genetic Disorders",
+  "confidence": 0.75,
+  "rationale": "Mendelian and chromosomal disorders arise from mutations."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Sex Determination",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Genetic Disorders",
+  "confidence": 0.7,
+  "rationale": "Sex-linked disorders need sex chromosomes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Nucleic Acids",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "The DNA",
+  "confidence": 0.85,
+  "rationale": "DNA structure builds on nucleotides."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Chemistry_1",
+  "pre_topic": "Hydrogen Bonding",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "The DNA",
+  "confidence": 0.7,
+  "rationale": "Base pairs are held by hydrogen bonds."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Nucleic Acids",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "The Search for Genetic Material",
+  "confidence": 0.7,
+  "rationale": "The experiments distinguish DNA from protein."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Viruses, Viroids, Prions and Lichens",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "The Search for Genetic Material",
+  "confidence": 0.7,
+  "rationale": "Hershey-Chase used bacteriophages."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Isotopes and Isobars",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "The Search for Genetic Material",
+  "confidence": 0.6,
+  "rationale": "Radioactive isotopes label DNA and protein."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "The DNA",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "RNA World",
+  "confidence": 0.7,
+  "rationale": "Compares RNA with DNA as genetic material."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Enzymes",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "RNA World",
+  "confidence": 0.65,
+  "rationale": "RNA is shown to act as a catalyst."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "The DNA",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Replication",
+  "confidence": 0.85,
+  "rationale": "Semi-conservative replication follows from double helix."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Cell Cycle",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Replication",
+  "confidence": 0.7,
+  "rationale": "Replication occurs in S phase."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "The DNA",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Transcription",
+  "confidence": 0.8,
+  "rationale": "Transcription copies one DNA strand."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Transcription",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Genetic Code",
+  "confidence": 0.7,
+  "rationale": "The code is read from mRNA."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Proteins",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Genetic Code",
+  "confidence": 0.7,
+  "rationale": "The code specifies amino acids."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Genetic Code",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Translation",
+  "confidence": 0.85,
+  "rationale": "Translation decodes codons."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Ribosomes, Cytoskeleton, Cilia, Flagella and Centrioles",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Translation",
+  "confidence": 0.7,
+  "rationale": "Translation takes place on ribosomes."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Transcription",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Regulation of Gene Expression",
+  "confidence": 0.8,
+  "rationale": "The lac operon regulates transcription."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "The DNA",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Human Genome Project",
+  "confidence": 0.7,
+  "rationale": "Sequencing the genome needs DNA structure."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Human Genome Project",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "DNA Fingerprinting",
+  "confidence": 0.65,
+  "rationale": "Fingerprinting uses the sequence differences HGP describes."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Mutation",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "DNA Fingerprinting",
+  "confidence": 0.7,
+  "rationale": "Polymorphism arises from mutation."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Accumulation of Variation During Reproduction",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Evolution of Life Forms – A Theory",
+  "confidence": 0.75,
+  "rationale": "Natural selection acts on variation."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Evolution of Life Forms – A Theory",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Evidences for Evolution",
+  "confidence": 0.75,
+  "rationale": "Evidence supports the theory."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Evidences for Evolution",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Adaptive Radiation",
+  "confidence": 0.7,
+  "rationale": "Adaptive radiation extends divergent evolution."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Evolution of Life Forms – A Theory",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Biological Evolution",
+  "confidence": 0.8,
+  "rationale": "Natural selection and fitness formalise the theory."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Biological Evolution",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Mechanism of Evolution",
+  "confidence": 0.75,
+  "rationale": "Mechanisms explain how variation arises."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Mutation",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Mechanism of Evolution",
+  "confidence": 0.75,
+  "rationale": "De Vries' theory rests on mutation."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Mechanism of Evolution",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Hardy-Weinberg Principle",
+  "confidence": 0.75,
+  "rationale": "Disturbing factors are the evolutionary mechanisms."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Evidences for Evolution",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "A Brief Account of Evolution",
+  "confidence": 0.65,
+  "rationale": "The account is reconstructed from fossils."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Phylum Chordata",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "A Brief Account of Evolution",
+  "confidence": 0.7,
+  "rationale": "Traces fishes, amphibians, reptiles and mammals."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "A Brief Account of Evolution",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Origin and Evolution of Man",
+  "confidence": 0.7,
+  "rationale": "Human evolution is the last part of the account."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Kingdom Protista",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Common Diseases in Humans",
+  "confidence": 0.7,
+  "rationale": "Malaria and amoebiasis are protozoan diseases."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Viruses, Viroids, Prions and Lichens",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Common Diseases in Humans",
+  "confidence": 0.65,
+  "rationale": "Common cold is viral."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Phyla Platyhelminthes, Aschelminthes and Annelida",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Common Diseases in Humans",
+  "confidence": 0.7,
+  "rationale": "Ascariasis and filariasis are helminth diseases."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Blood",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Immunity",
+  "confidence": 0.75,
+  "rationale": "Immunity is carried out by white blood cells."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Common Diseases in Humans",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Immunity",
+  "confidence": 0.7,
+  "rationale": "Immunity is defence against pathogens."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Immunity",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "AIDS",
+  "confidence": 0.85,
+  "rationale": "HIV destroys helper T cells."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Mutation",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Cancer",
+  "confidence": 0.7,
+  "rationale": "Carcinogens act through mutations and oncogenes."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Central Neural System",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Drugs and Alcohol Abuse",
+  "confidence": 0.65,
+  "rationale": "Drugs act on receptors in the central nervous system."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Kingdom Monera",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Microbes in Household Products",
+  "confidence": 0.7,
+  "rationale": "Curd uses lactic acid bacteria."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Fermentation",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Microbes in Household Products",
+  "confidence": 0.8,
+  "rationale": "Curd, bread and toddy rely on fermentation."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Fermentation",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Microbes in Industrial Products",
+  "confidence": 0.75,
+  "rationale": "Beverages and acids are fermentation products."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Kingdom Fungi",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Microbes in Industrial Products",
+  "confidence": 0.65,
+  "rationale": "Yeast and Penicillium are fungi."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Kingdom Monera",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Microbes in Sewage Treatment",
+  "confidence": 0.7,
+  "rationale": "Flocs are bacterial masses."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Fermentation",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Microbes in Production of Biogas",
+  "confidence": 0.7,
+  "rationale": "Biogas comes from anaerobic breakdown."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Kingdom Monera",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Microbes in Production of Biogas",
+  "confidence": 0.8,
+  "rationale": "Methanogens are archaebacteria."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Kingdom Monera",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Microbes as Biocontrol Agents",
+  "confidence": 0.65,
+  "rationale": "Bacillus thuringiensis is a bacterium."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Kingdom Fungi",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Microbes as Biocontrol Agents",
+  "confidence": 0.65,
+  "rationale": "Trichoderma is a fungus."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Kingdom Monera",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Microbes as Biofertilisers",
+  "confidence": 0.75,
+  "rationale": "Rhizobium and cyanobacteria fix nitrogen."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Nitrogen and Oxygen Cycles",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Microbes as Biofertilisers",
+  "confidence": 0.75,
+  "rationale": "Biofertilisers act through nitrogen fixation."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Replication",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Principles of Biotechnology",
+  "confidence": 0.75,
+  "rationale": "Cloning needs an origin of replication."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Principles of Biotechnology",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Tools of Recombinant DNA Technology",
+  "confidence": 0.85,
+  "rationale": "Tools serve the principles."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Classification and Nomenclature of Enzymes and Co-factors",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Tools of Recombinant DNA Technology",
+  "confidence": 0.65,
+  "rationale": "Nucleases and ligases follow enzyme classification."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Tools of Recombinant DNA Technology",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Processes of Recombinant DNA Technology",
+  "confidence": 0.85,
+  "rationale": "Processes use the tools."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Processes of Recombinant DNA Technology",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Biotechnological Applications in Agriculture",
+  "confidence": 0.8,
+  "rationale": "GM crops are made by rDNA processes."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Microbes as Biocontrol Agents",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Biotechnological Applications in Agriculture",
+  "confidence": 0.7,
+  "rationale": "Bt crops use the Bt toxin gene."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Processes of Recombinant DNA Technology",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Biotechnological Applications in Medicine",
+  "confidence": 0.8,
+  "rationale": "Recombinant insulin is made by rDNA processes."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Processes of Recombinant DNA Technology",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Transgenic Animals",
+  "confidence": 0.8,
+  "rationale": "Transgenics are made by rDNA processes."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Biotechnological Applications in Agriculture",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Ethical Issues",
+  "confidence": 0.65,
+  "rationale": "Ethics of GMOs and biopiracy."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Population Attributes",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Population Growth",
+  "confidence": 0.8,
+  "rationale": "Growth depends on birth and death rates."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Mathematics_1",
+  "pre_topic": "Exponential and Logarithmic Functions",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Population Growth",
+  "confidence": 0.6,
+  "rationale": "Exponential growth integrates to an exponential function."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Population Growth",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Life History Variation",
+  "confidence": 0.7,
+  "rationale": "Life histories maximise intrinsic rate of increase."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Food Chains and Webs",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Population Interactions",
+  "confidence": 0.65,
+  "rationale": "Predation links species in food chains."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Ecosystem – What Are Its Components?",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Ecosystem – Structure and Function",
+  "confidence": 0.85,
+  "rationale": "Extends Class 10 ecosystem components."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Ecosystem – Structure and Function",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Productivity",
+  "confidence": 0.7,
+  "rationale": "Productivity is a function of ecosystems."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Factors affecting Photosynthesis",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Productivity",
+  "confidence": 0.65,
+  "rationale": "Primary productivity depends on photosynthetic capacity."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Ecosystem – Structure and Function",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Decomposition",
+  "confidence": 0.7,
+  "rationale": "Decomposition is a function of ecosystems."
+ },
+ {
+  "pre_grade": 11,
+  "pre_subject": "Biology",
+  "pre_topic": "Kingdom Fungi",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Decomposition",
+  "confidence": 0.65,
+  "rationale": "Fungi are major decomposers."
+ },
+ {
+  "pre_grade": 10,
+  "pre_subject": "Science",
+  "pre_topic": "Food Chains and Webs",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Energy Flow",
+  "confidence": 0.85,
+  "rationale": "Energy flows along food chains."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Productivity",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Energy Flow",
+  "confidence": 0.75,
+  "rationale": "Energy flow starts from primary production."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Energy Flow",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Ecological Pyramids",
+  "confidence": 0.85,
+  "rationale": "Pyramids describe energy at trophic levels."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Biodiversity and India as a Biodiversity Hotspot",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Biodiversity",
+  "confidence": 0.85,
+  "rationale": "Extends the Class 9 idea of biodiversity."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Biodiversity",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "How Many Species are there on Earth and How Many in India?",
+  "confidence": 0.75,
+  "rationale": "Species counts quantify biodiversity."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Biodiversity",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Patterns of Biodiversity",
+  "confidence": 0.75,
+  "rationale": "Patterns describe biodiversity distribution."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Latitude, Earth's Shape and the Role of the Atmosphere",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Patterns of Biodiversity",
+  "confidence": 0.65,
+  "rationale": "Latitudinal gradients follow solar energy received."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Ecosystem – Structure and Function",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "The Importance of Species Diversity to the Ecosystem",
+  "confidence": 0.7,
+  "rationale": "Concerns ecosystem stability and productivity."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Biodiversity",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "The Importance of Species Diversity to the Ecosystem",
+  "confidence": 0.7,
+  "rationale": "Builds on species diversity."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Biodiversity Under Threat",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Loss of Biodiversity",
+  "confidence": 0.85,
+  "rationale": "Extends Class 9 threats to biodiversity."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Biodiversity",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Loss of Biodiversity",
+  "confidence": 0.7,
+  "rationale": "Loss is measured against biodiversity."
+ },
+ {
+  "pre_grade": 12,
+  "pre_subject": "Biology",
+  "pre_topic": "Loss of Biodiversity",
+  "post_grade": 12,
+  "post_subject": "Biology",
+  "post_topic": "Biodiversity Conservation",
+  "confidence": 0.8,
+  "rationale": "Conservation responds to loss."
+ }
+]

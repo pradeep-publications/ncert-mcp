@@ -1,0 +1,93 @@
+{
+ "source_file": "kebo118.pdf",
+ "chapter_title": "Neural Control and Coordination",
+ "topics": [
+  "Neural System and Human Neural System",
+  "Neuron as Structural and Functional Unit of Neural System",
+  "Generation and Conduction of Nerve Impulse",
+  "Transmission of Impulses",
+  "Central Neural System",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Neural System and Human Neural System",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Neural System and Human Neural System",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Neuron as Structural and Functional Unit of Neural System",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 3,
+   "topic": "Neuron as Structural and Functional Unit of Neural System",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Generation and Conduction of Nerve Impulse",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 5,
+   "topic": "Generation and Conduction of Nerve Impulse",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 6,
+   "topic": "Generation and Conduction of Nerve Impulse",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 7,
+   "topic": "Transmission of Impulses",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Central Neural System",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Central Neural System",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Central Neural System",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 12,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  }
+ ]
+}

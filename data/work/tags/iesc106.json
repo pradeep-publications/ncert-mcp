@@ -1,0 +1,269 @@
+{
+ "source_file": "iesc106.pdf",
+ "chapter_title": "How Forces Affect Motion",
+ "topics": [
+  "The Concept of Force",
+  "Balanced and Unbalanced Forces",
+  "Force of Friction",
+  "Newton's First Law of Motion",
+  "Newton's Second Law of Motion",
+  "Newton's Third Law of Motion",
+  "Forces Acting on a System of Objects",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "The Concept of Force",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "The Concept of Force",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Balanced and Unbalanced Forces",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Balanced and Unbalanced Forces",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Balanced and Unbalanced Forces",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Force of Friction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Force of Friction",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Force of Friction",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Force of Friction",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Force of Friction",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Force of Friction",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Force of Friction",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Newton's First Law of Motion",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Newton's First Law of Motion",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Newton's First Law of Motion",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Newton's Second Law of Motion",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Newton's Second Law of Motion",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Newton's Second Law of Motion",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Newton's Second Law of Motion",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Newton's Second Law of Motion",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Newton's Second Law of Motion",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Newton's Second Law of Motion",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Newton's Second Law of Motion",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Newton's Second Law of Motion",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 24,
+   "topic": "Newton's Second Law of Motion",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 25,
+   "topic": "Newton's Third Law of Motion",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Newton's Third Law of Motion",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 27,
+   "topic": "Newton's Third Law of Motion",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 28,
+   "topic": "Newton's Third Law of Motion",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 29,
+   "topic": "Newton's Third Law of Motion",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Newton's Third Law of Motion",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 31,
+   "topic": "Newton's Third Law of Motion",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 32,
+   "topic": "Newton's Third Law of Motion",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 33,
+   "topic": "Forces Acting on a System of Objects",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 34,
+   "topic": "Forces Acting on a System of Objects",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 35,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 36,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 37,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 38,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 39,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 40,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 41,
+   "topic": "Force of Friction",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  }
+ ]
+}

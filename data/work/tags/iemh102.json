@@ -1,0 +1,154 @@
+{
+ "source_file": "iemh102.pdf",
+ "chapter_title": "Introduction to Linear Polynomials",
+ "topics": [
+  "Algebraic Expressions and Polynomials",
+  "Linear Polynomials",
+  "Exploring Linear Patterns",
+  "Linear Growth and Linear Decay",
+  "Linear Relationships",
+  "Visualising Linear Relationships",
+  "Exercises",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Algebraic Expressions and Polynomials",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Algebraic Expressions and Polynomials",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Algebraic Expressions and Polynomials",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Algebraic Expressions and Polynomials",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Linear Polynomials",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Linear Polynomials",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "Exploring Linear Patterns",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 7,
+   "topic": "Exploring Linear Patterns",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 8,
+   "topic": "Exploring Linear Patterns",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Linear Growth and Linear Decay",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 10,
+   "topic": "Linear Growth and Linear Decay",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Linear Relationships",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Linear Relationships",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Visualising Linear Relationships",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 14,
+   "topic": "Visualising Linear Relationships",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 15,
+   "topic": "Visualising Linear Relationships",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Visualising Linear Relationships",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Visualising Linear Relationships",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Visualising Linear Relationships",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 21,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 22,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

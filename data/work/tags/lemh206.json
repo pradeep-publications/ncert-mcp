@@ -1,0 +1,107 @@
+{
+ "source_file": "lemh206.pdf",
+ "chapter_title": "Linear Programming",
+ "topics": [
+  "Linear Programming Problem and its Mathematical Formulation",
+  "Graphical Method of Solving Linear Programming Problems",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Linear Programming Problem and its Mathematical Formulation",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Linear Programming Problem and its Mathematical Formulation",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 2,
+   "topic": "Linear Programming Problem and its Mathematical Formulation",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 3,
+   "topic": "Linear Programming Problem and its Mathematical Formulation",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Linear Programming Problem and its Mathematical Formulation",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Graphical Method of Solving Linear Programming Problems",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Graphical Method of Solving Linear Programming Problems",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Graphical Method of Solving Linear Programming Problems",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Graphical Method of Solving Linear Programming Problems",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Graphical Method of Solving Linear Programming Problems",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Graphical Method of Solving Linear Programming Problems",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Graphical Method of Solving Linear Programming Problems",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Graphical Method of Solving Linear Programming Problems",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Graphical Method of Solving Linear Programming Problems",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Graphical Method of Solving Linear Programming Problems",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,169 @@
+{
+ "source_file": "jemh105.pdf",
+ "chapter_title": "Arithmetic Progressions",
+ "topics": [
+  "Introduction to Arithmetic Progressions",
+  "Arithmetic Progressions",
+  "nth Term of an AP",
+  "Sum of First n Terms of an AP",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Introduction to Arithmetic Progressions",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Arithmetic Progressions",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Arithmetic Progressions",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Arithmetic Progressions",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Arithmetic Progressions",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Arithmetic Progressions",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "Arithmetic Progressions",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 7,
+   "topic": "Arithmetic Progressions",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 8,
+   "topic": "nth Term of an AP",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 9,
+   "topic": "nth Term of an AP",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 10,
+   "topic": "nth Term of an AP",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "nth Term of an AP",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "nth Term of an AP",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "nth Term of an AP",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "nth Term of an AP",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Sum of First n Terms of an AP",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Sum of First n Terms of an AP",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Sum of First n Terms of an AP",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Sum of First n Terms of an AP",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Sum of First n Terms of an AP",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Sum of First n Terms of an AP",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Sum of First n Terms of an AP",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Sum of First n Terms of an AP",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Sum of First n Terms of an AP",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 24,
+   "topic": "Sum of First n Terms of an AP",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 25,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

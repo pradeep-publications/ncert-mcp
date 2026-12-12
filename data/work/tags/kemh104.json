@@ -1,0 +1,86 @@
+{
+ "source_file": "kemh104.pdf",
+ "chapter_title": "Complex Numbers and Quadratic Equations",
+ "topics": [
+  "Complex Numbers",
+  "Algebra of Complex Numbers",
+  "The Modulus and the Conjugate of a Complex Number",
+  "Argand Plane and Polar Representation",
+  "Exercises",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Complex Numbers",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Algebra of Complex Numbers",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Algebra of Complex Numbers",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Algebra of Complex Numbers",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Algebra of Complex Numbers",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "The Modulus and the Conjugate of a Complex Number",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "The Modulus and the Conjugate of a Complex Number",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Argand Plane and Polar Representation",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 8,
+   "topic": "Argand Plane and Polar Representation",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 10,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 11,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "source_file": "iemh107.pdf",
+ "chapter_title": "The Mathematics of Maybe: Introduction to Probability",
+ "topics": [
+  "What is Probability?",
+  "The Probability Scale",
+  "Experimental Probability",
+  "Theoretical Probability",
+  "Analysing Statistical Data Using Probability",
+  "Sample Space and Events",
+  "Tree Diagrams",
+  "Exercises",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "What is Probability?",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "What is Probability?",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "What is Probability?",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "The Probability Scale",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "The Probability Scale",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "The Probability Scale",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "Experimental Probability",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 7,
+   "topic": "Theoretical Probability",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 8,
+   "topic": "Analysing Statistical Data Using Probability",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 9,
+   "topic": "Analysing Statistical Data Using Probability",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 10,
+   "topic": "Analysing Statistical Data Using Probability",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Analysing Statistical Data Using Probability",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Analysing Statistical Data Using Probability",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Analysing Statistical Data Using Probability",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 14,
+   "topic": "Experimental Probability",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Sample Space and Events",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 16,
+   "topic": "Sample Space and Events",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 17,
+   "topic": "Sample Space and Events",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 18,
+   "topic": "Tree Diagrams",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 20,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 22,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

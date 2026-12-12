@@ -1,0 +1,168 @@
+{
+ "source_file": "keph201.pdf",
+ "chapter_title": "Mechanical Properties of Solids",
+ "topics": [
+  "Introduction",
+  "Stress and Strain",
+  "Hooke's Law and Stress-Strain Curve",
+  "Young's Modulus",
+  "Shear Modulus",
+  "Bulk Modulus",
+  "Poisson's Ratio and Elastic Potential Energy",
+  "Applications of Elastic Behaviour of Materials",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Introduction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Introduction",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Stress and Strain",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Stress and Strain",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Stress and Strain",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Hooke's Law and Stress-Strain Curve",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Hooke's Law and Stress-Strain Curve",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Young's Modulus",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 8,
+   "topic": "Young's Modulus",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Young's Modulus",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Young's Modulus",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Shear Modulus",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Bulk Modulus",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Bulk Modulus",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Bulk Modulus",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 15,
+   "topic": "Poisson's Ratio and Elastic Potential Energy",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Applications of Elastic Behaviour of Materials",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 17,
+   "topic": "Applications of Elastic Behaviour of Materials",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Applications of Elastic Behaviour of Materials",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 19,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 20,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 21,
+   "topic": "Summary",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  }
+ ]
+}

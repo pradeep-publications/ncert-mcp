@@ -1,0 +1,72 @@
+[
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Rutherford's Gold Foil Experiment and Nuclear Model",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Alpha-Particle Scattering and Rutherford's Nuclear Model of Atom",
+  "confidence": 0.9,
+  "rationale": "Revisits the gold-foil experiment and nuclear model quantitatively."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Bohr's Model of the Atom",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Bohr Model of the Hydrogen Atom",
+  "confidence": 0.85,
+  "rationale": "Bohr's postulates of stationary orbits were introduced in Class 9."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Isotopes and Isobars",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Atomic Masses and Composition of Nucleus",
+  "confidence": 0.9,
+  "rationale": "Nuclear composition uses atomic number, mass number and isotopes."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Dalton's Atomic Theory",
+  "post_grade": 11,
+  "post_subject": "Physics_2",
+  "post_topic": "Molecular Nature of Matter",
+  "confidence": 0.85,
+  "rationale": "The section starts from Dalton's atomic theory and laws of combination."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Thomson's Model of an Atom",
+  "post_grade": 12,
+  "post_subject": "Physics_1",
+  "post_topic": "Electric Charge",
+  "confidence": 0.7,
+  "rationale": "Charging by rubbing is explained by transfer of electrons, the particles found by Thomson."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Covalent Bonding",
+  "post_grade": 12,
+  "post_subject": "Physics_2",
+  "post_topic": "Intrinsic Semiconductor",
+  "confidence": 0.75,
+  "rationale": "Si and Ge crystals are held by covalent bonds whose breaking frees electrons and holes."
+ },
+ {
+  "pre_grade": 9,
+  "pre_subject": "Science",
+  "pre_topic": "Tyndall Effect",
+  "post_grade": 10,
+  "post_subject": "Science",
+  "post_topic": "Scattering of Light",
+  "confidence": 0.8,
+  "rationale": "Scattering by colloidal particles was met as the Tyndall effect."
+ }
+]

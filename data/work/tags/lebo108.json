@@ -1,0 +1,130 @@
+{
+ "source_file": "lebo108.pdf",
+ "chapter_title": "Microbes in Human Welfare",
+ "topics": [
+  "Microbes in Household Products",
+  "Microbes in Industrial Products",
+  "Microbes in Sewage Treatment",
+  "Microbes in Production of Biogas",
+  "Microbes as Biocontrol Agents",
+  "Microbes as Biofertilisers",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Microbes in Household Products",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Microbes in Household Products",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Microbes in Industrial Products",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Microbes in Industrial Products",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Microbes in Industrial Products",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Microbes in Industrial Products",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "Microbes in Sewage Treatment",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Microbes in Sewage Treatment",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Microbes in Sewage Treatment",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Microbes in Sewage Treatment",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Microbes in Production of Biogas",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 11,
+   "topic": "Microbes in Production of Biogas",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 12,
+   "topic": "Microbes as Biocontrol Agents",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Microbes as Biocontrol Agents",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Microbes as Biocontrol Agents",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Microbes as Biofertilisers",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 16,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 17,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  }
+ ]
+}

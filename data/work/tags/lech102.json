@@ -1,0 +1,337 @@
+{
+ "source_file": "lech102.pdf",
+ "chapter_title": "Electrochemistry",
+ "topics": [
+  "Electrochemical Cells",
+  "Galvanic Cells",
+  "Nernst Equation",
+  "Conductance of Electrolytic Solutions",
+  "Variation of Conductivity and Molar Conductivity with Concentration",
+  "Electrolytic Cells and Electrolysis",
+  "Batteries",
+  "Fuel Cells",
+  "Corrosion",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Electrochemical Cells",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Electrochemical Cells",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Electrochemical Cells",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Electrochemical Cells",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Galvanic Cells",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Galvanic Cells",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Galvanic Cells",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Galvanic Cells",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Galvanic Cells",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Galvanic Cells",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Galvanic Cells",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Nernst Equation",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Nernst Equation",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Nernst Equation",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Nernst Equation",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 15,
+   "topic": "Nernst Equation",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Nernst Equation",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 17,
+   "topic": "Nernst Equation",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 18,
+   "topic": "Conductance of Electrolytic Solutions",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 19,
+   "topic": "Conductance of Electrolytic Solutions",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Conductance of Electrolytic Solutions",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 21,
+   "topic": "Conductance of Electrolytic Solutions",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 22,
+   "topic": "Conductance of Electrolytic Solutions",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 23,
+   "topic": "Conductance of Electrolytic Solutions",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Conductance of Electrolytic Solutions",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 25,
+   "topic": "Conductance of Electrolytic Solutions",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Conductance of Electrolytic Solutions",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Conductance of Electrolytic Solutions",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 28,
+   "topic": "Variation of Conductivity and Molar Conductivity with Concentration",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 29,
+   "topic": "Variation of Conductivity and Molar Conductivity with Concentration",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Variation of Conductivity and Molar Conductivity with Concentration",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 31,
+   "topic": "Variation of Conductivity and Molar Conductivity with Concentration",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 32,
+   "topic": "Variation of Conductivity and Molar Conductivity with Concentration",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 33,
+   "topic": "Variation of Conductivity and Molar Conductivity with Concentration",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 34,
+   "topic": "Electrolytic Cells and Electrolysis",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 35,
+   "topic": "Electrolytic Cells and Electrolysis",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 36,
+   "topic": "Electrolytic Cells and Electrolysis",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 37,
+   "topic": "Electrolytic Cells and Electrolysis",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 38,
+   "topic": "Electrolytic Cells and Electrolysis",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 39,
+   "topic": "Electrolytic Cells and Electrolysis",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 40,
+   "topic": "Electrolytic Cells and Electrolysis",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 41,
+   "topic": "Batteries",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 42,
+   "topic": "Batteries",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 43,
+   "topic": "Batteries",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 44,
+   "topic": "Fuel Cells",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 45,
+   "topic": "Corrosion",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 46,
+   "topic": "Corrosion",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 47,
+   "topic": "Fuel Cells",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 48,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 49,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 50,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 51,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 52,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  }
+ ]
+}

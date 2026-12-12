@@ -1,0 +1,201 @@
+{
+ "source_file": "kemh110.pdf",
+ "chapter_title": "Conic Sections",
+ "topics": [
+  "Sections of a Cone",
+  "Circle",
+  "Parabola",
+  "Ellipse",
+  "Hyperbola",
+  "Exercises",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Sections of a Cone",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Sections of a Cone",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Sections of a Cone",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Circle",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Circle",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Parabola",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "Parabola",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Parabola",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Parabola",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Parabola",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Ellipse",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Ellipse",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Ellipse",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Ellipse",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 14,
+   "topic": "Ellipse",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Ellipse",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Ellipse",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Ellipse",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Hyperbola",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 19,
+   "topic": "Hyperbola",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Hyperbola",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Hyperbola",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 22,
+   "topic": "Hyperbola",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Hyperbola",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Hyperbola",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 25,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 26,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 27,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 28,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 29,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 30,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

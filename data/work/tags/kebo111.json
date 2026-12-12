@@ -1,0 +1,236 @@
+{
+ "source_file": "kebo111.pdf",
+ "chapter_title": "Photosynthesis in Higher Plants",
+ "topics": [
+  "What do we Know?",
+  "Early Experiments",
+  "Where does Photosynthesis take place?",
+  "How many Pigments are involved in Photosynthesis?",
+  "What is Light Reaction?",
+  "The Electron Transport",
+  "Where are the ATP and NADPH Used?",
+  "The C4 Pathway",
+  "Photorespiration",
+  "Factors affecting Photosynthesis",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "What do we Know?",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "What do we Know?",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "What do we Know?",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "What do we Know?",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Early Experiments",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Early Experiments",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Early Experiments",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Early Experiments",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Where does Photosynthesis take place?",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Where does Photosynthesis take place?",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "How many Pigments are involved in Photosynthesis?",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "How many Pigments are involved in Photosynthesis?",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "What is Light Reaction?",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "The Electron Transport",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 14,
+   "topic": "The Electron Transport",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 15,
+   "topic": "The Electron Transport",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 16,
+   "topic": "The Electron Transport",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 17,
+   "topic": "The Electron Transport",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 18,
+   "topic": "The Electron Transport",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 19,
+   "topic": "The Electron Transport",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 20,
+   "topic": "Where are the ATP and NADPH Used?",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 21,
+   "topic": "Where are the ATP and NADPH Used?",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 22,
+   "topic": "Where are the ATP and NADPH Used?",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 23,
+   "topic": "Where are the ATP and NADPH Used?",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 24,
+   "topic": "The C4 Pathway",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 25,
+   "topic": "The C4 Pathway",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 26,
+   "topic": "Photorespiration",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 27,
+   "topic": "Photorespiration",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 28,
+   "topic": "Photorespiration",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 29,
+   "topic": "Factors affecting Photosynthesis",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Factors affecting Photosynthesis",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 31,
+   "topic": "Factors affecting Photosynthesis",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 32,
+   "topic": "Factors affecting Photosynthesis",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 33,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 34,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 35,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  }
+ ]
+}

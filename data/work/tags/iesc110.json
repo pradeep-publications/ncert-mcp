@@ -1,0 +1,284 @@
+{
+ "source_file": "iesc110.pdf",
+ "chapter_title": "Sound Waves: Characteristics and Applications",
+ "topics": [
+  "Production of Sound",
+  "Propagation of Sound",
+  "Sound Waves",
+  "Energy of Sound Waves",
+  "Graphical Representation of a Sound Wave",
+  "Characteristics of a Sound Wave",
+  "Speed of Sound",
+  "Human Perception of Sound",
+  "Reflection of Sound: Echo and Reverberation",
+  "Ultrasonic and Infrasonic Waves and Their Applications",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Production of Sound",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Production of Sound",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Production of Sound",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Production of Sound",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Propagation of Sound",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Propagation of Sound",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "Propagation of Sound",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 7,
+   "topic": "Sound Waves",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Sound Waves",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Sound Waves",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Sound Waves",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Sound Waves",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Sound Waves",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Sound Waves",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Energy of Sound Waves",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 15,
+   "topic": "Energy of Sound Waves",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 16,
+   "topic": "Graphical Representation of a Sound Wave",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Graphical Representation of a Sound Wave",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Characteristics of a Sound Wave",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Characteristics of a Sound Wave",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Characteristics of a Sound Wave",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Characteristics of a Sound Wave",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Speed of Sound",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Speed of Sound",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Speed of Sound",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 25,
+   "topic": "Speed of Sound",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Human Perception of Sound",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Human Perception of Sound",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 28,
+   "topic": "Human Perception of Sound",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 29,
+   "topic": "Human Perception of Sound",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 30,
+   "topic": "Human Perception of Sound",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 31,
+   "topic": "Reflection of Sound: Echo and Reverberation",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 32,
+   "topic": "Reflection of Sound: Echo and Reverberation",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 33,
+   "topic": "Reflection of Sound: Echo and Reverberation",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 34,
+   "topic": "Ultrasonic and Infrasonic Waves and Their Applications",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 35,
+   "topic": "Ultrasonic and Infrasonic Waves and Their Applications",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 36,
+   "topic": "Ultrasonic and Infrasonic Waves and Their Applications",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 37,
+   "topic": "Ultrasonic and Infrasonic Waves and Their Applications",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 38,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 39,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 40,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 41,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 42,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 43,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  }
+ ]
+}

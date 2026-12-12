@@ -1,0 +1,233 @@
+{
+ "source_file": "leph107.pdf",
+ "chapter_title": "Alternating Current",
+ "topics": [
+  "AC Voltage Applied to a Resistor",
+  "Representation of AC Current and Voltage by Rotating Vectors - Phasors",
+  "AC Voltage Applied to an Inductor",
+  "AC Voltage Applied to a Capacitor",
+  "AC Voltage Applied to a Series LCR Circuit",
+  "Power in AC Circuit: The Power Factor",
+  "Transformers",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "AC Voltage Applied to a Resistor",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "AC Voltage Applied to a Resistor",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "AC Voltage Applied to a Resistor",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 3,
+   "topic": "AC Voltage Applied to a Resistor",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "AC Voltage Applied to a Resistor",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Representation of AC Current and Voltage by Rotating Vectors - Phasors",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "AC Voltage Applied to an Inductor",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "AC Voltage Applied to an Inductor",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "AC Voltage Applied to an Inductor",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "AC Voltage Applied to a Capacitor",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "AC Voltage Applied to a Capacitor",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "AC Voltage Applied to a Capacitor",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "AC Voltage Applied to a Capacitor",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "AC Voltage Applied to a Series LCR Circuit",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "AC Voltage Applied to a Series LCR Circuit",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "AC Voltage Applied to a Series LCR Circuit",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 16,
+   "topic": "AC Voltage Applied to a Series LCR Circuit",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "AC Voltage Applied to a Series LCR Circuit",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "AC Voltage Applied to a Series LCR Circuit",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "AC Voltage Applied to a Series LCR Circuit",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Power in AC Circuit: The Power Factor",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Power in AC Circuit: The Power Factor",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Power in AC Circuit: The Power Factor",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Power in AC Circuit: The Power Factor",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Power in AC Circuit: The Power Factor",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 25,
+   "topic": "Transformers",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Transformers",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 27,
+   "topic": "Transformers",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 28,
+   "topic": "Transformers",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 29,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 30,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 31,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 32,
+   "topic": "Summary",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 33,
+   "topic": "Summary",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 34,
+   "topic": "Summary",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 35,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  }
+ ]
+}

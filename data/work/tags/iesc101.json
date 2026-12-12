@@ -1,0 +1,86 @@
+{
+ "source_file": "iesc101.pdf",
+ "chapter_title": "Exploration: Entering the World of Secondary Science",
+ "topics": [
+  "Models in Science",
+  "The Language of Science: Symbols, Mathematics and Units",
+  "Laws, Theories and Principles",
+  "Making Predictions",
+  "Estimation",
+  "Connecting Branches of Science"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Models in Science",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Models in Science",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Models in Science",
+   "bloom_level": "analyze",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "The Language of Science: Symbols, Mathematics and Units",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "The Language of Science: Symbols, Mathematics and Units",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Laws, Theories and Principles",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Making Predictions",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Making Predictions",
+   "bloom_level": "evaluate",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Estimation",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Estimation",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Connecting Branches of Science",
+   "bloom_level": "create",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Connecting Branches of Science",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  }
+ ]
+}

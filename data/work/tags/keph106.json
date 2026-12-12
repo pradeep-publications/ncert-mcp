@@ -1,0 +1,452 @@
+{
+ "source_file": "keph106.pdf",
+ "chapter_title": "Systems of Particles and Rotational Motion",
+ "topics": [
+  "Introduction",
+  "Centre of Mass",
+  "Linear Momentum of a System of Particles",
+  "Vector Product of Two Vectors",
+  "Angular Velocity and Its Relation with Linear Velocity",
+  "Torque and Angular Momentum",
+  "Equilibrium of a Rigid Body",
+  "Moment of Inertia",
+  "Kinematics and Dynamics of Rotational Motion about a Fixed Axis",
+  "Angular Momentum in Case of Rotation about a Fixed Axis",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Introduction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Introduction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Introduction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Introduction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Introduction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Introduction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 6,
+   "topic": "Introduction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 7,
+   "topic": "Introduction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 8,
+   "topic": "Introduction",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 9,
+   "topic": "Centre of Mass",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Centre of Mass",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Centre of Mass",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Centre of Mass",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Centre of Mass",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Centre of Mass",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Centre of Mass",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Centre of Mass",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Centre of Mass",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Linear Momentum of a System of Particles",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Linear Momentum of a System of Particles",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Linear Momentum of a System of Particles",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Linear Momentum of a System of Particles",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Vector Product of Two Vectors",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Vector Product of Two Vectors",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Angular Velocity and Its Relation with Linear Velocity",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 25,
+   "topic": "Angular Velocity and Its Relation with Linear Velocity",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Angular Velocity and Its Relation with Linear Velocity",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Angular Velocity and Its Relation with Linear Velocity",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 28,
+   "topic": "Torque and Angular Momentum",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 29,
+   "topic": "Torque and Angular Momentum",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Torque and Angular Momentum",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 31,
+   "topic": "Torque and Angular Momentum",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 32,
+   "topic": "Torque and Angular Momentum",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 33,
+   "topic": "Torque and Angular Momentum",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 34,
+   "topic": "Torque and Angular Momentum",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 35,
+   "topic": "Torque and Angular Momentum",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 36,
+   "topic": "Torque and Angular Momentum",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 37,
+   "topic": "Equilibrium of a Rigid Body",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 38,
+   "topic": "Equilibrium of a Rigid Body",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 39,
+   "topic": "Equilibrium of a Rigid Body",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 40,
+   "topic": "Equilibrium of a Rigid Body",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 41,
+   "topic": "Equilibrium of a Rigid Body",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 42,
+   "topic": "Equilibrium of a Rigid Body",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 43,
+   "topic": "Equilibrium of a Rigid Body",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 44,
+   "topic": "Equilibrium of a Rigid Body",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 45,
+   "topic": "Equilibrium of a Rigid Body",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 46,
+   "topic": "Equilibrium of a Rigid Body",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 47,
+   "topic": "Equilibrium of a Rigid Body",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 48,
+   "topic": "Moment of Inertia",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 49,
+   "topic": "Moment of Inertia",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 50,
+   "topic": "Moment of Inertia",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 51,
+   "topic": "Moment of Inertia",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 52,
+   "topic": "Moment of Inertia",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 53,
+   "topic": "Kinematics and Dynamics of Rotational Motion about a Fixed Axis",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 54,
+   "topic": "Kinematics and Dynamics of Rotational Motion about a Fixed Axis",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 55,
+   "topic": "Kinematics and Dynamics of Rotational Motion about a Fixed Axis",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 56,
+   "topic": "Kinematics and Dynamics of Rotational Motion about a Fixed Axis",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 57,
+   "topic": "Kinematics and Dynamics of Rotational Motion about a Fixed Axis",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 58,
+   "topic": "Kinematics and Dynamics of Rotational Motion about a Fixed Axis",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 59,
+   "topic": "Kinematics and Dynamics of Rotational Motion about a Fixed Axis",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 60,
+   "topic": "Kinematics and Dynamics of Rotational Motion about a Fixed Axis",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 61,
+   "topic": "Angular Momentum in Case of Rotation about a Fixed Axis",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 62,
+   "topic": "Angular Momentum in Case of Rotation about a Fixed Axis",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 63,
+   "topic": "Angular Momentum in Case of Rotation about a Fixed Axis",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 64,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 65,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 66,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 67,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 68,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 69,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 70,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 71,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  }
+ ]
+}

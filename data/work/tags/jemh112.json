@@ -1,0 +1,84 @@
+{
+ "source_file": "jemh112.pdf",
+ "chapter_title": "Surface Areas and Volumes",
+ "topics": [
+  "Introduction to Surface Areas and Volumes",
+  "Surface Area of a Combination of Solids",
+  "Volume of a Combination of Solids",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Introduction to Surface Areas and Volumes",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Surface Area of a Combination of Solids",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Surface Area of a Combination of Solids",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Surface Area of a Combination of Solids",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Surface Area of a Combination of Solids",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Surface Area of a Combination of Solids",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Surface Area of a Combination of Solids",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Volume of a Combination of Solids",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Volume of a Combination of Solids",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Volume of a Combination of Solids",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Volume of a Combination of Solids",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 11,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

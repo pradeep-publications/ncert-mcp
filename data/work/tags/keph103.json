@@ -1,0 +1,270 @@
+{
+ "source_file": "keph103.pdf",
+ "chapter_title": "Motion in a Plane",
+ "topics": [
+  "Scalars and Vectors",
+  "Addition and Subtraction of Vectors — Graphical Method",
+  "Resolution of Vectors",
+  "Vector Addition — Analytical Method",
+  "Motion in a Plane",
+  "Motion in a Plane with Constant Acceleration",
+  "Projectile Motion",
+  "Uniform Circular Motion",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Scalars and Vectors",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Scalars and Vectors",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Scalars and Vectors",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Scalars and Vectors",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Scalars and Vectors",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 5,
+   "topic": "Addition and Subtraction of Vectors — Graphical Method",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Addition and Subtraction of Vectors — Graphical Method",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Addition and Subtraction of Vectors — Graphical Method",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Addition and Subtraction of Vectors — Graphical Method",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Addition and Subtraction of Vectors — Graphical Method",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Resolution of Vectors",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Resolution of Vectors",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Resolution of Vectors",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Resolution of Vectors",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Resolution of Vectors",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Vector Addition — Analytical Method",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Vector Addition — Analytical Method",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Motion in a Plane",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Motion in a Plane",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Motion in a Plane",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Motion in a Plane with Constant Acceleration",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Motion in a Plane with Constant Acceleration",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Motion in a Plane with Constant Acceleration",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Motion in a Plane with Constant Acceleration",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Motion in a Plane with Constant Acceleration",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 25,
+   "topic": "Projectile Motion",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Projectile Motion",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Projectile Motion",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 28,
+   "topic": "Uniform Circular Motion",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 29,
+   "topic": "Uniform Circular Motion",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Uniform Circular Motion",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 31,
+   "topic": "Uniform Circular Motion",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 32,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 33,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 34,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 35,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 36,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 37,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 38,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 39,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 40,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 41,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  }
+ ]
+}

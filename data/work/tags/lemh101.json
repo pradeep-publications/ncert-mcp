@@ -1,0 +1,169 @@
+{
+ "source_file": "lemh101.pdf",
+ "chapter_title": "Relations and Functions",
+ "topics": [
+  "Types of Relations",
+  "Types of Functions",
+  "Composition of Functions and Invertible Function",
+  "Exercises",
+  "Summary"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Types of Relations",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Types of Relations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 2,
+   "topic": "Types of Relations",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 3,
+   "topic": "Types of Relations",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 4,
+   "topic": "Types of Relations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Types of Relations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Types of Relations",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Types of Relations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 8,
+   "topic": "Types of Relations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 9,
+   "topic": "Types of Relations",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 10,
+   "topic": "Types of Relations",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 11,
+   "topic": "Types of Functions",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Types of Functions",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 13,
+   "topic": "Types of Functions",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 14,
+   "topic": "Types of Functions",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 15,
+   "topic": "Types of Functions",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 16,
+   "topic": "Types of Functions",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Composition of Functions and Invertible Function",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 19,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 20,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 21,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "hard"
+  },
+  {
+   "i": 22,
+   "topic": "Exercises",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 23,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 24,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 25,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  }
+ ]
+}

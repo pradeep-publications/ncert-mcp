@@ -1,0 +1,584 @@
+{
+ "source_file": "kech102.pdf",
+ "chapter_title": "Structure of Atom",
+ "topics": [
+  "Discovery of Sub-atomic Particles",
+  "Atomic Models",
+  "Developments Leading to the Bohr's Model of Atom",
+  "Bohr's Model for Hydrogen Atom",
+  "Towards Quantum Mechanical Model of the Atom",
+  "Quantum Mechanical Model of Atom",
+  "Orbitals and Quantum Numbers",
+  "Shapes of Atomic Orbitals",
+  "Energies of Orbitals",
+  "Filling of Orbitals and Electronic Configuration of Atoms",
+  "Summary",
+  "Exercises"
+ ],
+ "tags": [
+  {
+   "i": 0,
+   "topic": "Discovery of Sub-atomic Particles",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 1,
+   "topic": "Discovery of Sub-atomic Particles",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 2,
+   "topic": "Discovery of Sub-atomic Particles",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 3,
+   "topic": "Discovery of Sub-atomic Particles",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 4,
+   "topic": "Discovery of Sub-atomic Particles",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 5,
+   "topic": "Discovery of Sub-atomic Particles",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 6,
+   "topic": "Discovery of Sub-atomic Particles",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 7,
+   "topic": "Atomic Models",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 8,
+   "topic": "Atomic Models",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 9,
+   "topic": "Atomic Models",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 10,
+   "topic": "Discovery of Sub-atomic Particles",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 11,
+   "topic": "Atomic Models",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 12,
+   "topic": "Atomic Models",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 13,
+   "topic": "Atomic Models",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 14,
+   "topic": "Atomic Models",
+   "bloom_level": "understand",
+   "difficulty": "easy"
+  },
+  {
+   "i": 15,
+   "topic": "Atomic Models",
+   "bloom_level": "apply",
+   "difficulty": "easy"
+  },
+  {
+   "i": 16,
+   "topic": "Atomic Models",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 17,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 18,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 19,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 20,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 21,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 22,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 23,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 24,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 25,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 26,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 27,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 28,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 29,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 30,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 31,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 32,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 33,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 34,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 35,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 36,
+   "topic": "Developments Leading to the Bohr's Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 37,
+   "topic": "Bohr's Model for Hydrogen Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 38,
+   "topic": "Bohr's Model for Hydrogen Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 39,
+   "topic": "Bohr's Model for Hydrogen Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 40,
+   "topic": "Bohr's Model for Hydrogen Atom",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 41,
+   "topic": "Bohr's Model for Hydrogen Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 42,
+   "topic": "Bohr's Model for Hydrogen Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 43,
+   "topic": "Bohr's Model for Hydrogen Atom",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 44,
+   "topic": "Bohr's Model for Hydrogen Atom",
+   "bloom_level": "analyze",
+   "difficulty": "medium"
+  },
+  {
+   "i": 45,
+   "topic": "Towards Quantum Mechanical Model of the Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 46,
+   "topic": "Towards Quantum Mechanical Model of the Atom",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 47,
+   "topic": "Towards Quantum Mechanical Model of the Atom",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 48,
+   "topic": "Towards Quantum Mechanical Model of the Atom",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 49,
+   "topic": "Towards Quantum Mechanical Model of the Atom",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 50,
+   "topic": "Towards Quantum Mechanical Model of the Atom",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 51,
+   "topic": "Towards Quantum Mechanical Model of the Atom",
+   "bloom_level": "analyze",
+   "difficulty": "hard"
+  },
+  {
+   "i": 52,
+   "topic": "Towards Quantum Mechanical Model of the Atom",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 53,
+   "topic": "Quantum Mechanical Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 54,
+   "topic": "Quantum Mechanical Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 55,
+   "topic": "Quantum Mechanical Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 56,
+   "topic": "Quantum Mechanical Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 57,
+   "topic": "Quantum Mechanical Model of Atom",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 58,
+   "topic": "Orbitals and Quantum Numbers",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 59,
+   "topic": "Orbitals and Quantum Numbers",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 60,
+   "topic": "Orbitals and Quantum Numbers",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 61,
+   "topic": "Orbitals and Quantum Numbers",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 62,
+   "topic": "Orbitals and Quantum Numbers",
+   "bloom_level": "understand",
+   "difficulty": "hard"
+  },
+  {
+   "i": 63,
+   "topic": "Orbitals and Quantum Numbers",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 64,
+   "topic": "Shapes of Atomic Orbitals",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 65,
+   "topic": "Shapes of Atomic Orbitals",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 66,
+   "topic": "Shapes of Atomic Orbitals",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 67,
+   "topic": "Shapes of Atomic Orbitals",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 68,
+   "topic": "Shapes of Atomic Orbitals",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 69,
+   "topic": "Energies of Orbitals",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 70,
+   "topic": "Energies of Orbitals",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 71,
+   "topic": "Energies of Orbitals",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 72,
+   "topic": "Energies of Orbitals",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 73,
+   "topic": "Filling of Orbitals and Electronic Configuration of Atoms",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 74,
+   "topic": "Filling of Orbitals and Electronic Configuration of Atoms",
+   "bloom_level": "understand",
+   "difficulty": "medium"
+  },
+  {
+   "i": 75,
+   "topic": "Filling of Orbitals and Electronic Configuration of Atoms",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 76,
+   "topic": "Filling of Orbitals and Electronic Configuration of Atoms",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 77,
+   "topic": "Filling of Orbitals and Electronic Configuration of Atoms",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 78,
+   "topic": "Filling of Orbitals and Electronic Configuration of Atoms",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 79,
+   "topic": "Filling of Orbitals and Electronic Configuration of Atoms",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 80,
+   "topic": "Filling of Orbitals and Electronic Configuration of Atoms",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 81,
+   "topic": "Filling of Orbitals and Electronic Configuration of Atoms",
+   "bloom_level": "remember",
+   "difficulty": "medium"
+  },
+  {
+   "i": 82,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 83,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 84,
+   "topic": "Summary",
+   "bloom_level": "remember",
+   "difficulty": "easy"
+  },
+  {
+   "i": 85,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 86,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 87,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 88,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 89,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 90,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 91,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 92,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  },
+  {
+   "i": 93,
+   "topic": "Exercises",
+   "bloom_level": "apply",
+   "difficulty": "medium"
+  }
+ ]
+}
