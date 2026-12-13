@@ -49,7 +49,7 @@ mcp.tool("list_topics",
 );
 
 mcp.tool("list_exam_types",
-    "Return all supported exam paper formats with their total marks, duration, and section breakdown (question types, count per section, marks per question). Call this before generate_question_paper to show the user available options. No parameters required.",
+    "Return all supported exam paper formats with their total marks, duration, and section breakdown (question types, count per section, marks per question). Useful when drafting a question paper (generate_question_paper is offered only when the server has an API key). No parameters required.",
     {},
     async () => ({ content: [{ type: "text", text: JSON.stringify(EXAM_TEMPLATES, null, 2) }] })
 );
@@ -111,7 +111,7 @@ mcp.tool("search_chapters",
 );
 
 mcp.tool("search_content",
-    "Full-text search (SQLite FTS5) over fine-grained NCERT content chunks. Each result includes the matching text, topic label, Bloom's taxonomy level, difficulty rating, and pre-filled parameters you can pass directly to generate_explanation, generate_question, or get_learning_path. IMPORTANT: grade, subject, and bloom_level are all strict SQL filters — if any value is wrong, you will get zero results. Omit optional filters when uncertain.",
+    "Full-text search (SQLite FTS5) over fine-grained NCERT content chunks. Each result includes the matching text, topic label, Bloom's taxonomy level, difficulty rating, and pre-filled parameters you can pass directly to get_learning_path (and to generate_explanation / generate_question when those tools are offered; without an API key they are not, so write explanations and questions yourself from the returned text). IMPORTANT: grade, subject, and bloom_level are all strict SQL filters — if any value is wrong, you will get zero results. Omit optional filters when uncertain.",
     {
         query: z.string()
             .describe("Search keywords. Use specific NCERT terms. Multiple words are ANDed together."),
